@@ -1,4 +1,5 @@
-// Schreibt die Einträge vorab als fertiges HTML in index.html und expertinnen.html.
+// Schreibt die Einträge vorab als fertiges HTML in index.html und expertinnen.html,
+// dazu das Stand-Datum in ueber.html.
 // So sehen auch Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste, ohne JavaScript.
 // Im Browser übernimmt danach assets/app.js bzw. assets/expertinnen.js (Filter, Suche, Aufklappen).
 // Nutzt nur Node selbst und dieselben Bausteine wie der Browser (assets/render.js).
@@ -51,4 +52,9 @@ page('expertinnen.html', {
   label: RV.esc(RV.expertCount(experts.length, experts.length)),
   rows: experts.map(e => RV.expertRow(e, false)).join(''),
   cards: experts.map(e => RV.expertCard(e, false)).join('')
+});
+
+page('ueber.html', {
+  updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
+  date: RV.esc(new Date(vc.LAST_UPDATED).toLocaleDateString('de-DE'))
 });

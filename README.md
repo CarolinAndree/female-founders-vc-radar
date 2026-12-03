@@ -95,6 +95,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ```
 ├── index.html          Kapital-Radar (Fonds, Angels, Programme)
 ├── expertinnen.html    Expertinnen (Recht, Notariat, Exit)
+├── ueber.html          Über den Radar (Warum, Kategorien, Methode, Kontakt)
 ├── impressum.html      Impressum
 ├── datenschutz.html    Datenschutzerklärung
 ├── robots.txt          Hinweis für Suchmaschinen
@@ -103,7 +104,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── data/experts.js     Expertinnen (nur mit Einwilligung)
 ├── assets/
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
-│   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Über-Blatt)
+│   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel)
 │   ├── app.js          Logik Kapital-Radar (Filter, Suche, Sortierung, Export)
 │   ├── expertinnen.js  Logik Expertinnen-Seite
 │   ├── theme.js        Hell/Dunkel nach Systemeinstellung
@@ -125,12 +126,12 @@ npm run build
 
 `npm run build` macht zwei Dinge:
 
-1. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html`, zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+1. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten, zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
 2. **CSS bauen** (Tailwind) nach `assets/app.css`.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).
 
-Danach die Versionsnummer `?v=…` in den vier HTML-Dateien erhöhen (z. B. auf das aktuelle Datum). Dann laden Browser die neue Fassung statt einer zwischengespeicherten.
+Danach die Versionsnummer `?v=…` in den fünf HTML-Dateien erhöhen (z. B. auf das aktuelle Datum). Dann laden Browser die neue Fassung statt einer zwischengespeicherten.
 
 ## Veröffentlichen
 

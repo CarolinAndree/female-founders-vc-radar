@@ -4,7 +4,7 @@
   'use strict';
 
   const $ = id => document.getElementById(id);
-  const { esc, ICON, updatedText } = window.RV; // aus render.js
+  const { esc, ICON } = window.RV; // aus render.js
 
   function fillSelect(id, allLabel, values, labelFn) {
     const el = $(id), cur = el.value;
@@ -42,33 +42,23 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(btn.dataset.copy).then(done, () => {});
   }
 
-  // Über-Blatt (nur auf der Startseite vorhanden)
-  function openAbout() { const m = $('aboutModal'); if (!m) return; m.classList.remove('hidden'); m.classList.add('flex'); }
-  function closeAbout() { const m = $('aboutModal'); if (!m) return; m.classList.add('hidden'); m.classList.remove('flex'); }
-
   // Aktionen: gemeinsame plus seitenspezifische (über RC.actions ergänzt)
   const actions = {
-    toggleTheme: () => document.documentElement.classList.toggle('dark'),
-    openAbout, closeAbout
+    toggleTheme: () => document.documentElement.classList.toggle('dark')
   };
 
   // Ein zentraler Klick-Handler statt Inline-JavaScript (erlaubt eine strenge Content Security Policy)
   document.addEventListener('click', e => {
-    if (e.target === $('aboutModal')) return closeAbout();
     const copy = e.target.closest('[data-copy]');
     if (copy) return copyEmail(copy);
     const act = e.target.closest('[data-action]');
     if (act) return Object.prototype.hasOwnProperty.call(actions, act.dataset.action) && actions[act.dataset.action](act.dataset.arg);
     if (typeof window.RC.onClick === 'function') window.RC.onClick(e);
   });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAbout(); });
 
-  // Skripte stehen am Ende von <body>, das HTML ist also schon da:
-  // Sortier-Pfeile in die Tabellenköpfe setzen, Stand-Datum anzeigen, ggf. Über-Blatt öffnen
+  // Skripte stehen am Ende von <body>, das HTML ist also schon da: Sortier-Pfeile in die Tabellenköpfe setzen.
+  // (Das Stand-Datum schreibt scripts/prerender.js beim Build ins HTML.)
   document.querySelectorAll('th[data-sort]').forEach(th => th.insertAdjacentHTML('beforeend', ' <span class="sorti ml-1">↕</span>'));
-  const updated = $('updatedText');
-  if (updated) updated.textContent = updatedText(window.LAST_UPDATED || window.EXPERTS_UPDATED || Date.now());
-  if (location.hash === '#ueber') openAbout();
 
   window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, actions, onClick: null };
 })();

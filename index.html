@@ -19,10 +19,10 @@
   <meta property="og:image:alt" content="Kapital für Gründerinnen. Female Founders VC Radar, gruenderinnen-radar.de">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://gruenderinnen-radar.de/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261128e">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261203a">
   <!-- Alles lokal: keine Anfragen an Google, CDNs oder andere fremde Server -->
-  <link rel="stylesheet" href="assets/app.css?v=20261128e">
-  <script src="assets/theme.js?v=20261128e"></script>
+  <link rel="stylesheet" href="assets/app.css?v=20261203a">
+  <script src="assets/theme.js?v=20261203a"></script>
 </head>
 <body class="min-h-screen antialiased">
 
@@ -34,10 +34,10 @@
         <span class="hidden font-mono text-[11px] uppercase tracking-[0.12em] sm:inline">Female Founders VC Radar</span>
       </a>
       <nav class="flex items-center gap-2" aria-label="Hauptnavigation">
-        <span class="label mr-2 hidden lg:inline" id="updatedText"><!-- prerender:updated -->Stand 27.11.2026<!-- /prerender:updated --></span>
+        <span class="label mr-2 hidden lg:inline"><!-- prerender:updated -->Stand 27.11.2026<!-- /prerender:updated --></span>
         <a href="index.html" class="btn is-active" aria-current="page">Kapital</a>
         <a href="expertinnen.html" class="btn">Expertinnen</a>
-        <button type="button" data-action="openAbout" class="btn">Über</button>
+        <a href="ueber.html" class="btn">Über</a>
         <button type="button" data-action="toggleTheme" class="btn" aria-label="Hell/Dunkel umschalten">◐</button>
       </nav>
     </div>
@@ -157,71 +157,9 @@
     </div>
   </footer>
 
-  <!-- Über den Radar: Seitenblatt von rechts -->
-  <div id="aboutModal" class="fixed inset-0 z-50 hidden justify-end bg-black/50" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
-    <div class="flex h-full w-full max-w-2xl flex-col overflow-y-auto border-l border-ink bg-paper">
-      <div class="flex items-center justify-between border-b border-ink px-6 py-4 sm:px-10">
-        <span class="label">Über den Radar</span>
-        <button type="button" data-action="closeAbout" class="btn">Schließen ×</button>
-      </div>
-      <div class="px-6 pb-12 sm:px-10">
-        <h2 id="aboutTitle" class="py-10 text-5xl font-bold leading-[0.95] tracking-[-0.04em]">Über den<br>Radar.</h2>
-
-        <section class="grid gap-x-8 gap-y-3 border-t border-ink py-6 sm:grid-cols-[8rem_1fr]">
-          <p class="label">01 Warum?</p>
-          <div class="space-y-5">
-            <p class="leading-relaxed">Laut <a href="https://www.ey.com/de_de/newsroom/2026/03/ey-startup-barometer-2026-gruenderinnen-und-gruender" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EY Startup-Barometer</a> flossen 2025 in Deutschland rund 94&nbsp;% des Wagniskapitals an rein männliche Gründungsteams. Rein weibliche Teams erhielten nur etwa 1&nbsp;%: 53 Mio. € von insgesamt 7,8 Mrd. €. Damit liegt Deutschland sogar unter dem europäischen Schnitt: Europaweit gingen 2024 immerhin 2,5&nbsp;% an rein weibliche Teams.</p>
-            <div class="grid grid-cols-2 border border-ink">
-              <div class="border-r border-ink p-4"><p class="font-mono text-4xl font-semibold">94&nbsp;%</p><p class="label mt-2">Rein männliche Teams</p></div>
-              <div class="p-4"><p class="font-mono text-4xl font-semibold text-accent">1&nbsp;%</p><p class="label mt-2">Rein weibliche Teams</p></div>
-            </div>
-          </div>
-        </section>
-
-        <section class="grid gap-x-8 gap-y-3 border-t border-ink py-6 sm:grid-cols-[8rem_1fr]">
-          <p class="label">02 Fokus</p>
-          <div class="space-y-4 leading-relaxed">
-            <p>Der Radar ist eine kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die nachweislich in Gründerinnen investieren: entweder ausschließlich oder mit einer belegten Quote von mindestens 30&nbsp;%. Es zählt, wer gründet, nicht das Thema. Jeder Eintrag ist öffentlich belegt.</p>
-            <p>Zusätzlich gibt es eine Liste von <a href="expertinnen.html" class="underline underline-offset-4 hover:text-accent">Expertinnen</a>. Denn neben der Finanzierung gibt es viele weitere Themen, die für Startups entscheidend sind: Verträge, Notariat und Exit.</p>
-          </div>
-        </section>
-
-        <section class="grid gap-x-8 gap-y-3 border-t border-ink py-6 sm:grid-cols-[8rem_1fr]">
-          <p class="label">03 Kategorien</p>
-          <div>
-            <p class="label mb-2">Fokus</p>
-            <dl class="border-t border-ink/20 text-sm">
-              <div class="grid gap-1 border-b border-ink/20 py-2.5 sm:grid-cols-[11rem_1fr] sm:gap-4"><dt class="flex items-center gap-2 font-semibold"><span class="mark mark-nur"></span>Nur Gründerinnen</dt><dd class="text-ink/75">investiert nur, wenn mindestens eine Frau zum Gründungsteam gehört</dd></div>
-              <div class="grid gap-1 border-b border-ink/20 py-2.5 sm:grid-cols-[11rem_1fr] sm:gap-4"><dt class="flex items-center gap-2 font-semibold"><span class="mark mark-quote"></span>Gründerinnen-Quote</dt><dd class="text-ink/75">mindestens 30&nbsp;% der Unternehmen im Portfolio haben eine Gründerin, öffentlich belegt</dd></div>
-            </dl>
-            <p class="mt-4 text-sm leading-relaxed text-ink/75">30&nbsp;% gilt als kritische Masse: Ab diesem Anteil ist eine Gruppe keine Ausnahme mehr, sondern prägt die Kultur mit. Zum Vergleich: 2024 ging in Europa nicht einmal jeder achte investierte Euro an Teams mit Gründerin (<a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EU-Kommission</a>). Fonds, die nur allgemein „Diversity“ versprechen, ohne eine Quote zu belegen, und Netzwerke, die nicht selbst investieren, nehmen wir nicht auf.</p>
-            <p class="label mb-2 mt-6">Art</p>
-            <dl class="border-t border-ink/20 text-sm">
-              <div class="grid gap-1 border-b border-ink/20 py-2.5 sm:grid-cols-[11rem_1fr] sm:gap-4"><dt class="font-semibold">VC-Fonds</dt><dd class="text-ink/75">investiert Eigenkapital aus einem Fonds</dd></div>
-              <div class="grid gap-1 border-b border-ink/20 py-2.5 sm:grid-cols-[11rem_1fr] sm:gap-4"><dt class="font-semibold">Angel-Netzwerk</dt><dd class="text-ink/75">Business Angels, die einzeln oder gemeinsam investieren</dd></div>
-              <div class="grid gap-1 border-b border-ink/20 py-2.5 sm:grid-cols-[11rem_1fr] sm:gap-4"><dt class="font-semibold">Programm</dt><dd class="text-ink/75">Accelerator, Förderprogramm oder Grant, meist ohne Beteiligung</dd></div>
-            </dl>
-          </div>
-        </section>
-
-        <section class="grid gap-x-8 gap-y-3 border-t border-ink py-6 sm:grid-cols-[8rem_1fr]">
-          <p class="label">04 Von</p>
-          <div class="space-y-4">
-            <div class="flex items-center gap-4">
-              <img src="assets/img/carolin.jpg?v=20261126d" alt="Carolin Andree" width="64" height="64" class="h-16 w-16 shrink-0 rounded-full border border-ink object-cover">
-              <p class="text-xl font-bold leading-tight tracking-tight">Zusammengestellt von Carolin Andree</p>
-            </div>
-            <p class="leading-relaxed">Hi, ich bin Carolin. Ich habe selbst ein Startup in einem diversen Team mitaufgebaut und erfolgreich verkauft. Ich habe diesen Radar gebaut. Du kennst einen Fond, der fehlt, oder bist selbst Expertin? Dann schreib mir gern auf LinkedIn.</p>
-            <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Carolin auf LinkedIn ↗</a>
-          </div>
-        </section>
-      </div>
-    </div>
-  </div>
-
-  <script src="data/vcs.js?v=20261128e"></script>
-  <script src="assets/render.js?v=20261128e"></script>
-  <script src="assets/common.js?v=20261128e"></script>
-  <script src="assets/app.js?v=20261128e"></script>
+  <script src="data/vcs.js?v=20261203a"></script>
+  <script src="assets/render.js?v=20261203a"></script>
+  <script src="assets/common.js?v=20261203a"></script>
+  <script src="assets/app.js?v=20261203a"></script>
 </body>
 </html>
