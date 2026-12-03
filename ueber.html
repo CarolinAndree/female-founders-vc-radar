@@ -25,99 +25,139 @@
 </head>
 <body class="min-h-screen antialiased">
 
-  <header class="border-b border-ink">
-    <div class="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-3 sm:px-8">
-      <a href="index.html" class="flex items-center gap-3" aria-label="Female Founders VC Radar, Startseite">
-        <span class="block h-4 w-4 bg-accent" aria-hidden="true"></span>
-        <span class="hidden font-mono text-[11px] uppercase tracking-[0.12em] sm:inline">Female Founders VC Radar</span>
-      </a>
-      <nav class="flex items-center gap-2" aria-label="Hauptnavigation">
-        <span class="label mr-2 hidden lg:inline"><!-- prerender:updated -->Stand 27.11.2026<!-- /prerender:updated --></span>
-        <a href="index.html" class="btn">Kapital</a>
-        <a href="expertinnen.html" class="btn">Expertinnen</a>
-        <a href="ueber.html" class="btn is-active" aria-current="page">Über</a>
-        <button type="button" data-action="toggleTheme" class="btn" aria-label="Hell/Dunkel umschalten">◐</button>
-      </nav>
-    </div>
-  </header>
+  <div class="mx-auto grid max-w-[1440px] gap-2 p-2 lg:grid-cols-[22rem_1fr]">
 
-  <main class="mx-auto max-w-[1440px] px-4 sm:px-8">
-
-    <section class="grid grid-cols-12 gap-x-8 border-b border-ink py-16 sm:py-28">
-      <p class="label col-span-12 mb-6 lg:col-span-3 lg:mb-0 lg:pt-4">Index / Über den Radar</p>
-      <h1 class="col-span-12 text-[44px] font-bold leading-[0.95] tracking-[-0.04em] sm:text-7xl lg:col-span-9 lg:text-[96px]">Über den<br>Radar.</h1>
-    </section>
-
-    <!-- 01: die eine große Geste der Seite -->
-    <section class="grid grid-cols-12 gap-x-8 gap-y-6 border-b border-ink py-12 sm:py-20">
-      <h2 class="label col-span-12 lg:col-span-3">01 Warum</h2>
-      <div class="col-span-12 lg:col-span-9">
-        <p class="font-mono text-[120px] font-semibold leading-[0.85] tracking-tight text-accent sm:text-[200px] lg:text-[240px]">1&#8239;%</p>
-        <p class="label mt-6">Anteil rein weiblicher Teams am Wagniskapital in Deutschland 2025</p>
-        <p class="mt-10 max-w-2xl text-lg leading-relaxed">Laut <a href="https://www.ey.com/de_de/newsroom/2026/03/ey-startup-barometer-2026-gruenderinnen-und-gruender" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EY Startup-Barometer</a> flossen 2025 in Deutschland rund 94&nbsp;% des Wagniskapitals an rein männliche Gründungsteams. Rein weibliche Teams erhielten nur etwa 1&nbsp;%: 53 Mio. € von insgesamt 7,8 Mrd. €. Damit liegt Deutschland sogar unter dem europäischen Schnitt: Europaweit gingen 2024 laut <a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EU-Kommission</a> immerhin 2,5&nbsp;% an rein weibliche Teams.</p>
-      </div>
-    </section>
-
-    <section class="grid grid-cols-12 gap-x-8 gap-y-6 border-b border-ink py-12 sm:py-20">
-      <h2 class="label col-span-12 lg:col-span-3">02 Fokus</h2>
-      <div class="col-span-12 max-w-2xl space-y-5 text-lg leading-relaxed lg:col-span-9">
-        <p>Der Radar ist eine kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die nachweislich in Gründerinnen investieren: entweder ausschließlich oder mit einer belegten Quote von mindestens 30&nbsp;%. Es zählt, wer gründet, nicht das Thema. Jeder Eintrag ist öffentlich belegt.</p>
-        <p>Zusätzlich gibt es eine Liste von <a href="expertinnen.html" class="underline underline-offset-4 hover:text-accent">Expertinnen</a>. Denn neben der Finanzierung gibt es viele weitere Themen, die für Startups entscheidend sind: Verträge, Notariat und Exit.</p>
-      </div>
-    </section>
-
-    <section class="grid grid-cols-12 gap-x-8 gap-y-6 border-b border-ink py-12 sm:py-20">
-      <h2 class="label col-span-12 lg:col-span-3">03 Kategorien</h2>
-      <div class="col-span-12 max-w-3xl lg:col-span-9">
-        <h3 class="label mb-2">Fokus</h3>
-        <dl class="border-t border-ink">
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="flex items-center gap-2 font-semibold"><span class="mark mark-nur"></span>Nur Gründerinnen</dt><dd class="text-ink/75">investiert nur, wenn mindestens eine Frau zum Gründungsteam gehört</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="flex items-center gap-2 font-semibold"><span class="mark mark-quote"></span>Gründerinnen-Quote</dt><dd class="text-ink/75">mindestens 30&nbsp;% der Unternehmen im Portfolio haben eine Gründerin, öffentlich belegt</dd></div>
-        </dl>
-        <p class="mt-5 leading-relaxed text-ink/75">30&nbsp;% gilt als kritische Masse: Ab diesem Anteil ist eine Gruppe keine Ausnahme mehr, sondern prägt die Kultur mit. Zum Vergleich: 2024 ging in Europa nicht einmal jeder achte investierte Euro an Teams mit Gründerin (<a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EU-Kommission</a>). Fonds, die nur allgemein „Diversity“ versprechen, ohne eine Quote zu belegen, und Netzwerke, die nicht selbst investieren, nehmen wir nicht auf.</p>
-        <h3 class="label mb-2 mt-10">Art</h3>
-        <dl class="border-t border-ink">
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">VC-Fonds</dt><dd class="text-ink/75">investiert Eigenkapital aus einem Fonds</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Angel-Netzwerk</dt><dd class="text-ink/75">Business Angels, die einzeln oder gemeinsam investieren</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Programm</dt><dd class="text-ink/75">Accelerator, Förderprogramm oder Grant, meist ohne Beteiligung</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="grid grid-cols-12 gap-x-8 gap-y-6 border-b border-ink py-12 sm:py-20">
-      <h2 class="label col-span-12 lg:col-span-3">04 Methode</h2>
-      <div class="col-span-12 max-w-3xl lg:col-span-9">
-        <dl class="border-t border-ink">
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Quellen</dt><dd class="text-ink/75">Aufgenommen wird nur, was öffentlich belegt ist: auf der Website des Fonds, in Pressemitteilungen oder in der Fachpresse.</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Kriterium</dt><dd class="text-ink/75">Jeder Eintrag erfüllt eine der zwei Kategorien: nur Gründerinnen oder eine belegte Quote von mindestens 30&nbsp;%.</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Pflege</dt><dd class="text-ink/75">Laufend: Neue Fonds kommen dazu, veraltete Angaben werden korrigiert, und wer die Kriterien nicht mehr erfüllt, wird entfernt.</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Kontaktdaten</dt><dd class="text-ink/75">E-Mails stehen nur drin, wenn sie öffentlich auf der Website des Fonds stehen. Expertinnen werden nur mit ihrer ausdrücklichen Einwilligung aufgenommen.</dd></div>
-          <div class="grid gap-1 border-b border-ink/20 py-3 sm:grid-cols-[14rem_1fr] sm:gap-6"><dt class="font-semibold">Letzter Stand</dt><dd class="text-ink/75"><!-- prerender:date -->27.11.2026<!-- /prerender:date --></dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="grid grid-cols-12 gap-x-8 gap-y-6 border-b border-ink py-12 sm:py-20">
-      <h2 class="label col-span-12 lg:col-span-3">05 Korrekturen</h2>
-      <div class="col-span-12 max-w-2xl space-y-5 text-lg leading-relaxed lg:col-span-9">
-        <p>Ein Eintrag ist veraltet oder falsch? Schreib mir auf <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">LinkedIn</a>, dann korrigiere ich ihn.</p>
-        <p>Daten und Code liegen offen auf <a href="https://github.com/CarolinAndree/female-founders-vc-radar" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">GitHub</a>. Dort ist jede Änderung nachvollziehbar, und Korrekturen können direkt als Pull Request eingereicht werden.</p>
-      </div>
-    </section>
-
-    <section class="grid grid-cols-12 gap-x-8 gap-y-6 py-12 sm:py-20">
-      <h2 class="label col-span-12 lg:col-span-3">06 Von</h2>
-      <div class="col-span-12 max-w-2xl lg:col-span-9">
-        <div class="flex items-center gap-5">
-          <img src="assets/img/carolin.jpg?v=20261126d" alt="Carolin Andree" width="96" height="96" class="h-24 w-24 shrink-0 rounded-full border border-ink object-cover">
-          <p class="text-3xl font-bold leading-tight tracking-tight">Carolin Andree</p>
+    <!-- Linke Leiste: bleibt beim Scrollen stehen -->
+    <aside class="flex flex-col justify-between bg-ink/5 p-4 lg:sticky lg:top-2 lg:h-[calc(100vh-1rem)] lg:p-5">
+      <div class="flex items-center justify-between gap-2">
+        <a href="index.html" class="btn">← Zum Radar</a>
+        <div class="flex items-center gap-2">
+          <button type="button" data-action="toggleTheme" class="btn" aria-label="Hell/Dunkel umschalten">◐</button>
+          <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white">LinkedIn ↗</a>
         </div>
-        <p class="mt-8 text-lg leading-relaxed">Hi, ich bin Carolin. Ich habe selbst ein Startup in einem diversen Team mitaufgebaut und erfolgreich verkauft. Heute berate ich Startups in der Pre-Seed- und Seed-Phase. Diesen Radar habe ich gebaut, damit Gründerinnen schneller die Investor:innen finden, die wirklich in sie investieren. Du kennst einen Fonds, der fehlt, oder bist selbst Expertin? Dann schreib mir gern auf LinkedIn.</p>
-        <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn btn-accent mt-8">Carolin auf LinkedIn ↗</a>
       </div>
-    </section>
+      <nav class="hidden lg:block" aria-label="Auf dieser Seite">
+        <p class="text-2xl font-bold tracking-tight">Auf dieser Seite:</p>
+        <ul class="mt-4 space-y-4">
+          <li><p class="text-lg font-bold leading-tight tracking-tight">01 Warum</p><p class="text-sm text-ink/60">Warum es den Radar gibt</p><a href="#warum" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Lesen</a></li>
+          <li><p class="text-lg font-bold leading-tight tracking-tight">02 Fokus</p><p class="text-sm text-ink/60">Wer aufgenommen wird</p><a href="#fokus" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Lesen</a></li>
+          <li><p class="text-lg font-bold leading-tight tracking-tight">03 Kategorien</p><p class="text-sm text-ink/60">Nur Gründerinnen oder Quote</p><a href="#kategorien" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Lesen</a></li>
+          <li><p class="text-lg font-bold leading-tight tracking-tight">04 Methode</p><p class="text-sm text-ink/60">Wie geprüft und gepflegt wird</p><a href="#methode" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Lesen</a></li>
+          <li><p class="text-lg font-bold leading-tight tracking-tight">05 Korrekturen</p><p class="text-sm text-ink/60">Fehler gefunden?</p><a href="#korrekturen" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Lesen</a></li>
+          <li><p class="text-lg font-bold leading-tight tracking-tight">06 Von</p><p class="text-sm text-ink/60">Wer den Radar macht</p><a href="#von" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Lesen</a></li>
+        </ul>
+      </nav>
+    </aside>
 
-  </main>
+    <main class="min-w-0">
+
+      <!-- Titelbild: 100 Quadrate = 100 % des Wagniskapitals in Deutschland 2025 -->
+      <figure class="relative overflow-hidden bg-ink/5">
+        <div class="pointer-events-none absolute inset-x-4 inset-y-0 grid grid-cols-6 lg:inset-x-8 lg:grid-cols-12" aria-hidden="true">
+          <span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-x border-ink/10"></span>
+        </div>
+        <div class="relative grid items-end gap-10 px-4 pb-8 pt-20 sm:px-8 lg:grid-cols-[1fr_auto] lg:pb-12">
+          <p class="absolute left-4 top-4 bg-paper px-3 py-2 text-lg font-bold tracking-tight sm:left-8">Über den Radar</p>
+          <p class="text-[160px] font-bold leading-[0.8] tracking-[-0.06em] sm:text-[220px] lg:text-[280px]">1&#8239;%</p>
+          <div class="w-full max-w-[300px]">
+            <div class="grid grid-cols-10 gap-1" role="img" aria-label="100 Quadrate: 94 schwarz für rein männliche Teams, 5 grau für gemischte Teams, 1 rot für rein weibliche Teams"><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-accent"></span></div>
+            <ul class="mt-4 space-y-1 font-mono text-[11px] uppercase tracking-[0.1em]">
+              <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 bg-ink"></span>94&nbsp;% rein männlich</li>
+              <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 bg-ink/25"></span>5&nbsp;% gemischt</li>
+              <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 bg-accent"></span>1&nbsp;% rein weiblich</li>
+            </ul>
+          </div>
+        </div>
+        <figcaption class="sr-only">Wagniskapital in Deutschland 2025 nach Gründungsteam, Quelle: EY Startup-Barometer</figcaption>
+      </figure>
+
+      <div class="max-w-3xl px-2 py-12 sm:px-8 sm:py-16">
+        <h1 class="text-5xl font-bold leading-[0.95] tracking-[-0.04em] sm:text-7xl">Über den Radar.</h1>
+        <p class="mt-6 text-lg font-bold leading-snug sm:text-xl">Wer in Gründerinnen investiert, an einem Ort: kuratiert, öffentlich belegt und laufend gepflegt.</p>
+        <p class="label mt-6"><!-- prerender:updated -->Stand 27.11.2026<!-- /prerender:updated --><br>Von Carolin Andree</p>
+
+        <div class="mt-14 space-y-14">
+
+      <section id="warum" class="scroll-mt-4 border-t border-ink pt-8">
+        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">01 Warum</h2>
+        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
+          <p>Laut <a href="https://www.ey.com/de_de/newsroom/2026/03/ey-startup-barometer-2026-gruenderinnen-und-gruender" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EY Startup-Barometer</a> flossen 2025 in Deutschland rund 94&nbsp;% des Wagniskapitals an rein männliche Gründungsteams. Rein weibliche Teams erhielten nur etwa 1&nbsp;%: 53 Mio. € von insgesamt 7,8 Mrd. €.</p>
+          <p>Damit liegt Deutschland sogar unter dem europäischen Schnitt: Europaweit gingen 2024 laut <a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EU-Kommission</a> immerhin 2,5&nbsp;% an rein weibliche Teams.</p>
+        </div>
+      </section>
+
+
+      <section id="fokus" class="scroll-mt-4 border-t border-ink pt-8">
+        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">02 Fokus</h2>
+        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
+          <p>Der Radar ist eine kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die nachweislich in Gründerinnen investieren: entweder ausschließlich oder mit einer belegten Quote von mindestens 30&nbsp;%. Es zählt, wer gründet, nicht das Thema. Jeder Eintrag ist öffentlich belegt.</p>
+          <p>Zusätzlich gibt es eine Liste von <a href="expertinnen.html" class="underline underline-offset-4 hover:text-accent">Expertinnen</a>. Denn neben der Finanzierung gibt es viele weitere Themen, die für Startups entscheidend sind: Verträge, Notariat und Exit.</p>
+        </div>
+      </section>
+
+
+      <section id="kategorien" class="scroll-mt-4 border-t border-ink pt-8">
+        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">03 Kategorien</h2>
+        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
+          <table class="w-full border-collapse text-left text-sm">
+            <thead><tr class="bg-ink/5"><th class="px-3 py-2 font-semibold text-ink">Fokus</th><th class="px-3 py-2 font-semibold text-ink">Bedeutung</th></tr></thead>
+            <tbody>
+              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink"><span class="flex items-center gap-2"><span class="mark mark-nur"></span>Nur Gründerinnen</span></td><td class="px-3 py-3 align-top">investiert nur, wenn mindestens eine Frau zum Gründungsteam gehört</td></tr>
+              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink"><span class="flex items-center gap-2"><span class="mark mark-quote"></span>Gründerinnen-Quote</span></td><td class="px-3 py-3 align-top">mindestens 30&nbsp;% der Unternehmen im Portfolio haben eine Gründerin, öffentlich belegt</td></tr>
+            </tbody>
+          </table>
+          <p>30&nbsp;% gilt als kritische Masse: Ab diesem Anteil ist eine Gruppe keine Ausnahme mehr, sondern prägt die Kultur mit. Zum Vergleich: 2024 ging in Europa nicht einmal jeder achte investierte Euro an Teams mit Gründerin (<a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EU-Kommission</a>). Fonds, die nur allgemein „Diversity“ versprechen, ohne eine Quote zu belegen, und Netzwerke, die nicht selbst investieren, nehmen wir nicht auf.</p>
+          <table class="w-full border-collapse text-left text-sm">
+            <thead><tr class="bg-ink/5"><th class="px-3 py-2 font-semibold text-ink">Art</th><th class="px-3 py-2 font-semibold text-ink">Bedeutung</th></tr></thead>
+            <tbody>
+              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink">VC-Fonds</td><td class="px-3 py-3 align-top">investiert Eigenkapital aus einem Fonds</td></tr>
+              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink">Angel-Netzwerk</td><td class="px-3 py-3 align-top">Business Angels, die einzeln oder gemeinsam investieren</td></tr>
+              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink">Programm</td><td class="px-3 py-3 align-top">Accelerator, Förderprogramm oder Grant, meist ohne Beteiligung</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+
+      <section id="methode" class="scroll-mt-4 border-t border-ink pt-8">
+        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">04 Methode</h2>
+        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
+          <ul class="list-disc space-y-2 pl-5">
+            <li><b class="text-ink">Quellen:</b> Aufgenommen wird nur, was öffentlich belegt ist: auf der Website des Fonds, in Pressemitteilungen oder in der Fachpresse.</li>
+            <li><b class="text-ink">Kriterium:</b> Jeder Eintrag erfüllt eine der zwei Kategorien: nur Gründerinnen oder eine belegte Quote von mindestens 30&nbsp;%.</li>
+            <li><b class="text-ink">Pflege:</b> Laufend. Neue Fonds kommen dazu, veraltete Angaben werden korrigiert, und wer die Kriterien nicht mehr erfüllt, wird entfernt.</li>
+            <li><b class="text-ink">Kontaktdaten:</b> E-Mails stehen nur drin, wenn sie öffentlich auf der Website des Fonds stehen. Expertinnen werden nur mit ihrer ausdrücklichen Einwilligung aufgenommen.</li>
+            <li><b class="text-ink">Letzter Stand:</b> <!-- prerender:date -->27.11.2026<!-- /prerender:date --></li>
+          </ul>
+        </div>
+      </section>
+
+
+      <section id="korrekturen" class="scroll-mt-4 border-t border-ink pt-8">
+        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">05 Korrekturen</h2>
+        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
+          <p>Ein Eintrag ist veraltet oder falsch? Schreib mir auf <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">LinkedIn</a>, dann korrigiere ich ihn.</p>
+          <p>Daten und Code liegen offen auf <a href="https://github.com/CarolinAndree/female-founders-vc-radar" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">GitHub</a>. Dort ist jede Änderung nachvollziehbar, und Korrekturen können direkt als Pull Request eingereicht werden.</p>
+        </div>
+      </section>
+
+
+      <section id="von" class="scroll-mt-4 border-t border-ink pt-8">
+        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">06 Von</h2>
+        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
+          <div class="flex items-center gap-5">
+            <img src="assets/img/carolin.jpg?v=20261126d" alt="Carolin Andree" width="96" height="96" class="h-24 w-24 shrink-0 rounded-full border border-ink object-cover">
+            <p class="text-2xl font-bold leading-tight tracking-tight text-ink">Carolin Andree</p>
+          </div>
+          <p>Hi, ich bin Carolin. Ich habe selbst ein Startup in einem diversen Team mitaufgebaut und erfolgreich verkauft. Heute berate ich Startups in der Pre-Seed- und Seed-Phase. Diesen Radar habe ich gebaut, damit Gründerinnen schneller die Investor:innen finden, die wirklich in sie investieren. Du kennst einen Fonds, der fehlt, oder bist selbst Expertin? Dann schreib mir gern auf LinkedIn.</p>
+          <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Carolin auf LinkedIn ↗</a>
+        </div>
+      </section>
+
+        </div>
+      </div>
+    </main>
+  </div>
 
   <footer class="border-t border-ink">
     <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-3 px-4 py-5 sm:px-8">
