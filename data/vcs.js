@@ -516,7 +516,7 @@ window.VC_DATA = [
     region: "Afrika", country: "Afrika (pan-afrikanisch)", city: "",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Tech-Startups in Afrika, Ziel: 50 % des Fonds in von Frauen gegründete oder geführte Startups",
-    quota: "56 % des Portfolios von Frauen gegründet oder geführt (Stand 2024)",
+    quota: "Ca. 30 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 20, eigene Zählung, Stand Dezember 2026). Janngo selbst nennt 56 %, zählt dabei aber auch von Frauen geführte Firmen mit.",
     stages: ["Seed", "Series A"],
     ticket: "",
     sectors: "Tech-Plattformen, KMU, SDGs",
