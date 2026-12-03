@@ -588,5 +588,22 @@ window.VC_DATA = [
     email: "",
     people: [],
     description: "TIME100 Most Influential Companies 2025."
+  },
+  {
+    id: "five35",
+    name: "Five35 Ventures",
+    website: "https://five35.ventures/",
+    contactUrl: "https://five35.ventures/contact-us/",
+    region: "Afrika", country: "Mauritius", city: "",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "„Female focused“: Frauen in Gründung, Führung oder Team oder als Zielgruppe; tech-basierte B2B- und B2B2C-Startups in Afrika",
+    quota: "Mindestens 44 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 16, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "",
+    sectors: "Sektor-agnostisch, u. a. Health, Logistik, Agritech, Future of Work",
+    fundSize: "Ziel $ 30 Mio., erstes Closing erreicht (Anker: MEDA)",
+    email: "info@five35.ventures",
+    people: [{ name: "Hema Vallabh", role: "General Partner" }],
+    description: "Kapitalarm von WomHub, einem panafrikanischen Netzwerk für Gründerinnen in MINT. Sitz auf Mauritius, investiert in ganz Afrika."
   }
 ];
