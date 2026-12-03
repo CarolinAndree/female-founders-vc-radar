@@ -6,7 +6,7 @@
 
 [Live ansehen](https://gruenderinnen-radar.de/)
 
-![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-35-111111)
+![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-31-111111)
 ![Cookies](https://img.shields.io/badge/Cookies-keine-111111)
 ![Tracking](https://img.shields.io/badge/Tracking-keins-111111)
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-e2231a)
@@ -79,6 +79,7 @@ Alle Einträge stehen in [`data/vcs.js`](data/vcs.js). Neuen Eintrag anlegen: vo
 Regeln für Einträge:
 
 - **Es zählt, wer gründet, nicht das Thema:** Aufgenommen wird nur, wer ausschließlich in Teams mit Gründerin investiert oder eine Gründerinnen-Quote von mindestens 30 % öffentlich belegt. Fonds, die nur in Frauen-Themen investieren (z. B. Women's Health), und Netzwerke, die nicht selbst investieren, werden nicht aufgenommen.
+- **Nur aktive Investor:innen:** Aufgenommen werden nur Fonds und Programme mit einer belegten Neuinvestition oder offenen Ausschreibung in den letzten 18 Monaten. Wer nur noch das bestehende Portfolio betreut oder ein Programm eingestellt hat, wird entfernt.
 - **Quelle angeben:** Die Angaben müssen öffentlich überprüfbar sein (Website des Fonds, Pressemitteilung, Fachpresse).
 - **E-Mail** nur, wenn sie öffentlich auf der Website des Fonds steht.
 - **LinkedIn-Profil** nur, wenn es eindeutig zur Person gehört, sonst weglassen, die Seite erzeugt dann eine Suche.

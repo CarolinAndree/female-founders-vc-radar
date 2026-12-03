@@ -10,6 +10,7 @@
 //            "Gründerinnen-Quote"  = mind. 30 % der Portfolio-Unternehmen mit Gründerin, öffentlich belegt
 //   quota:   nur bei "Gründerinnen-Quote": der öffentliche Beleg, warum der Fonds im Radar steht
 //   Nicht aufgenommen: Netzwerke, die nicht selbst investieren, und Fonds ohne belegbare Quote.
+//   Nur aktiv: belegte Neuinvestition oder offene Ausschreibung in den letzten 18 Monaten, sonst entfernen.
 //   stages:  ["Pre-Seed","Seed","Series A","Growth"]
 
 window.LAST_UPDATED = "2026-12-03";
@@ -226,22 +227,6 @@ window.VC_DATA = [
     description: "Programm des European Innovation Council inkl. Mentoring & Coaching. Wöchentliche Cut-offs (dienstags 17 Uhr) bis voraussichtlich Sommer 2027. Fristen auf der offiziellen Seite prüfen."
   },
   {
-    id: "female-foundry",
-    name: "Female Foundry: Visionaries AI Incubator",
-    website: "https://www.femalefoundry.co/",
-    contactUrl: "",
-    region: "Europa", country: "Großbritannien", city: "London",
-    type: "Programm", focus: "Nur Gründerinnen",
-    criterion: "Female-founded AI-Startups (mit Google Cloud)",
-    stages: ["Pre-Seed", "Seed", "Series A"],
-    ticket: "",
-    sectors: "AI",
-    fundSize: "",
-    email: "",
-    people: [{ name: "Agata Nowicka", role: "Founder" }],
-    description: "Inkubator und Community für Gründerinnen in Europa. Kohorten-Termine auf der Website prüfen."
-  },
-  {
     id: "founderland",
     name: "Founderland",
     website: "https://www.founderland.org/",
@@ -322,22 +307,6 @@ window.VC_DATA = [
     email: "",
     people: [],
     description: "Einer der aktivsten Fonds für Gründerinnen und Mixed-Gender-Teams."
-  },
-  {
-    id: "mergelane",
-    name: "MergeLane",
-    website: "https://www.mergelane.com/",
-    contactUrl: "",
-    region: "Nordamerika", country: "USA", city: "Boulder",
-    type: "VC-Fonds", focus: "Nur Gründerinnen",
-    criterion: "Mind. eine Frau in der Führung",
-    stages: ["Pre-Seed", "Seed"],
-    ticket: "",
-    sectors: "Sektor-agnostisch",
-    fundSize: "",
-    email: "",
-    people: [],
-    description: ""
   },
   {
     id: "chloe-capital",
@@ -452,22 +421,6 @@ window.VC_DATA = [
     description: "Seit 2000 aktiv, Angels + Fonds."
   },
   {
-    id: "pipeline-angels",
-    name: "Pipeline Angels",
-    website: "https://www.pipelineangels.org/",
-    contactUrl: "",
-    region: "Nordamerika", country: "USA", city: "",
-    type: "Angel-Netzwerk", focus: "Nur Gründerinnen",
-    criterion: "Nur Gründerinnen und nicht-binäre Gründer:innen",
-    stages: ["Pre-Seed", "Seed"],
-    ticket: "Angel-Tickets",
-    sectors: "Sektor-agnostisch",
-    fundSize: "",
-    email: "info@pipelineangels.org",
-    people: [],
-    description: ""
-  },
-  {
     id: "standup",
     name: "StandUp Ventures",
     website: "https://www.standupvc.com/",
@@ -482,23 +435,6 @@ window.VC_DATA = [
     email: "info@standupvc.com",
     people: [],
     description: ""
-  },
-  {
-    id: "backstage",
-    name: "Backstage Capital",
-    website: "https://backstagecapital.com/",
-    contactUrl: "",
-    region: "Nordamerika", country: "USA", city: "",
-    type: "VC-Fonds", focus: "Gründerinnen-Quote",
-    criterion: "Unterrepräsentierte Gründer:innen (Frauen, People of Colour, LGBTQ+)",
-    quota: "Rund 62 % der Investments in von Frauen gegründete Startups",
-    stages: ["Pre-Seed"],
-    ticket: "",
-    sectors: "Sektor-agnostisch",
-    fundSize: "",
-    email: "",
-    people: [{ name: "Arlan Hamilton", role: "Founder" }],
-    description: "Aktuelle Investment-Aktivität vor dem Pitch prüfen."
   },
   {
     id: "gingerbread",
