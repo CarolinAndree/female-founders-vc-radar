@@ -35,7 +35,7 @@ function page(file, parts) {
 }
 
 const vc = loadData('data/vcs.js');
-const vcs = vc.VC_DATA;
+const vcs = RV.byName(vc.VC_DATA);
 page('index.html', {
   updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
   total: String(vcs.length),

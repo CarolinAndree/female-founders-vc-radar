@@ -2,10 +2,10 @@
 // Zeichnen: render.js (RV), Seiten-Helfer: common.js (RC).
 (function () {
   'use strict';
-  const { FOCUS_MARK, vcRow, vcCard, vcCount } = window.RV;
+  const { FOCUS_MARK, vcRow, vcCard, vcCount, byName } = window.RV;
   const { $, fillSelect, chipsHtml, nextSort, markSort, actions } = window.RC;
 
-  const DATA = (window.VC_DATA || []).slice();
+  const DATA = byName(window.VC_DATA || []);
   const STAGES = ['Pre-Seed', 'Seed', 'Series A', 'Growth'];
   const REGION_LABEL = {
     ALL: 'Alle', Deutschland: 'Deutschland', Europa: 'Europa (ohne DE)', WORLD: 'Rest der Welt',

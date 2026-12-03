@@ -169,9 +169,11 @@
   // Zahl und Beschriftung über der Liste
   const vcCount = (n, total) => (n === 1 ? 'Eintrag' : 'Einträge') + ' gefunden' + (n === total ? '' : ' von ' + total);
   const expertCount = (n, total) => (n === 1 ? 'Expertin' : 'Expertinnen') + (n === total ? '' : ' von ' + total);
+  // Standard-Reihenfolge der Liste: alphabetisch nach Name (deutsche Sortierung)
+  const byName = list => list.slice().sort((a, b) => a.name.localeCompare(b.name, 'de'));
   const updatedText = date => 'Stand ' + new Date(date).toLocaleDateString('de-DE');
 
-  const api = { esc, safeUrl, host, extLink, ICON, FOCUS_MARK, vcRow, vcCard, vcCount, expertRow, expertCard, expertCount, updatedText };
+  const api = { esc, safeUrl, host, extLink, ICON, FOCUS_MARK, vcRow, vcCard, vcCount, byName, expertRow, expertCard, expertCount, updatedText };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else window.RV = api;
 })();
