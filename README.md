@@ -64,7 +64,7 @@ Es gibt Investor:innen, die das ändern wollen, aber sie sind schwer zu finden. 
 
 ## Schnellstart
 
-Keine Installation nötig: `index.html` im Browser öffnen. Oder als lokaler Server:
+Als lokaler Server starten (die Links zeigen auf `/`, deshalb nicht per Doppelklick öffnen):
 
 ```bash
 python3 -m http.server 3344
