@@ -29,12 +29,13 @@
     ? '<div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">' + label + '</dt><dd>' + value + '</dd></div>'
     : '';
 
-  // Gemeinsamer Rahmen für Tabellenzeile (Desktop) und Karte (Handy)
+  // Gemeinsamer Rahmen für Tabellenzeile (Desktop) und Karte (Handy).
+  // Die Details stehen immer im HTML (für Suchmaschinen und KI-Crawler), zugeklappt per hidden-Attribut.
   const row = (id, open, cells, detail) =>
     '<tr data-toggle="' + esc(id) + '" class="cursor-pointer border-b border-ink/20 align-top hover:bg-ink/5 ' + (open ? 'open' : '') + '">' +
       cells.map(c => '<td class="py-4 pr-4' + (c.cls ? ' ' + c.cls : '') + '">' + c.html + '</td>').join('') +
       '<td class="py-4 text-right font-mono text-lg leading-none"><span class="toggle-sign" aria-hidden="true"></span></td></tr>' +
-    (open ? '<tr class="border-b border-ink"><td colspan="' + (cells.length + 1) + '">' + detail() + '</td></tr>' : '');
+    '<tr class="border-b border-ink"' + (open ? '' : ' hidden') + '><td colspan="' + (cells.length + 1) + '">' + detail() + '</td></tr>';
 
   const card = (id, open, title, sub, meta, contact, detail) =>
     '<article class="border-b border-ink/20 py-5 ' + (open ? 'open' : '') + '">' +
@@ -45,7 +46,7 @@
       '</div>' +
       '<div class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">' + meta + '</div>' +
       '<div class="mt-3">' + contact + '</div>' +
-      (open ? '<div class="mt-2 border-t border-ink">' + detail() + '</div>' : '') +
+      '<div class="mt-2 border-t border-ink"' + (open ? '' : ' hidden') + '>' + detail() + '</div>' +
     '</article>';
 
   const nameCell = (name, sub) =>
