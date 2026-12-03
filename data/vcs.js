@@ -12,7 +12,7 @@
 //   Nicht aufgenommen: Netzwerke, die nicht selbst investieren, und Fonds ohne belegbare Quote.
 //   stages:  ["Pre-Seed","Seed","Series A","Growth"]
 
-window.LAST_UPDATED = "2026-11-27";
+window.LAST_UPDATED = "2026-12-03";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -515,6 +515,26 @@ window.VC_DATA = [
     email: "",
     people: [{ name: "Linnea Roberts", role: "Founder & CEO" }],
     description: "Investiert in „Female Founders & Funders“, von Early Stage bis Growth."
+  },
+  {
+    id: "bbg-ventures",
+    name: "BBG Ventures",
+    website: "https://www.bbgventures.com/",
+    contactUrl: "",
+    region: "Nordamerika", country: "USA", city: "New York",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Diverse Gründer:innen mit eigener Erfahrung im Problem („lived experience“), B2B und B2C",
+    quota: "82 % der Portfolio-Firmen mit mindestens einer Gründerin (50 von 61, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "$ 500k bis 2 Mio.",
+    sectors: "Health, Work, Vertical AI, Consumer, Fintech, Climate",
+    fundSize: "$ 60 Mio. (2024)",
+    email: "hello@bbgventures.com",
+    people: [
+      { name: "Nisha Dua", role: "Co-Founder & Managing Partner" },
+      { name: "Susan Lyne", role: "Co-Founder & Managing Partner" }
+    ],
+    description: "Investierte bis 2024 nur in Teams mit mindestens einer Gründerin, seitdem in diverse Gründer:innen."
   },
 
   // ───────────────────────── ASIEN-PAZIFIK ─────────────────────────
