@@ -78,11 +78,11 @@ window.VC_DATA = [
     region: "Europa", country: "Dänemark", city: "Kopenhagen",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Mehrheit der Anteile bei Gründer:innen, die Frauen oder anderweitig unterrepräsentiert sind",
-    quota: "75 % der Portfolio-Teams rein weiblich gegründet (Stand 2023)",
+    quota: "Mindestens 70 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 20, Portfolio-Seite plus 5 neuere Investments, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "",
     sectors: "Impact Tech: Klima, Gesundheit, Bildung",
-    fundSize: "Fund II: Ziel € 80 Mio.",
+    fundSize: "Fund II: Ziel € 80 Mio., zweites Closing im April 2026",
     email: "hello@unconventional.vc",
     people: [
       { name: "Thea Messel", role: "General Partner", linkedin: "https://dk.linkedin.com/in/theamessel" },
