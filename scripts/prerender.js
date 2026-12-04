@@ -66,7 +66,7 @@ page('index.html', {
     dateModified: vc.LAST_UPDATED,
     creator: PERSON,
     publisher: { '@type': 'Organization', name: 'SmoochyPod UG (haftungsbeschränkt)' },
-    hasPart: {
+    about: {
       '@type': 'ItemList',
       numberOfItems: vcs.length,
       itemListElement: vcs.map((d, i) => ({
