@@ -13,7 +13,7 @@
 //   Nur aktiv: belegte Neuinvestition oder offene Ausschreibung in den letzten 18 Monaten, sonst entfernen.
 //   stages:  ["Pre-Seed","Seed","Series A","Growth"]
 
-window.LAST_UPDATED = "2026-12-03";
+window.LAST_UPDATED = "2026-12-04";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -48,6 +48,48 @@ window.VC_DATA = [
     email: "",
     people: [{ name: "Katrin Robeck", role: "Managing Director, IBB Ventures" }],
     description: "Aufsatz auf den Berliner Pre-Seed-Fonds B# („be sharp“) der Investitionsbank Berlin: zusätzliches Kapital für Deep-Tech-Teams mit Gründerin."
+  },
+  {
+    id: "ananda",
+    name: "Ananda Impact Ventures",
+    website: "https://ananda.vc/",
+    contactUrl: "",
+    region: "Deutschland", country: "Deutschland", city: "München",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Impact-Startups mit Frontier-Technologie in Europa, die ganze Systeme verändern",
+    quota: "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 28, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed", "Series A"],
+    ticket: "€ 0,5 bis 3 Mio. Erstinvestment, bis zu € 8 Mio. insgesamt",
+    sectors: "Klima und Energie, Industrie, Natur und Biodiversität, Gesundheit, FemTech, Biosicherheit",
+    fundSize: "Fund V: erstes Closing € 73 Mio. (Januar 2026)",
+    email: "info@ananda.vc",
+    people: [
+      { name: "Florian Erber", role: "General Partner & Founder" },
+      { name: "Johannes Weber", role: "General Partner & Founder" },
+      { name: "Zoe Peden", role: "Partner" },
+      { name: "Bernd Klosterkemper", role: "Partner" }
+    ],
+    description: "Impact-VC seit 2010 mit rund € 270 Mio. in fünf Fonds. Investiert europaweit früh in Technologien für Klima, Natur und Gesundheit."
+  },
+  {
+    id: "green-generation-fund",
+    name: "Green Generation Fund",
+    website: "https://www.ggf.vc/",
+    contactUrl: "",
+    region: "Deutschland", country: "Deutschland", city: "Berlin",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Food-, Agrar-, Energie- und Ressourcen-Tech; 70 % Europa, 30 % weltweit",
+    quota: "Mindestens 35 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 26, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed", "Series A"],
+    ticket: "€ 500k bis 2,5 Mio.",
+    sectors: "Food, Landwirtschaft, Energie, Ressourcen; Deep Tech, KI, Consumer",
+    fundSize: "€ 100 Mio. (2022)",
+    email: "info@ggf.vc",
+    people: [
+      { name: "Dr. Manon Sarah Littek", role: "Co-Founder & Partner", linkedin: "https://www.linkedin.com/in/dr-manon-sarah-littek-51353a39" },
+      { name: "Janna Ensthaler", role: "Co-Founder & Partner" }
+    ],
+    description: "2022 als erster von Frauen geführter Foodtech- und Greentech-VC Deutschlands gegründet. Unterstützt von EIF und KfW Capital."
   },
 
   // ───────────────────────── EUROPA ─────────────────────────
