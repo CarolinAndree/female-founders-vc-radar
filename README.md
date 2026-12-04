@@ -112,7 +112,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── app.css         Gebautes CSS (Tailwind)
 │   ├── fonts/          DM Sans, JetBrains Mono
 │   └── img/            Porträt, Vorschaubild für Links (og.png)
-├── scripts/prerender.js  Schreibt die Einträge beim Build fertig ins HTML
+├── scripts/prerender.js  Schreibt Einträge ins HTML, setzt Versionsnummern
 └── src/input.css       Quelle für assets/app.css
 ```
 
@@ -125,14 +125,13 @@ npm install
 npm run build
 ```
 
-`npm run build` macht zwei Dinge:
+`npm run build` macht drei Dinge:
 
-1. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten, zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
-2. **CSS bauen** (Tailwind) nach `assets/app.css`.
+1. **CSS bauen** (Tailwind) nach `assets/app.css`.
+2. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten, zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+3. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).
-
-Danach die Versionsnummer `?v=…` in den fünf HTML-Dateien erhöhen (z. B. auf das aktuelle Datum). Dann laden Browser die neue Fassung statt einer zwischengespeicherten.
 
 ## Veröffentlichen
 

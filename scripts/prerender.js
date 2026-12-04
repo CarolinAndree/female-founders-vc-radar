@@ -1,10 +1,11 @@
 // Schreibt die Einträge vorab als fertiges HTML in index.html und expertinnen.html,
-// dazu das Stand-Datum in ueber.html.
+// dazu das Stand-Datum in ueber.html. Setzt außerdem in allen Seiten die Versionsnummer ?v= der Dateien.
 // So sehen auch Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste, ohne JavaScript.
 // Im Browser übernimmt danach assets/app.js bzw. assets/expertinnen.js (Filter, Suche, Aufklappen).
 // Nutzt nur Node selbst und dieselben Bausteine wie der Browser (assets/render.js).
 'use strict';
 
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -58,3 +59,15 @@ page('ueber.html', {
   updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
   date: RV.esc(new Date(vc.LAST_UPDATED).toLocaleDateString('de-DE'))
 });
+
+// Versionsnummer ?v= = Fingerabdruck des Dateiinhalts: ändert sich nur, wenn sich die Datei ändert.
+// So laden Browser nach einer Änderung die neue Fassung statt einer zwischengespeicherten.
+// Muss nach dem CSS-Build laufen (siehe package.json), damit app.css schon fertig ist.
+const hashOf = file => crypto.createHash('sha256').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 10);
+for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html']) {
+  const p = path.join(root, file);
+  const html = fs.readFileSync(p, 'utf8');
+  const next = html.replace(/="([\w./-]+)\?v=[\w]*"/g, (m, asset) => '="' + asset + '?v=' + hashOf(asset) + '"');
+  if (next !== html) fs.writeFileSync(p, next);
+}
+console.log('Versionsnummern gesetzt');
