@@ -1,5 +1,5 @@
 // Schreibt die Einträge vorab als fertiges HTML in index.html und expertinnen.html,
-// dazu das Stand-Datum in ueber.html. Setzt außerdem in allen Seiten die Versionsnummer ?v= der Dateien.
+// dazu das Stand-Datum in ueber.html und die strukturierten Daten (JSON-LD). Setzt außerdem in allen Seiten die Versionsnummer ?v= der Dateien.
 // So sehen auch Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste, ohne JavaScript.
 // Im Browser übernimmt danach assets/app.js bzw. assets/expertinnen.js (Filter, Suche, Aufklappen).
 // Nutzt nur Node selbst und dieselben Bausteine wie der Browser (assets/render.js).
@@ -35,9 +35,46 @@ function page(file, parts) {
   console.log('vorgerendert: ' + file);
 }
 
+// Strukturierte Daten (JSON-LD) für Suchmaschinen: wird nur gelesen, nie ausgeführt, daher ohne CSP-Ausnahme.
+// Enthält nur die Fonds, bewusst keine Angaben zu den Expertinnen.
+const SITE = 'https://gruenderinnen-radar.de/';
+const PERSON = {
+  '@type': 'Person',
+  '@id': SITE + 'ueber.html#von',
+  name: 'Carolin Andree',
+  url: SITE + 'ueber.html',
+  sameAs: ['https://www.linkedin.com/in/carolinandree/', 'https://github.com/CarolinAndree']
+};
+// "<" maskieren, damit nichts im Text das <script>-Element vorzeitig schließen kann
+const jsonLd = obj => '<script type="application/ld+json">' +
+  JSON.stringify({ '@context': 'https://schema.org', ...obj }).replace(/</g, '\\u003c') + '</script>';
+
 const vc = loadData('data/vcs.js');
 const vcs = RV.byName(vc.VC_DATA);
 page('index.html', {
+  jsonld: jsonLd({
+    '@type': 'Dataset',
+    name: 'Female Founders VC Radar',
+    alternateName: 'Gründerinnen-Radar',
+    description: 'Kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die in Gründerinnen investieren: ' +
+      'nur mit mindestens einer Gründerin im Team oder mit öffentlich belegter Gründerinnen-Quote von mindestens 30 %. ' +
+      'Mit Region, Phase, Kriterium und Kontaktweg, jeder Eintrag öffentlich belegt.',
+    url: SITE,
+    inLanguage: 'de',
+    isAccessibleForFree: true,
+    license: 'https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/LICENSE',
+    dateModified: vc.LAST_UPDATED,
+    creator: PERSON,
+    publisher: { '@type': 'Organization', name: 'SmoochyPod UG (haftungsbeschränkt)' },
+    hasPart: {
+      '@type': 'ItemList',
+      numberOfItems: vcs.length,
+      itemListElement: vcs.map((d, i) => ({
+        '@type': 'ListItem', position: i + 1,
+        item: { '@type': 'Organization', name: d.name, url: d.website }
+      }))
+    }
+  }),
   updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
   total: String(vcs.length),
   label: RV.esc(RV.vcCount(vcs.length, vcs.length)),
@@ -56,6 +93,7 @@ page('expertinnen.html', {
 });
 
 page('ueber.html', {
+  jsonld: jsonLd(PERSON),
   updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
   date: RV.esc(new Date(vc.LAST_UPDATED).toLocaleDateString('de-DE'))
 });

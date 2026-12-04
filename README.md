@@ -128,7 +128,7 @@ npm run build
 `npm run build` macht drei Dinge:
 
 1. **CSS bauen** (Tailwind) nach `assets/app.css`.
-2. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten, zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+2. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten, dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
 3. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).
@@ -145,6 +145,8 @@ Kuratiert aus öffentlich zugänglichen Quellen, ohne Gewähr. Kriterien, Ticket
 ## Lizenz
 
 Code und Daten: [MIT](LICENSE) © 2026 SmoochyPod UG (haftungsbeschränkt)
+
+Ausgenommen sind die Angaben zu den Expertinnen.
 
 Mitgelieferte Drittanbieter-Dateien behalten ihre eigenen Lizenzen:
 [DM Sans](https://fonts.google.com/specimen/DM+Sans/license) und [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt) (SIL Open Font License 1.1) ·
