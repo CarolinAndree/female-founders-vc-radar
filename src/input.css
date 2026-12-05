@@ -49,6 +49,18 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .chip { @apply inline-flex items-center gap-2 border border-ink bg-ink px-2.5 py-1 font-mono text-[11px] text-paper hover:bg-accent hover:border-accent; }
   /* Quadratischer Icon-Knopf */
   .icon-btn { @apply inline-flex h-8 w-8 items-center justify-center border border-ink/30 hover:border-ink hover:bg-ink hover:text-paper; }
+  /* Einträge der Liste: Tabellenzeile auf dem Desktop, Karte auf dem Handy (eine Markup-Version für beides) */
+  .entry { @apply cursor-pointer border-b border-ink/20 align-top hover:bg-ink/5 max-md:flex max-md:flex-wrap max-md:items-center max-md:gap-x-3 max-md:py-5; }
+  .cell { @apply py-4 pr-4 max-md:p-0; }
+  .cell-name { @apply max-md:order-1 max-md:basis-[calc(100%-2.75rem)] max-md:self-start; }
+  .cell-toggle { @apply py-4 text-right font-mono text-lg leading-none max-md:order-2 max-md:w-8 max-md:self-start max-md:p-0 max-md:text-xl; }
+  .cell-meta { @apply max-md:order-3 max-md:mt-3; }
+  .cell-contact { @apply max-md:order-4 max-md:mt-3 max-md:basis-full; }
+  .cell-wide { @apply max-md:hidden; }
+  .toggle-btn { @apply text-left text-base font-bold leading-tight tracking-tight max-md:text-lg; }
+  .entry.open { @apply max-md:border-ink; }
+  .entry-detail { @apply border-b border-ink; }
+  .detail-grid { @apply grid cursor-default grid-cols-12 gap-y-8 py-8 text-sm sm:gap-x-8; }
   /* Markierung für die Fokus-Kategorie */
   .mark { @apply inline-block h-2.5 w-2.5 shrink-0; }
   .mark-nur { @apply bg-accent; }
@@ -69,6 +81,12 @@ select.field option { background: rgb(var(--paper)); color: rgb(var(--ink)); }
 .is-active { background: rgb(var(--ink)); color: rgb(var(--paper)); }
 .is-active .label { color: rgb(var(--paper) / .7); }
 .is-active .text-accent { color: rgb(var(--paper)); }
+
+/* Handy: Tabelle wird zur Kartenliste (Kopfzeile aus, Zeilen als Blöcke) */
+@media (max-width: 767.98px) {
+  .entries, .entries > tbody, .entry-detail:not([hidden]), .entry-detail > td { display: block; }
+  .entries > thead { display: none; }
+}
 
 .toggle-sign::before { content: '+'; }
 .open .toggle-sign::before { content: '\2212'; }

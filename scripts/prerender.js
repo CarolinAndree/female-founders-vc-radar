@@ -81,7 +81,6 @@ page('index.html', {
   total: String(vcs.length),
   label: RV.esc(RV.vcCount(vcs.length, vcs.length)),
   rows: vcs.map(d => RV.vcRow(d, false)).join(''),
-  cards: vcs.map(d => RV.vcCard(d, false)).join(''),
   stand
 });
 
@@ -92,7 +91,6 @@ page('expertinnen.html', {
   total: String(experts.length),
   label: RV.esc(RV.expertCount(experts.length, experts.length)),
   rows: experts.map(e => RV.expertRow(e, false)).join(''),
-  cards: experts.map(e => RV.expertCard(e, false)).join(''),
   stand
 });
 

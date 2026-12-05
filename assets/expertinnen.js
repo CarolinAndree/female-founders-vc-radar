@@ -2,8 +2,8 @@
 // Zeichnen: render.js (RV), Seiten-Helfer: common.js (RC).
 (function () {
   'use strict';
-  const { esc, expertRow, expertCard, expertCount } = window.RV;
-  const { $, fillSelect, chipsHtml, nextSort, markSort, actions } = window.RC;
+  const { esc, expertRow, expertCount } = window.RV;
+  const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, actions } = window.RC;
 
   const DATA = (window.EXPERT_DATA || []).slice();
   const PHASES = ['Gründung', 'Finanzierung', 'Wachstum', 'Exit'];
@@ -68,11 +68,9 @@
     $('chips').innerHTML = chipsHtml(activeFilters());
 
     $('emptyState').hidden = list.length > 0;
-    $('tableWrap').classList.toggle('md:block', list.length > 0);
-    $('mobileList').classList.toggle('hidden', list.length === 0);
+    $('tableWrap').hidden = list.length === 0;
 
     $('tbody').innerHTML = list.map(e => expertRow(e, state.open.has(e.id))).join('');
-    $('mobileList').innerHTML = list.map(e => expertCard(e, state.open.has(e.id))).join('');
   }
 
   // ───────── Aktionen ─────────
@@ -102,13 +100,9 @@
     if (clear) return clearFilter(clear.dataset.clear);
     const sortBtn = e.target.closest('button[data-sort]');
     if (sortBtn) { state.sort = nextSort(state.sort, sortBtn.dataset.sort); return render(); }
-    if (e.target.closest('a, select, input, button')) return;
+    if (e.target.closest('a, select, input, button:not(.toggle-btn)')) return;
     const row = e.target.closest('[data-toggle]');
-    if (row) {
-      const id = row.dataset.toggle;
-      state.open.has(id) ? state.open.delete(id) : state.open.add(id);
-      render();
-    }
+    if (row) toggleEntry(state.open, row.dataset.toggle);
   };
 
   // ───────── Start ─────────

@@ -35,28 +35,19 @@
     ? '<div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">' + label + '</dt><dd>' + value + '</dd></div>'
     : '';
 
-  // Gemeinsamer Rahmen für Tabellenzeile (Desktop) und Karte (Handy).
+  // Ein Eintrag = eine Tabellenzeile plus Detailzeile. Auf dem Desktop eine Tabelle, auf dem Handy
+  // ordnet das CSS dieselben Zellen als Karte an (Klassen .entry und .cell-* in src/input.css).
   // Die Details stehen immer im HTML (für Suchmaschinen und KI-Crawler), zugeklappt per hidden-Attribut.
-  const row = (id, open, cells, detail) =>
-    '<tr data-toggle="' + esc(id) + '" class="cursor-pointer border-b border-ink/20 align-top hover:bg-ink/5 ' + (open ? 'open' : '') + '">' +
-      cells.map(c => '<td class="py-4 pr-4' + (c.cls ? ' ' + c.cls : '') + '">' + c.html + '</td>').join('') +
-      '<td class="py-4 text-right font-mono text-lg leading-none"><span class="toggle-sign" aria-hidden="true"></span></td></tr>' +
-    '<tr class="border-b border-ink"' + (open ? '' : ' hidden') + '><td colspan="' + (cells.length + 1) + '">' + detail() + '</td></tr>';
-
-  const card = (id, open, title, sub, meta, contact, detail) =>
-    '<article class="border-b border-ink/20 py-5 ' + (open ? 'open' : '') + '">' +
-      '<div class="flex cursor-pointer items-start justify-between gap-4" data-toggle="' + esc(id) + '">' +
-        '<div class="min-w-0"><p class="text-lg font-bold leading-tight tracking-tight">' + esc(title) + '</p>' +
-          '<p class="mt-1 text-xs text-ink/55">' + sub + '</p></div>' +
-        '<span class="toggle-sign font-mono text-xl leading-none" aria-hidden="true"></span>' +
-      '</div>' +
-      '<div class="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">' + meta + '</div>' +
-      '<div class="mt-3">' + contact + '</div>' +
-      '<div class="mt-2 border-t border-ink"' + (open ? '' : ' hidden') + '>' + detail() + '</div>' +
-    '</article>';
-
-  const nameCell = (name, sub) =>
-    '<div class="text-base font-bold leading-tight tracking-tight">' + esc(name) + '</div><div class="mt-1 text-xs text-ink/55">' + sub + '</div>';
+  // Aufklappen per Klick auf die Zeile oder per Tastatur über den Button im Namen (aria-expanded).
+  // Zellen: cell-meta (auf dem Handy nebeneinander), cell-contact (eigene Zeile), cell-wide (nur Desktop).
+  // Klassennamen immer ausschreiben, damit Tailwind sie beim Build findet.
+  const row = (id, open, name, sub, cells, detail) =>
+    '<tr data-toggle="' + esc(id) + '" class="entry' + (open ? ' open' : '') + '">' +
+      '<td class="cell cell-name"><button type="button" class="toggle-btn" aria-expanded="' + open + '" aria-controls="d-' + esc(id) + '">' + esc(name) + '</button>' +
+        '<div class="mt-1 text-xs text-ink/55">' + sub + '</div></td>' +
+      cells.map(c => '<td class="cell ' + c.as + (c.cls ? ' ' + c.cls : '') + '">' + c.html + '</td>').join('') +
+      '<td class="cell-toggle"><span class="toggle-sign" aria-hidden="true"></span></td></tr>' +
+    '<tr id="d-' + esc(id) + '" class="entry-detail"' + (open ? '' : ' hidden') + '><td colspan="' + (cells.length + 2) + '">' + detail() + '</td></tr>';
 
   // ───────── Kapital ─────────
   // Fokus-Kategorie als typografische Markierung statt Farbfläche
@@ -87,7 +78,7 @@
           '</li>').join('')
       : '<li class="border-t border-ink/20 py-2.5 text-ink/60">Keine Person hinterlegt. ' + extLink(liCompany(d.name), 'underline underline-offset-4 hover:text-accent', 'Auf LinkedIn suchen ' + ICON.ext) + '</li>';
 
-    return '<div class="grid grid-cols-12 gap-x-8 gap-y-8 py-8 text-sm cursor-default">' +
+    return '<div class="detail-grid">' +
       '<div class="col-span-12 lg:col-span-5">' +
         '<p class="label mb-3">Über</p>' +
         (d.description ? '<p class="text-lg leading-relaxed">' + esc(d.description) + '</p>' : '') +
@@ -120,16 +111,12 @@
     '</div>';
   }
 
-  const vcRow = (d, open) => row(d.id, open, [
-    { html: nameCell(d.name, esc(place(d) || d.region) + ' · ' + esc(d.type)) },
-    { html: focusTag(d) },
-    { html: stageText(d) },
-    { html: esc(d.ticket) || '<span class="text-ink/35">k. A.</span>', cls: 'max-w-[200px] text-xs' },
-    { html: vcContact(d) }
+  const vcRow = (d, open) => row(d.id, open, d.name, esc(place(d) || d.region) + ' · ' + esc(d.type), [
+    { as: 'cell-meta', html: focusTag(d) },
+    { as: 'cell-meta', html: stageText(d) },
+    { as: 'cell-wide', html: esc(d.ticket) || '<span class="text-ink/35">k. A.</span>', cls: 'max-w-[200px] text-xs' },
+    { as: 'cell-contact', html: vcContact(d) }
   ], () => vcDetails(d));
-
-  const vcCard = (d, open) => card(d.id, open, d.name, esc(place(d)) + ' · ' + esc(d.type),
-    focusTag(d) + stageText(d), vcContact(d), () => vcDetails(d));
 
   // ───────── Expertinnen ─────────
   // Rolle steht in der Box, wie der Fokus auf der Kapital-Seite: danach filtern die Schnellfilter
@@ -139,7 +126,7 @@
     (e.linkedin ? extLink(e.linkedin, 'icon-btn', ICON.li, 'LinkedIn: ' + e.name) : '') + '</div>';
 
   function expertDetails(e) {
-    return '<div class="grid grid-cols-12 gap-x-8 gap-y-8 py-8 text-sm cursor-default">' +
+    return '<div class="detail-grid">' +
       '<div class="col-span-12 lg:col-span-5">' +
         '<p class="label mb-3">Schwerpunkt</p>' +
         '<p class="text-lg leading-relaxed">' + esc(e.roles.join(' & ')) + ' mit Schwerpunkt ' + esc(e.fields.join(', ')) + '.</p>' +
@@ -161,16 +148,12 @@
     '</div>';
   }
 
-  const expertRow = (e, open) => row(e.id, open, [
-    { html: nameCell(e.name, esc(place(e)) + (e.firm ? ' · ' + esc(e.firm) : '')) },
-    { html: '<div class="flex flex-wrap gap-1">' + roleTags(e) + '</div>' },
-    { html: esc(e.fields.join(', ')) },
-    { html: phaseText(e) },
-    { html: expertContact(e) }
+  const expertRow = (e, open) => row(e.id, open, e.name, esc(place(e)) + (e.firm ? ' · ' + esc(e.firm) : ''), [
+    { as: 'cell-meta', html: '<div class="flex flex-wrap gap-1">' + roleTags(e) + '</div>' },
+    { as: 'cell-meta', html: esc(e.fields.join(', ')), cls: 'max-md:text-xs' },
+    { as: 'cell-meta', html: phaseText(e) },
+    { as: 'cell-contact', html: expertContact(e) }
   ], () => expertDetails(e));
-
-  const expertCard = (e, open) => card(e.id, open, e.name, esc(place(e)),
-    roleTags(e) + '<span>' + esc(e.fields.join(', ')) + '</span>' + phaseText(e), expertContact(e), () => expertDetails(e));
 
   // Zahl und Beschriftung über der Liste
   const vcCount = (n, total) => (n === 1 ? 'Eintrag' : 'Einträge') + ' gefunden' + (n === total ? '' : ' von ' + total);
@@ -179,7 +162,7 @@
   const byName = list => list.slice().sort((a, b) => a.name.localeCompare(b.name, 'de'));
   const updatedText = date => 'Stand ' + new Date(date).toLocaleDateString('de-DE');
 
-  const api = { esc, safeUrl, host, extLink, ICON, FOCUS_MARK, vcRow, vcCard, vcCount, byName, expertRow, expertCard, expertCount, updatedText };
+  const api = { esc, safeUrl, host, extLink, ICON, FOCUS_MARK, vcRow, vcCount, byName, expertRow, expertCount, updatedText };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else window.RV = api;
 })();

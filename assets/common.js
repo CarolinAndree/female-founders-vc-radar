@@ -34,6 +34,16 @@
     });
   }
 
+  // Eintrag auf- oder zuklappen. Ändert nur diese Zeile, damit der Tastatur-Fokus auf dem Button bleibt.
+  function toggleEntry(open, id) {
+    open.has(id) ? open.delete(id) : open.add(id);
+    const isOpen = open.has(id);
+    const row = document.querySelector('tr[data-toggle="' + CSS.escape(id) + '"]');
+    row.classList.toggle('open', isOpen);
+    row.querySelector('.toggle-btn').setAttribute('aria-expanded', String(isOpen));
+    $('d-' + id).hidden = !isOpen;
+  }
+
   // E-Mail in die Zwischenablage, mit kurzem Häkchen als Rückmeldung
   function copyEmail(btn) {
     const done = () => {
@@ -58,5 +68,5 @@
     if (typeof window.RC.onClick === 'function') window.RC.onClick(e);
   });
 
-  window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, actions, onClick: null };
+  window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, actions, onClick: null };
 })();
