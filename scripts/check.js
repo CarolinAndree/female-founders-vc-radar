@@ -122,6 +122,16 @@ for (const e of experts) {
   if (!(httpsUrl(e.linkedin) && domain(e.linkedin).endsWith('linkedin.com'))) fail(w, 'linkedin ist keine linkedin.com-Adresse');
 }
 
+// ─── Seitengröße ───
+// Warnt nur, bricht nicht ab. Gemessen wird index.html, wie sie zuletzt gebaut wurde, komprimiert (gzip),
+// also ungefähr das, was Besucherinnen tatsächlich laden. Grenze mit Luft: Stand Dezember 2026 rund 16 KB.
+const LIMIT_KB = 60;
+const gz = require('zlib').gzipSync(fs.readFileSync(path.join(root, 'index.html'))).length / 1024;
+if (gz > LIMIT_KB) {
+  console.warn('Warnung: index.html ist komprimiert ' + gz.toFixed(1) + ' KB groß (Grenze ' + LIMIT_KB + ' KB). ' +
+    'Prüfen, ob die Einträge doppelt oder unnötig groß ins HTML geschrieben werden.');
+}
+
 if (errors.length) {
   console.error('Prüfung fehlgeschlagen (' + errors.length + '):\n- ' + errors.join('\n- '));
   process.exit(1);

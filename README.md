@@ -31,7 +31,7 @@ Es gibt Investor:innen, die das ändern wollen, aber sie sind schwer zu finden. 
 | **Kontakt** | Website, öffentliche E-Mail und Ansprechpartner:innen mit LinkedIn-Link |
 | **CSV-Export** | Gefilterte Liste für Excel/Numbers herunterladen |
 | **Hell & Dunkel** | Folgt der Systemeinstellung, umschaltbar |
-| **Mobil** | Eigene Kartenansicht fürs Handy |
+| **Mobil** | Auf dem Handy werden die Zeilen zu Karten (gleiches HTML, nur anderes CSS) |
 
 ## Kategorien
 
@@ -128,7 +128,7 @@ npm run build
 
 `npm run build` macht vier Dinge:
 
-1. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag.
+1. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag. Außerdem warnt die Prüfung (ohne abzubrechen), wenn `index.html` komprimiert größer als 60 KB wird.
 2. **CSS bauen** (Tailwind) nach `assets/app.css`.
 3. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
 4. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
