@@ -140,8 +140,8 @@
   window.RC.onClick = e => {
     const clear = e.target.closest('[data-clear]');
     if (clear) return clearFilter(clear.dataset.clear);
-    const th = e.target.closest('th[data-sort]');
-    if (th) { state.sort = nextSort(state.sort, th.dataset.sort); return render(); }
+    const sortBtn = e.target.closest('button[data-sort]');
+    if (sortBtn) { state.sort = nextSort(state.sort, sortBtn.dataset.sort); return render(); }
     if (e.target.closest('a, select, input, button')) return;
     const row = e.target.closest('[data-toggle]');
     if (row) {

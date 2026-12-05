@@ -16,9 +16,13 @@
 
   // Kleine Strich-Icons als SVG (keine Icon-Schrift, keine externen Dateien)
   const svg = d => '<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="miter" aria-hidden="true">' + d + '</svg>';
+  // Kleine Icons im Textfluss, so groß wie die Schrift (Pfeile als SVG, weil die eigenen Schriften ↗ und ↕ nicht enthalten)
+  const inline = d => '<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="' + d + '"/></svg>';
   const ICON = {
-    // Pfeil für externe Links: als SVG, weil die eigenen Schriften das Zeichen ↗ nicht enthalten
-    ext: '<svg class="ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg>',
+    ext: inline('M5 3.5h7.5V11M12.5 3.5l-9 9'),
+    sort: inline('M4.5 6L8 2.5 11.5 6M4.5 10L8 13.5 11.5 10'),
+    asc: inline('M8 13.5v-11M4.5 6L8 2.5 11.5 6'),
+    desc: inline('M8 2.5v11M4.5 10L8 13.5 11.5 10'),
     web: svg('<circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c2.2 2 2.2 11 0 13M8 1.5c-2.2 2-2.2 11 0 13"/>'),
     mail: svg('<rect x="1.5" y="3.5" width="13" height="9"/><path d="M1.5 4l6.5 5 6.5-5"/>'),
     copy: svg('<rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M3 10.5V2h8.5"/>'),

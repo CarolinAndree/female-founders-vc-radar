@@ -30,11 +30,13 @@ html.dark { --paper: 14 14 14; --ink: 236 235 230; --accent: 255 69 58; color-sc
 
 body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--paper)); color: rgb(var(--ink)); }
 ::selection { background: rgb(var(--accent)); color: #fff; }
+/* Sichtbarer Fokus für Tastatur-Nutzer:innen: eckiger Rahmen in Signalrot */
+:focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; }
 
 @layer components {
   /* Monospace-Label: klein, Versalien, gesperrt */
   .label { @apply font-mono text-[11px] uppercase tracking-[0.12em] text-ink/55; }
-  .ext { @apply inline-block h-[0.8em] w-[0.8em] align-[-0.05em]; }
+  .ico { @apply inline-block h-[0.8em] w-[0.8em] shrink-0 align-[-0.05em]; }
   /* Rechteckiger Textknopf mit 1px-Rahmen */
   .btn { @apply inline-flex items-center gap-1.5 whitespace-nowrap border border-ink px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] hover:bg-ink hover:text-paper; }
   .btn-accent { @apply border-accent bg-accent text-white hover:bg-ink hover:border-ink hover:text-paper; }

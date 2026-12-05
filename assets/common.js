@@ -24,11 +24,13 @@
     if (sort.dir === 1) return { key, dir: -1 };
     return { key: null, dir: 1 };
   }
+  // Sortier-Buttons in den Spaltenköpfen: Pfeil zeigt die Richtung, aria-sort sagt sie dem Screenreader
   function markSort(sort) {
-    document.querySelectorAll('th[data-sort]').forEach(th => {
-      const on = sort.key === th.dataset.sort;
-      th.querySelector('.sorti').textContent = on ? (sort.dir === 1 ? '↑' : '↓') : '↕';
-      th.classList.toggle('text-ink', on);
+    document.querySelectorAll('button[data-sort]').forEach(btn => {
+      const on = sort.key === btn.dataset.sort;
+      btn.closest('th').setAttribute('aria-sort', on ? (sort.dir === 1 ? 'ascending' : 'descending') : 'none');
+      btn.querySelector('.sorti').innerHTML = on ? (sort.dir === 1 ? ICON.asc : ICON.desc) : ICON.sort;
+      btn.classList.toggle('text-ink', on);
     });
   }
 
@@ -55,10 +57,6 @@
     if (act) return Object.prototype.hasOwnProperty.call(actions, act.dataset.action) && actions[act.dataset.action](act.dataset.arg);
     if (typeof window.RC.onClick === 'function') window.RC.onClick(e);
   });
-
-  // Skripte stehen am Ende von <body>, das HTML ist also schon da: Sortier-Pfeile in die Tabellenköpfe setzen.
-  // (Das Stand-Datum schreibt scripts/prerender.js beim Build ins HTML.)
-  document.querySelectorAll('th[data-sort]').forEach(th => th.insertAdjacentHTML('beforeend', ' <span class="sorti ml-1">↕</span>'));
 
   window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, actions, onClick: null };
 })();
