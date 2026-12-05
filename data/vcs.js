@@ -13,7 +13,7 @@
 //   Nur aktiv: belegte Neuinvestition oder offene Ausschreibung in den letzten 18 Monaten, sonst entfernen.
 //   stages:  ["Pre-Seed","Seed","Series A","Growth"]
 
-window.LAST_UPDATED = "2026-12-04";
+window.LAST_UPDATED = "2026-12-05";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -90,6 +90,27 @@ window.VC_DATA = [
       { name: "Janna Ensthaler", role: "Co-Founder & Partner" }
     ],
     description: "2022 als erster von Frauen geführter Foodtech- und Greentech-VC Deutschlands gegründet. Unterstützt von EIF und KfW Capital."
+  },
+  {
+    id: "nucleus-capital",
+    name: "Nucleus Capital",
+    website: "https://www.nucleus-capital.com/",
+    contactUrl: "",
+    region: "Deutschland", country: "Deutschland", city: "Berlin",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Technische Teams in programmierbarer Biologie, Food Tech und Industrie; Europa und USA",
+    quota: "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 37, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed"],
+    ticket: "bis zu € 1 Mio., Lead oder Co-Lead",
+    sectors: "Programmierbare Biologie, Food Tech, Energie, Fertigung, Materialien, Lieferketten",
+    fundSize: "",
+    email: "contact@nucleus-capital.com",
+    people: [
+      { name: "Dr. Isabella Fandrych", role: "General Partner", linkedin: "https://www.linkedin.com/in/isabella-fandrych/" },
+      { name: "Maximilian Schwarz", role: "General Partner", linkedin: "https://www.linkedin.com/in/maximilian-a-schwarz/" },
+      { name: "Dr. Carolina Villa", role: "Principal", linkedin: "https://www.linkedin.com/in/carovilla/" }
+    ],
+    description: "First-Check-Investor für technische Gründungsteams in Biologie, Food und Industrie. Pitch über das Formular auf der Website."
   },
 
   // ───────────────────────── EUROPA ─────────────────────────
