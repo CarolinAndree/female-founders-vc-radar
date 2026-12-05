@@ -21,7 +21,7 @@
   <link rel="canonical" href="https://gruenderinnen-radar.de/expertinnen.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=51214057bf">
   <!-- Alles lokal: keine Anfragen an Google, CDNs oder andere fremde Server -->
-  <link rel="stylesheet" href="assets/app.css?v=4ef07b3510">
+  <link rel="stylesheet" href="assets/app.css?v=35217a618f">
   <script src="assets/theme.js?v=36d7f6ac5f"></script>
 </head>
 <body class="min-h-screen antialiased">
@@ -117,12 +117,40 @@
   </main>
 
   <footer class="border-t border-ink">
-    <div class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-3 px-4 py-5 sm:px-8">
-      <span class="label">© SmoochyPod UG (haftungsbeschränkt)</span>
-      <nav class="flex gap-6">
-        <a href="impressum.html" class="label hover:text-accent">Impressum</a>
-        <a href="datenschutz.html" class="label hover:text-accent">Datenschutz</a>
+    <div class="mx-auto grid max-w-[1440px] gap-px bg-ink sm:grid-cols-2 lg:grid-cols-4">
+      <div class="bg-paper px-4 py-6 sm:px-8">
+        <p class="label text-ink">Female Founders VC Radar</p>
+        <p class="mt-3 text-sm text-ink/70">Kapital &amp; Expertinnen<br>für Gründerinnen.</p>
+        <p class="label mt-6"><!-- prerender:stand -->Stand 5.12.2026<br>34 Fonds &amp; Programme<!-- /prerender:stand --></p>
+      </div>
+      <nav class="bg-paper px-4 py-6 sm:px-8" aria-label="Seiten">
+        <p class="label">Seiten</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="/" class="hover:text-accent">Kapital</a></li>
+          <li><a href="expertinnen.html" class="hover:text-accent">Expertinnen</a></li>
+          <li><a href="ueber.html" class="hover:text-accent">Über</a></li>
+        </ul>
       </nav>
+      <nav class="bg-paper px-4 py-6 sm:px-8" aria-label="Projekt">
+        <p class="label">Projekt</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="ueber.html#methode" class="hover:text-accent">Aufnahmeregeln</a></li>
+          <li><a href="https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/.github/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Fonds vorschlagen ↗</a></li>
+          <li><a href="https://github.com/CarolinAndree/female-founders-vc-radar" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Quellcode ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">LinkedIn ↗</a></li>
+        </ul>
+      </nav>
+      <nav class="bg-paper px-4 py-6 sm:px-8" aria-label="Rechtliches">
+        <p class="label">Rechtliches</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="impressum.html" class="hover:text-accent">Impressum</a></li>
+          <li><a href="datenschutz.html" class="hover:text-accent">Datenschutz</a></li>
+          <li><a href="https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Lizenz (MIT) ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="border-t border-ink">
+      <p class="label mx-auto max-w-[1440px] px-4 py-5 sm:px-8">© SmoochyPod UG (haftungsbeschränkt)</p>
     </div>
   </footer>
 

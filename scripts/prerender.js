@@ -1,5 +1,5 @@
 // Schreibt die Einträge vorab als fertiges HTML in index.html und expertinnen.html,
-// dazu das Stand-Datum in ueber.html und die strukturierten Daten (JSON-LD). Setzt außerdem in allen Seiten die Versionsnummer ?v= der Dateien.
+// dazu das Stand-Datum in ueber.html und im Footer und die strukturierten Daten (JSON-LD). Setzt außerdem in allen Seiten die Versionsnummer ?v= der Dateien.
 // So sehen auch Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste, ohne JavaScript.
 // Im Browser übernimmt danach assets/app.js bzw. assets/expertinnen.js (Filter, Suche, Aufklappen).
 // Nutzt nur Node selbst und dieselben Bausteine wie der Browser (assets/render.js).
@@ -51,6 +51,8 @@ const jsonLd = obj => '<script type="application/ld+json">' +
 
 const vc = loadData('data/vcs.js');
 const vcs = RV.byName(vc.VC_DATA);
+// Stand und Anzahl im Footer aller drei Seiten
+const stand = RV.esc(RV.updatedText(vc.LAST_UPDATED)) + '<br>' + vcs.length + ' Fonds &amp; Programme';
 page('index.html', {
   jsonld: jsonLd({
     '@type': 'Dataset',
@@ -79,7 +81,8 @@ page('index.html', {
   total: String(vcs.length),
   label: RV.esc(RV.vcCount(vcs.length, vcs.length)),
   rows: vcs.map(d => RV.vcRow(d, false)).join(''),
-  cards: vcs.map(d => RV.vcCard(d, false)).join('')
+  cards: vcs.map(d => RV.vcCard(d, false)).join(''),
+  stand
 });
 
 const ex = loadData('data/experts.js');
@@ -89,13 +92,15 @@ page('expertinnen.html', {
   total: String(experts.length),
   label: RV.esc(RV.expertCount(experts.length, experts.length)),
   rows: experts.map(e => RV.expertRow(e, false)).join(''),
-  cards: experts.map(e => RV.expertCard(e, false)).join('')
+  cards: experts.map(e => RV.expertCard(e, false)).join(''),
+  stand
 });
 
 page('ueber.html', {
   jsonld: jsonLd(PERSON),
   updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
-  date: RV.esc(new Date(vc.LAST_UPDATED).toLocaleDateString('de-DE'))
+  date: RV.esc(new Date(vc.LAST_UPDATED).toLocaleDateString('de-DE')),
+  stand
 });
 
 // Versionsnummer ?v= = Fingerabdruck des Dateiinhalts: ändert sich nur, wenn sich die Datei ändert.
