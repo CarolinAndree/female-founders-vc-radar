@@ -17,6 +17,8 @@
   // Kleine Strich-Icons als SVG (keine Icon-Schrift, keine externen Dateien)
   const svg = d => '<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="miter" aria-hidden="true">' + d + '</svg>';
   const ICON = {
+    // Pfeil für externe Links: als SVG, weil die eigenen Schriften das Zeichen ↗ nicht enthalten
+    ext: '<svg class="ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg>',
     web: svg('<circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c2.2 2 2.2 11 0 13M8 1.5c-2.2 2-2.2 11 0 13"/>'),
     mail: svg('<rect x="1.5" y="3.5" width="13" height="9"/><path d="M1.5 4l6.5 5 6.5-5"/>'),
     copy: svg('<rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M3 10.5V2h8.5"/>'),
@@ -76,10 +78,10 @@
     const people = (d.people || []).length
       ? d.people.map(p =>
           '<li class="border-t border-ink/20 py-2.5">' +
-            extLink(p.linkedin || liSearch(p.name + ' ' + d.name), 'font-semibold hover:text-accent', esc(p.name) + ' ↗') +
+            extLink(p.linkedin || liSearch(p.name + ' ' + d.name), 'font-semibold hover:text-accent', esc(p.name) + ' ' + ICON.ext) +
             '<div class="label mt-1 normal-case tracking-normal">' + esc(p.role) + (p.linkedin ? '' : ' · LinkedIn-Suche') + '</div>' +
           '</li>').join('')
-      : '<li class="border-t border-ink/20 py-2.5 text-ink/60">Keine Person hinterlegt. ' + extLink(liCompany(d.name), 'underline underline-offset-4 hover:text-accent', 'Auf LinkedIn suchen ↗') + '</li>';
+      : '<li class="border-t border-ink/20 py-2.5 text-ink/60">Keine Person hinterlegt. ' + extLink(liCompany(d.name), 'underline underline-offset-4 hover:text-accent', 'Auf LinkedIn suchen ' + ICON.ext) + '</li>';
 
     return '<div class="grid grid-cols-12 gap-x-8 gap-y-8 py-8 text-sm cursor-default">' +
       '<div class="col-span-12 lg:col-span-5">' +
@@ -90,8 +92,8 @@
           '<p class="mt-2 text-base font-semibold leading-snug">' + esc(d.criterion) + '</p>' +
         '</div>' +
         '<div class="mt-6 flex flex-wrap gap-2">' +
-          extLink(d.website, 'btn btn-accent', esc(host(d.website)) + ' ↗') +
-          (d.contactUrl ? extLink(d.contactUrl, 'btn', 'Kontakt / Pitch ↗') : '') +
+          extLink(d.website, 'btn btn-accent', esc(host(d.website)) + ' ' + ICON.ext) +
+          (d.contactUrl ? extLink(d.contactUrl, 'btn', 'Kontakt / Pitch ' + ICON.ext) : '') +
         '</div>' +
       '</div>' +
       '<div class="col-span-12 sm:col-span-7 lg:col-span-4">' +
@@ -138,7 +140,7 @@
         '<p class="label mb-3">Schwerpunkt</p>' +
         '<p class="text-lg leading-relaxed">' + esc(e.roles.join(' & ')) + ' mit Schwerpunkt ' + esc(e.fields.join(', ')) + '.</p>' +
         '<div class="mt-6 flex flex-wrap gap-2">' +
-          (e.linkedin ? extLink(e.linkedin, 'btn btn-accent', 'LinkedIn-Profil ↗') : '') +
+          (e.linkedin ? extLink(e.linkedin, 'btn btn-accent', 'LinkedIn-Profil ' + ICON.ext) : '') +
         '</div>' +
       '</div>' +
       '<div class="col-span-12 lg:col-span-7">' +
