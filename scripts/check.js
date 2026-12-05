@@ -1,0 +1,129 @@
+// Prüft die Daten in data/vcs.js und data/experts.js, bevor gebaut wird.
+// Läuft mit `npm run check`, automatisch vor jedem `npm run build` und bei jedem Pull Request auf GitHub.
+// Findet nur formale Fehler (fehlende Felder, kaputte Links, Dubletten). Ob ein Fonds aufgenommen wird,
+// entscheidet weiterhin ein Mensch anhand der Belege.
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+
+const root = path.join(__dirname, '..');
+const errors = [];
+const fail = (where, msg) => errors.push(where + ': ' + msg);
+
+function loadData(file) {
+  const sandbox = { window: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(root, file), 'utf8'), sandbox, { filename: file });
+  return sandbox.window;
+}
+
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const EMAIL = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+const LONG_DASH = /[–—]/;
+
+const filled = v => typeof v === 'string' && v.trim() !== '';
+const isDate = v => /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(new Date(v)) && new Date(v) <= new Date();
+
+function httpsUrl(v) {
+  try { return new URL(v).protocol === 'https:'; } catch { return false; }
+}
+const domain = url => new URL(url).hostname.replace(/^www\./, '');
+
+// Alle Textwerte eines Eintrags, auch verschachtelte (z. B. people)
+const strings = o => typeof o === 'string' ? [o] : o && typeof o === 'object' ? Object.values(o).flatMap(strings) : [];
+
+// Für jeden Eintrag gleich: erlaubte Felder, Pflichtfelder, Striche, Dealroom, eindeutige ID
+function common(list, where, allowed, required) {
+  const ids = new Set();
+  list.forEach((o, i) => {
+    const w = where + ' ' + (o.id || '#' + (i + 1));
+    for (const k of Object.keys(o)) if (!allowed.includes(k)) fail(w, 'unbekanntes Feld „' + k + '“');
+    for (const k of required) if (!filled(o[k])) fail(w, 'Pflichtfeld „' + k + '“ fehlt');
+    if (filled(o.id) && !ID.test(o.id)) fail(w, 'id nur aus Kleinbuchstaben, Ziffern und Bindestrichen');
+    if (ids.has(o.id)) fail(w, 'id kommt doppelt vor');
+    ids.add(o.id);
+    for (const s of strings(o)) {
+      if (LONG_DASH.test(s)) fail(w, 'langer Gedankenstrich in „' + s + '“');
+      if (/dealroom/i.test(s)) fail(w, 'Dealroom ist keine Quelle: „' + s + '“');
+    }
+  });
+}
+
+function checkList(list, where, field, values) {
+  list.forEach((o, i) => {
+    const w = where + ' ' + (o.id || '#' + (i + 1));
+    const v = o[field];
+    if (!Array.isArray(v) || v.length === 0) return fail(w, '„' + field + '“ braucht mindestens einen Wert');
+    for (const x of v) if (!values.includes(x)) fail(w, '„' + field + '“ hat unbekannten Wert „' + x + '“');
+  });
+}
+
+// ─── Fonds & Programme ───
+const vc = loadData('data/vcs.js');
+const vcs = vc.VC_DATA;
+if (!isDate(vc.LAST_UPDATED)) fail('LAST_UPDATED', 'kein gültiges Datum (JJJJ-MM-TT, nicht in der Zukunft)');
+
+common(vcs, 'Fonds',
+  ['id', 'name', 'website', 'contactUrl', 'region', 'country', 'city', 'type', 'focus', 'criterion', 'quota',
+    'stages', 'ticket', 'sectors', 'fundSize', 'email', 'people', 'description'],
+  ['id', 'name', 'website', 'region', 'country', 'type', 'focus', 'criterion']);
+checkList(vcs, 'Fonds', 'stages', ['Pre-Seed', 'Seed', 'Series A', 'Growth']);
+
+const names = new Map();
+const domains = new Map();
+for (const d of vcs) {
+  const w = 'Fonds ' + d.id;
+  const oneOf = (field, values) => { if (!values.includes(d[field])) fail(w, '„' + field + '“ muss eines sein von: ' + values.join(', ')); };
+  oneOf('region', ['Deutschland', 'Europa', 'Nordamerika', 'Afrika', 'Asien-Pazifik', 'Weltweit']);
+  oneOf('type', ['VC-Fonds', 'Angel-Netzwerk', 'Programm']);
+  oneOf('focus', ['Nur Gründerinnen', 'Gründerinnen-Quote']);
+
+  if (d.focus === 'Gründerinnen-Quote' && !filled(d.quota)) fail(w, 'bei „Gründerinnen-Quote“ muss „quota“ den Beleg nennen');
+  if (d.focus !== 'Gründerinnen-Quote' && d.quota !== undefined) fail(w, '„quota“ gehört nur zu „Gründerinnen-Quote“');
+
+  if (!httpsUrl(d.website)) fail(w, 'website ist keine gültige https-Adresse');
+  else {
+    // Gleiche Website ist nur erlaubt, wenn es verschiedene Angebote sind (z. B. Fonds und Programm)
+    const dom = domain(d.website) + ' ' + d.type;
+    if (domains.has(dom)) fail(w, 'gleiche Website und Art wie ' + domains.get(dom));
+    domains.set(dom, d.id);
+  }
+  if (filled(d.contactUrl) && !httpsUrl(d.contactUrl)) fail(w, 'contactUrl ist keine gültige https-Adresse');
+  if (filled(d.email) && !EMAIL.test(d.email)) fail(w, 'E-Mail „' + d.email + '“ ist ungültig');
+
+  const key = (d.name || '').trim().toLowerCase();
+  if (names.has(key)) fail(w, 'gleicher Name wie ' + names.get(key));
+  names.set(key, d.id);
+
+  if (!Array.isArray(d.people)) fail(w, '„people“ muss eine Liste sein (darf leer sein)');
+  else d.people.forEach(p => {
+    for (const k of Object.keys(p)) if (!['name', 'role', 'linkedin'].includes(k)) fail(w, 'Person mit unbekanntem Feld „' + k + '“');
+    if (!filled(p.name) || !filled(p.role)) fail(w, 'Person braucht „name“ und „role“');
+    if (p.linkedin !== undefined && !(httpsUrl(p.linkedin) && domain(p.linkedin).endsWith('linkedin.com'))) {
+      fail(w, 'LinkedIn-Link von ' + p.name + ' ist keine linkedin.com-Adresse');
+    }
+  });
+}
+
+// ─── Expertinnen ───
+const ex = loadData('data/experts.js');
+const experts = ex.EXPERT_DATA;
+if (!isDate(ex.EXPERTS_UPDATED)) fail('EXPERTS_UPDATED', 'kein gültiges Datum (JJJJ-MM-TT, nicht in der Zukunft)');
+
+common(experts, 'Expertin',
+  ['id', 'name', 'roles', 'fields', 'phases', 'city', 'country', 'firm', 'recognition', 'linkedin', 'consent'],
+  ['id', 'name', 'city', 'country', 'linkedin', 'consent']);
+checkList(experts, 'Expertin', 'phases', ['Gründung', 'Finanzierung', 'Wachstum', 'Exit']);
+for (const e of experts) {
+  const w = 'Expertin ' + e.id;
+  if (!Array.isArray(e.roles) || !e.roles.some(filled)) fail(w, '„roles“ braucht mindestens eine Rolle');
+  if (!isDate(e.consent)) fail(w, '„consent“ braucht das Datum der Einwilligung (JJJJ-MM-TT)');
+  if (!(httpsUrl(e.linkedin) && domain(e.linkedin).endsWith('linkedin.com'))) fail(w, 'linkedin ist keine linkedin.com-Adresse');
+}
+
+if (errors.length) {
+  console.error('Prüfung fehlgeschlagen (' + errors.length + '):\n- ' + errors.join('\n- '));
+  process.exit(1);
+}
+console.log('Prüfung bestanden: ' + vcs.length + ' Fonds & Programme, ' + experts.length + (experts.length === 1 ? ' Expertin' : ' Expertinnen'));

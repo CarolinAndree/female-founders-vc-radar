@@ -32,7 +32,8 @@ Es zählt, wer gründet, nicht das Thema.
 1. Repository forken.
 2. Eintrag in `data/vcs.js` in der passenden Region ergänzen. Welche Felder es gibt,
    steht oben in der Datei.
-3. `npm install` und `npm run build` ausführen.
+3. `npm install` und `npm run build` ausführen. Der Build prüft die Daten zuerst und nennt
+   fehlende Felder, ungültige Links oder Dubletten.
 4. Pull Request öffnen und die Checkliste mit den Belegen ausfüllen.
 
 Bitte nichts zwischen den Markierungen `<!-- prerender:… -->` von Hand ändern,

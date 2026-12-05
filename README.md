@@ -112,6 +112,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── app.css         Gebautes CSS (Tailwind)
 │   ├── fonts/          DM Sans, JetBrains Mono
 │   └── img/            Porträt, Vorschaubild für Links (og.png)
+├── scripts/check.js    Prüft die Daten vor dem Build
 ├── scripts/prerender.js  Schreibt Einträge ins HTML, setzt Versionsnummern
 └── src/input.css       Quelle für assets/app.css
 ```
@@ -125,13 +126,16 @@ npm install
 npm run build
 ```
 
-`npm run build` macht drei Dinge:
+`npm run build` macht vier Dinge:
 
-1. **CSS bauen** (Tailwind) nach `assets/app.css`.
-2. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten, dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
-3. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
+1. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag.
+2. **CSS bauen** (Tailwind) nach `assets/app.css`.
+3. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+4. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).
+
+Bei jedem Pull Request läuft auf GitHub dieselbe Prüfung samt Build (`.github/workflows/pruefung.yml`). Sie schlägt auch fehl, wenn nach dem Build Dateien anders aussehen, also `npm run build` vergessen wurde. Gemergt wird trotzdem nur von Hand.
 
 ## Veröffentlichen
 

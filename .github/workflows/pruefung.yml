@@ -1,0 +1,30 @@
+# Prüft jeden Pull Request: Daten (npm run check) und Build.
+# Meldet nur, ob alles stimmt. Gemergt wird weiterhin nur von Hand.
+name: Prüfung
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pruefung:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Daten prüfen und bauen
+        run: npm run build
+      - name: Build hat nichts verändert
+        run: |
+          if ! git diff --quiet; then
+            echo "::error::Nach npm run build haben sich Dateien geändert. Bitte lokal npm run build ausführen und das Ergebnis mit committen."
+            git diff --stat
+            exit 1
+          fi
