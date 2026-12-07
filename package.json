@@ -4,7 +4,7 @@
   "private": true,
   "description": "VCs, Angel-Netzwerke und Programme, die in Gründerinnen investieren",
   "scripts": {
-    "build": "node scripts/check.js && tailwindcss -c tailwind.config.js -i src/input.css -o assets/app.css --minify && node scripts/prerender.js",
+    "build": "node scripts/translate.js && node scripts/check.js && tailwindcss -c tailwind.config.js -i src/input.css -o assets/app.css --minify && node scripts/prerender.js",
     "check": "node scripts/check.js",
     "prerender": "node scripts/prerender.js",
     "watch": "tailwindcss -c tailwind.config.js -i src/input.css -o assets/app.css --watch",

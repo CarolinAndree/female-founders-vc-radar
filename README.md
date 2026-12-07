@@ -95,12 +95,10 @@ Regeln für Einträge:
 Unter [`/en/`](https://gruenderinnen-radar.de/en/) gibt es Startseite, Expertinnen und Über auf Englisch (britisch). Impressum und Datenschutz gibt es nur auf Deutsch.
 
 - **Deutsch ist die Quelle.** Texte werden nur auf Deutsch gepflegt, in den HTML-Seiten, in `data/` und in `T('…')` im JavaScript.
-- **`npm run translate`** schickt neue oder geänderte deutsche Texte an DeepL und speichert das Ergebnis in [`data/en.json`](data/en.json). Dafür muss in der Datei `.env` die Zeile `DEEPL_API_KEY=…` stehen. Die Datei kommt nie ins Repo. DeepL wird nur dabei aufgerufen, nie von der Website.
-- **Von Hand verbessern:** In `data/en.json` den Wert `"en"` ändern. Weicht er von `"deepl"` ab, fasst `npm run translate` ihn nie wieder an.
+- **Übersetzen geht automatisch:** `npm run build` schickt zuerst neue oder geänderte deutsche Texte an DeepL und speichert das Ergebnis in [`data/en.json`](data/en.json). Gibt es nichts Neues, wird DeepL gar nicht angefragt. Nur wenn etwas zu übersetzen ist, muss in der Datei `.env` die Zeile `DEEPL_API_KEY=…` stehen. Die Datei kommt nie ins Repo. DeepL wird nur dabei aufgerufen, nie von der Website. Einzeln geht es mit `npm run translate`.
+- **Von Hand verbessern:** In `data/en.json` den Wert `"en"` ändern. Weicht er von `"deepl"` ab, wird er nie wieder überschrieben.
 - **Feste Begriffe** (Kategorien, Branchen, Länder, Städte) kommen aus [`data/glossary.js`](data/glossary.js), nicht von DeepL. Die übrigen Fachbegriffe im Glossar bekommt DeepL bei jedem Lauf mit.
-- `npm run check` bricht ab, wenn ein deutscher Text noch keine Übersetzung hat.
-
-Reihenfolge nach einer Änderung: `npm run translate`, dann `npm run build`.
+- `npm run check` bricht ab, wenn ein deutscher Text noch keine Übersetzung hat. Lokal passiert das nicht, weil vorher übersetzt wird. Es greift auf GitHub, wo es keinen DeepL-Schlüssel gibt: Dort fällt auf, wenn `data/en.json` nicht mit committet wurde.
 
 ## Expertinnen
 
@@ -119,7 +117,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── data/vcs.js         Alle Fonds & Programme (hier pflegen)
 ├── data/experts.js     Expertinnen (nur mit Einwilligung)
 ├── data/glossary.js    Glossar Deutsch → Englisch (feste Begriffe, für die englische Fassung)
-├── data/en.json        Englische Übersetzungen (erzeugt von npm run translate, von Hand verbesserbar)
+├── data/en.json        Englische Übersetzungen (erzeugt von npm run build, von Hand verbesserbar)
 ├── en/                 Englische Seiten, Über heißt dort about.html (erzeugt von npm run build, nicht von Hand bearbeiten)
 ├── assets/
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
@@ -131,7 +129,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── fonts/          DM Sans, JetBrains Mono
 │   └── img/            Porträt, Vorschaubild für Links (og.png)
 ├── scripts/check.js    Prüft die Daten vor dem Build
-├── scripts/translate.js  Übersetzt neue Texte mit DeepL (npm run translate)
+├── scripts/translate.js  Übersetzt neue Texte mit DeepL (läuft in npm run build)
 ├── scripts/i18n.js     Bausteine für die englische Fassung
 ├── scripts/prerender.js  Schreibt Einträge ins HTML, setzt Versionsnummern
 └── src/input.css       Quelle für assets/app.css
@@ -146,12 +144,13 @@ npm install
 npm run build
 ```
 
-`npm run build` macht vier Dinge:
+`npm run build` macht fünf Dinge:
 
-1. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag. Außerdem warnt die Prüfung (ohne abzubrechen), wenn `index.html` komprimiert größer als 60 KB wird.
-2. **CSS bauen** (Tailwind) nach `assets/app.css`.
-3. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
-4. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
+1. **Neue Texte übersetzen** (`scripts/translate.js`, siehe [Englische Fassung](#englische-fassung)). Ohne neue Texte passiert hier nichts.
+2. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag. Außerdem warnt die Prüfung (ohne abzubrechen), wenn `index.html` komprimiert größer als 60 KB wird.
+3. **CSS bauen** (Tailwind) nach `assets/app.css`.
+4. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html` und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+5. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).
 

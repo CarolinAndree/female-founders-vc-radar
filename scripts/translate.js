@@ -1,5 +1,7 @@
 // Übersetzt neue oder geänderte deutsche Texte mit DeepL ins Englische (britisch) und speichert sie in data/en.json.
-// Aufruf: npm run translate   (braucht DEEPL_API_KEY in der Datei .env, die nie ins Repo kommt)
+// Läuft automatisch bei jedem `npm run build` (oder einzeln mit `npm run translate`).
+// Gibt es nichts Neues, passiert nichts, auch keine Anfrage an DeepL.
+// Nur wenn etwas zu übersetzen ist, wird DEEPL_API_KEY aus der Datei .env gebraucht (die nie ins Repo kommt).
 //
 // - Schickt nur Texte, die in data/en.json noch fehlen. Was schon übersetzt ist, wird nicht neu übersetzt.
 // - Von Hand korrigierte Einträge ("en" weicht von "deepl" ab) werden nie überschrieben.
@@ -12,18 +14,30 @@ const fs = require('fs');
 const path = require('path');
 const I = require('./i18n.js');
 
-const envFile = path.join(I.root, '.env');
-const key = (fs.existsSync(envFile) ? fs.readFileSync(envFile, 'utf8') : '').match(/^DEEPL_API_KEY=(.+)$/m);
-if (!key) {
-  console.error('Kein DeepL-Schlüssel: In der Datei .env fehlt die Zeile DEEPL_API_KEY=…');
-  process.exit(1);
+// Schlüssel erst lesen, wenn wirklich übersetzt werden muss
+let HOST, HEADERS;
+function useKey(todo) {
+  const envFile = path.join(I.root, '.env');
+  const key = (process.env.DEEPL_API_KEY || '') ||
+    ((fs.existsSync(envFile) ? fs.readFileSync(envFile, 'utf8') : '').match(/^DEEPL_API_KEY=(.+)$/m) || [])[1];
+  if (!key) {
+    console.error('Neue Texte ohne Englisch, aber kein DeepL-Schlüssel: In der Datei .env fehlt die Zeile DEEPL_API_KEY=…\n' +
+      'Auf GitHub heißt das: npm run build lokal ausführen und data/en.json mit committen.\n  ' + todo.slice(0, 10).join('\n  '));
+    process.exit(1);
+  }
+  const KEY = key.trim();
+  HOST = KEY.endsWith(':fx') ? 'https://api-free.deepl.com' : 'https://api.deepl.com';
+  HEADERS = { 'Authorization': 'DeepL-Auth-Key ' + KEY, 'Content-Type': 'application/json' };
 }
-const KEY = key[1].trim();
-const HOST = KEY.endsWith(':fx') ? 'https://api-free.deepl.com' : 'https://api.deepl.com';
-const HEADERS = { 'Authorization': 'DeepL-Auth-Key ' + KEY, 'Content-Type': 'application/json' };
 
-async function api(method, url, body) {
-  const res = await fetch(HOST + url, { method, headers: HEADERS, body: body && JSON.stringify(body) });
+// Bei vorübergehenden Fehlern (DeepL überlastet, Zeitüberschreitung) bis zu dreimal neu versuchen
+async function api(method, url, body, tries = 3) {
+  const res = await fetch(HOST + url, { method, headers: HEADERS, body: body && JSON.stringify(body) }).catch(e => ({ ok: false, status: 0, text: async () => e.message }));
+  if ((res.status === 0 || res.status === 429 || res.status >= 500) && tries > 1) {
+    console.log('DeepL antwortet nicht (' + res.status + '), neuer Versuch …');
+    await new Promise(r => setTimeout(r, (4 - tries) * 5000));
+    return api(method, url, body, tries - 1);
+  }
   if (!res.ok) throw new Error('DeepL ' + res.status + ': ' + (await res.text()).slice(0, 300));
   return res.status === 204 ? null : res.json();
 }
@@ -53,7 +67,13 @@ async function main() {
   }
 
   const todo = [...wanted.keys()].filter(k => !en[k]);
-  console.log(todo.length ? todo.length + ' neue Texte, ' + todo.join('').length + ' Zeichen' : 'Nichts Neues zu übersetzen.');
+  if (!todo.length) {
+    I.writeEn(en);
+    console.log('Übersetzung: nichts Neues' + (removed ? ', ' + removed + ' nicht mehr benutzte Einträge entfernt' : '') + '.');
+    return;
+  }
+  useKey(todo);
+  console.log('Übersetzung: ' + todo.length + ' neue Texte, ' + todo.join('').length + ' Zeichen');
 
   if (todo.length) {
     // Glossar für diesen Lauf anlegen (DeepL-Glossare sind unveränderlich, daher jedes Mal neu und danach löschen)
