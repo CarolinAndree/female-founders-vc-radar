@@ -42,6 +42,18 @@
     row.classList.toggle('open', isOpen);
     row.querySelector('.toggle-btn').setAttribute('aria-expanded', String(isOpen));
     $('d-' + id).hidden = !isOpen;
+    // Adresse zeigt den zuletzt geöffneten Eintrag (#id), zum Teilen. replaceState: kein neuer Verlaufseintrag.
+    if (isOpen) history.replaceState(null, '', '#' + id);
+    else if (location.hash === '#' + id) history.replaceState(null, '', location.pathname + location.search);
+  }
+
+  // Beim Laden oder bei geänderter Adresse: Eintrag aus #id öffnen und hinscrollen
+  function openFromHash(open) {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const row = id && document.querySelector('tr[data-toggle="' + CSS.escape(id) + '"]');
+    if (!row) return;
+    if (!open.has(id)) toggleEntry(open, id);
+    row.scrollIntoView({ block: 'start' });
   }
 
   // E-Mail in die Zwischenablage, mit kurzem Häkchen als Rückmeldung
@@ -68,5 +80,5 @@
     if (typeof window.RC.onClick === 'function') window.RC.onClick(e);
   });
 
-  window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, actions, onClick: null };
+  window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions, onClick: null };
 })();

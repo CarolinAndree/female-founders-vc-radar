@@ -42,7 +42,7 @@
   // Zellen: cell-meta (auf dem Handy nebeneinander), cell-contact (eigene Zeile), cell-wide (nur Desktop).
   // Klassennamen immer ausschreiben, damit Tailwind sie beim Build findet.
   const row = (id, open, name, sub, cells, detail) =>
-    '<tr data-toggle="' + esc(id) + '" class="entry' + (open ? ' open' : '') + '">' +
+    '<tr id="' + esc(id) + '" data-toggle="' + esc(id) + '" class="entry' + (open ? ' open' : '') + '">' +
       '<td class="cell cell-name"><button type="button" class="toggle-btn" aria-expanded="' + open + '" aria-controls="d-' + esc(id) + '">' + esc(name) + '</button>' +
         '<div class="mt-1 text-xs text-ink/55">' + sub + '</div></td>' +
       cells.map(c => '<td class="cell ' + c.as + (c.cls ? ' ' + c.cls : '') + '">' + c.html + '</td>').join('') +

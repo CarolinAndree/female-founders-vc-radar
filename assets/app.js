@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   const { FOCUS_MARK, vcRow, vcCount, byName } = window.RV;
-  const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, actions } = window.RC;
+  const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions } = window.RC;
 
   const DATA = byName(window.VC_DATA || []);
   const STAGES = ['Pre-Seed', 'Seed', 'Series A', 'Growth'];
@@ -155,4 +155,6 @@
   ['fCountry', 'fStage', 'fFocus', 'fType'].forEach(id => $(id).addEventListener('change', render));
 
   render();
+  openFromHash(state.open);
+  window.addEventListener('hashchange', () => openFromHash(state.open));
 })();

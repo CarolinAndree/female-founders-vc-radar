@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   const { esc, expertRow, expertCount } = window.RV;
-  const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, actions } = window.RC;
+  const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions } = window.RC;
 
   const DATA = (window.EXPERT_DATA || []).slice();
   const PHASES = ['Gründung', 'Finanzierung', 'Wachstum', 'Exit'];
@@ -114,4 +114,6 @@
   ['fPhase', 'fField', 'fCity'].forEach(id => $(id).addEventListener('change', render));
 
   render();
+  openFromHash(state.open);
+  window.addEventListener('hashchange', () => openFromHash(state.open));
 })();

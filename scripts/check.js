@@ -122,6 +122,15 @@ for (const e of experts) {
   if (!(httpsUrl(e.linkedin) && domain(e.linkedin).endsWith('linkedin.com'))) fail(w, 'linkedin ist keine linkedin.com-Adresse');
 }
 
+// ─── IDs als Sprungadresse ───
+// Jeder Eintrag ist unter #id erreichbar (z. B. gruenderinnen-radar.de/#nucleus-capital).
+// Die id darf daher nicht mit einer festen id der Seite kollidieren. Bestehende ids nie umbenennen, sonst gehen geteilte Links kaputt.
+for (const [file, list] of [['index.html', vcs], ['expertinnen.html', experts]]) {
+  const html = fs.readFileSync(path.join(root, file), 'utf8').replace(/<!-- prerender:rows -->[\s\S]*?<!-- \/prerender:rows -->/, '');
+  const pageIds = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
+  for (const o of list) if (pageIds.has(o.id) || pageIds.has('d-' + o.id)) fail(file + ' ' + o.id, 'id ist auf der Seite schon vergeben');
+}
+
 // ─── Seitengröße ───
 // Warnt nur, bricht nicht ab. Gemessen wird index.html, wie sie zuletzt gebaut wurde, komprimiert (gzip),
 // also ungefähr das, was Besucherinnen tatsächlich laden. Grenze mit Luft: Stand Dezember 2026 rund 16 KB.
