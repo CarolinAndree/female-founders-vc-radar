@@ -127,6 +127,10 @@
     "en": "2.5%",
     "deepl": "2.5%"
   },
+  "2019 als Fonds für Gründerinnen gegründet, investiert heute in Gründungsteams aller Art. Führt Seed-Runden und vermittelt Investorinnen und Investoren für Folgerunden.": {
+    "en": "Established in 2019 as a fund for female founders, it now invests in founding teams of all kinds. It leads seed rounds and connects investors for follow-on rounds.",
+    "deepl": "Established in 2019 as a fund for female founders, it now invests in founding teams of all kinds. It leads seed rounds and connects investors for follow-on rounds."
+  },
   "2022 als erster von Frauen geführter Foodtech- und Greentech-VC Deutschlands gegründet. Unterstützt von EIF und KfW Capital.": {
     "en": "Founded in 2022 as Germany’s first foodtech and greentech venture capital firm led by women. Backed by the EIF and KfW Capital.",
     "deepl": "Founded in 2022 as Germany’s first foodtech and greentech venture capital firm led by women. Backed by the EIF and KfW Capital."
@@ -303,9 +307,9 @@
     "en": "Carolin on LinkedIn",
     "deepl": "Carolin on LinkedIn"
   },
-  "Consumer-Tech-Unternehmen, die von Frauen geführt werden": {
-    "en": "Consumer tech companies led by women",
-    "deepl": "Consumer tech companies led by women"
+  "Consumer-Tech und B2B-Software mit mindestens einer Frau im Gründungsteam": {
+    "en": "Consumer tech and B2B software with at least one woman on the founding team",
+    "deepl": "Consumer tech and B2B software with at least one woman on the founding team"
   },
   "Damit liegt Deutschland sogar unter dem europäischen Schnitt: Europaweit gingen 2024 laut <t1>EU-Kommission</t1> immerhin 2,5&nbsp;% an rein weibliche Teams.": {
     "en": "This means that Germany is actually below the European average: according to <t1>the EU Commission</t1>, 2.5% of funding across the EU went to all-female teams in 2024.",
@@ -483,6 +487,14 @@
     "en": "Food, agriculture, energy and resources tech; 70% in Europe, 30% worldwide",
     "deepl": "Food, agriculture, energy and resources tech; 70% in Europe, 30% worldwide"
   },
+  "Führt Seed-Runden in den USA: Fintech, Commerce, Care und Future of Work": {
+    "en": "Leads seed rounds in the USA: fintech, commerce, care and the future of work",
+    "deepl": "Leads seed rounds in the USA: Fintech, Commerce, care and the Future of Work"
+  },
+  "Fund II: $ 36 Mio. (2024)": {
+    "en": "Fund II: $36 million (2024)",
+    "deepl": "Fund II: $36 million (2024)"
+  },
   "Fund II: € 33,3 Mio. (EIF als Anker-LP)": {
     "en": "Fund II: €33.3 million (EIF as anchor LP)",
     "deepl": "Fund II: €33.3 million (EIF as lead investor)"
@@ -594,10 +606,6 @@
   "Investiert in den USA und Australien; LPs co-investieren zu gleichen Konditionen.": {
     "en": "Invests in the USA and Australia; LPs co-invest on the same terms.",
     "deepl": "Invests in the USA and Australia; LPs co-invest on the same terms."
-  },
-  "Investiert nur in Gründerinnen, die auch CEO sind (Fintech, Commerce, Care)": {
-    "en": "Invests only in female founders who are also CEOs (fintech, commerce, care)",
-    "deepl": "Invests only in female founders who are also CEOs (fintech, e-commerce, care)"
   },
   "investiert nur, wenn mindestens eine Frau zum Gründungsteam gehört": {
     "en": "invests only if at least one woman is part of the founding team",
@@ -767,6 +775,10 @@
     "en": "At least 81% of the portfolio companies have at least one female founder (50 out of 61, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 81% of the portfolio companies have at least one female founder (50 out of 61, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
+  "Mindestens 84 % der Portfolio-Firmen mit mindestens einer Gründerin (28 von 33, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 84% of the portfolio companies have at least one female founder (28 out of 33, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 84% of the portfolio companies have at least one female founder (28 out of 33, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
   "Mission: den Gender Funding Gap schließen. Pitch über „Pitch Us“ auf der Website.": {
     "en": "Mission: to close the gender funding gap. Submit your pitch via ‘Pitch Us’ on the website.",
     "deepl": "Mission: to close the gender funding gap. Submit your pitch via ‘Pitch Us’ on the website."
@@ -890,6 +902,10 @@
   "Schwerpunkt": {
     "en": "Focus",
     "deepl": "focus"
+  },
+  "Seed-Fonds aus Los Angeles, über 100 Investments, darunter Babylist, ThirdLove und Trust & Will.": {
+    "en": "A seed fund based in Los Angeles, with over 100 investments, including Babylist, ThirdLove and Trust & Will.",
+    "deepl": "A seed fund based in Los Angeles, with over 100 investments, including Babylist, ThirdLove and Trust & Will."
   },
   "Seit 2000 aktiv, Angels + Fonds.": {
     "en": "Active since 2000, angels + fund.",

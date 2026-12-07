@@ -347,17 +347,21 @@ window.VC_DATA = [
     id: "halogen",
     name: "Halogen Ventures",
     website: "https://halogenvc.com/",
-    contactUrl: "",
+    contactUrl: "https://halogenvc.com/contact",
     region: "Nordamerika", country: "USA", city: "Los Angeles",
     type: "VC-Fonds", focus: "Nur Gründerinnen",
-    criterion: "Consumer-Tech-Unternehmen, die von Frauen geführt werden",
+    criterion: "Consumer-Tech und B2B-Software mit mindestens einer Frau im Gründungsteam",
     stages: ["Pre-Seed", "Seed"],
     ticket: "",
-    sectors: ["Consumer & Commerce", "Arbeit, Care & Familie"],
+    sectors: ["Consumer & Commerce", "Software & Plattformen", "Arbeit, Care & Familie"],
     fundSize: "Fund III: $ 30 Mio. (2025)",
     email: "hello@halogenvc.com",
-    people: [{ name: "Jesse Draper", role: "Founding Partner" }],
-    description: ""
+    people: [
+      { name: "Jesse Draper", role: "Founding Partner" },
+      { name: "Jennifer Mandelbaum", role: "Partner" },
+      { name: "Ashley Balla", role: "Partner" }
+    ],
+    description: "Seed-Fonds aus Los Angeles, über 100 Investments, darunter Babylist, ThirdLove und Trust & Will."
   },
   {
     id: "xfactor",
@@ -427,17 +431,22 @@ window.VC_DATA = [
     id: "artemis",
     name: "The Artemis Fund",
     website: "https://www.theartemisfund.com/",
-    contactUrl: "",
+    contactUrl: "https://www.theartemisfund.com/contact/",
     region: "Nordamerika", country: "USA", city: "Houston",
-    type: "VC-Fonds", focus: "Nur Gründerinnen",
-    criterion: "Investiert nur in Gründerinnen, die auch CEO sind (Fintech, Commerce, Care)",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Führt Seed-Runden in den USA: Fintech, Commerce, Care und Future of Work",
+    quota: "Mindestens 84 % der Portfolio-Firmen mit mindestens einer Gründerin (28 von 33, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Seed"],
     ticket: "",
     sectors: ["Fintech", "Consumer & Commerce", "Arbeit, Care & Familie"],
-    fundSize: "",
-    email: "",
-    people: [],
-    description: ""
+    fundSize: "Fund II: $ 36 Mio. (2024)",
+    email: "community@theartemisfund.com",
+    people: [
+      { name: "Stephanie Campbell", role: "General Partner" },
+      { name: "Diana Murakhovskaya", role: "General Partner" },
+      { name: "Leslie Goldman Tepper", role: "Founding Partner" }
+    ],
+    description: "2019 als Fonds für Gründerinnen gegründet, investiert heute in Gründungsteams aller Art. Führt Seed-Runden und vermittelt Investorinnen und Investoren für Folgerunden."
   },
   {
     id: "how-women-invest",
