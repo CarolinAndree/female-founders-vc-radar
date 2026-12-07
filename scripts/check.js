@@ -69,6 +69,9 @@ common(vcs, 'Fonds',
     'stages', 'ticket', 'sectors', 'fundSize', 'email', 'people', 'description'],
   ['id', 'name', 'website', 'region', 'country', 'type', 'focus', 'criterion']);
 checkList(vcs, 'Fonds', 'stages', ['Pre-Seed', 'Seed', 'Series A', 'Growth']);
+// Branchen nur aus der festen Liste SECTORS in data/vcs.js (wichtig für Filter und Übersetzung)
+if (!Array.isArray(vc.SECTORS) || vc.SECTORS.length === 0) fail('SECTORS', 'Branchenliste fehlt');
+else checkList(vcs, 'Fonds', 'sectors', vc.SECTORS);
 
 const names = new Map();
 const domains = new Map();

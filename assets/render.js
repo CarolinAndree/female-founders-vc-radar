@@ -98,7 +98,7 @@
           fact('Art', esc(d.type)) +
           fact('Gründerinnen-Quote', esc(d.quota)) +
           fact('Phase', esc(d.stages.join(' / '))) +
-          fact('Branchen', esc(d.sectors)) +
+          fact('Branchen', esc(d.sectors.join(' · '))) +
           fact('Ticket', esc(d.ticket)) +
           fact('Fondsgröße', esc(d.fundSize)) +
           fact('E-Mail', d.email ? extLink('mailto:' + d.email, 'font-mono text-xs underline underline-offset-4 break-all hover:text-accent', esc(d.email)) : '') +

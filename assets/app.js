@@ -31,7 +31,7 @@
       if (focus !== 'ALL' && d.focus !== focus) return false;
       if (type !== 'ALL' && d.type !== type) return false;
       if (q) {
-        const hay = [d.name, d.city, d.country, d.region, d.sectors, d.criterion, d.description, d.focus, d.email,
+        const hay = [d.name, d.city, d.country, d.region, d.sectors.join(' '), d.criterion, d.description, d.focus, d.email,
           ...(d.people || []).map(p => p.name + ' ' + p.role)].join(' ').toLowerCase();
         if (!q.split(/\s+/).every(t => hay.includes(t))) return false;
       }
@@ -99,7 +99,7 @@
     const cols = ['Name', 'Region', 'Land', 'Stadt', 'Art', 'Fokus', 'Kriterium', 'Gründerinnen-Quote', 'Phasen', 'Ticket', 'Branchen', 'Website', 'E-Mail', 'Ansprechpartner'];
     // Schutz vor Formel-Injection in Excel: Zellen, die (nach Leerzeichen) mit = + - @ | beginnen, werden entschärft
     const q = v => { let s = String(v ?? ''); if (/^[\s]*[=+\-@|]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
-    const rows = list.map(d => [d.name, d.region, d.country, d.city, d.type, d.focus, d.criterion, d.quota, d.stages.join(' / '), d.ticket, d.sectors, d.website, d.email,
+    const rows = list.map(d => [d.name, d.region, d.country, d.city, d.type, d.focus, d.criterion, d.quota, d.stages.join(' / '), d.ticket, d.sectors.join(' / '), d.website, d.email,
       (d.people || []).map(p => p.name + ' (' + p.role + ')').join('; ')].map(q).join(';'));
     const blob = new Blob(['﻿' + [cols.map(q).join(';'), ...rows].join('\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
