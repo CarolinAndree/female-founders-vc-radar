@@ -120,7 +120,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── data/experts.js     Expertinnen (nur mit Einwilligung)
 ├── data/glossary.js    Glossar Deutsch → Englisch (feste Begriffe, für die englische Fassung)
 ├── data/en.json        Englische Übersetzungen (erzeugt von npm run translate, von Hand verbesserbar)
-├── en/                 Englische Seiten (erzeugt von npm run build, nicht von Hand bearbeiten)
+├── en/                 Englische Seiten, Über heißt dort about.html (erzeugt von npm run build, nicht von Hand bearbeiten)
 ├── assets/
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
 │   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel)

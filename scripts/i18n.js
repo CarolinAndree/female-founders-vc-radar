@@ -21,6 +21,9 @@ const vm = require('vm');
 
 const root = path.join(__dirname, '..');
 const PAGES = ['index.html', 'expertinnen.html', 'ueber.html'];
+// Dateiname der englischen Seite unter /en/ (wo er vom deutschen abweicht)
+const EN_NAME = { 'ueber.html': 'about.html' };
+const enName = file => EN_NAME[file] || file;
 const JS_FILES = ['assets/render.js', 'assets/common.js', 'assets/app.js', 'assets/expertinnen.js', 'scripts/prerender.js'];
 const EN_FILE = path.join(root, 'data/en.json');
 
@@ -273,4 +276,4 @@ function missingTranslations() {
   return [...html, ...plain].filter(k => !en[k] || typeof en[k].en !== 'string' || !en[k].en.trim());
 }
 
-module.exports = { root, PAGES, loadData, analyse, collect, glossary, fixedDict, readEn, writeEn, dict, restore, translateHtml, missingTranslations, decode };
+module.exports = { root, PAGES, EN_NAME, enName, loadData, analyse, collect, glossary, fixedDict, readEn, writeEn, dict, restore, translateHtml, missingTranslations, decode };

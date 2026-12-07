@@ -57,7 +57,10 @@ const experts = ex.EXPERT_DATA;
 const T = RV.T;
 
 // Adresse einer Seite je Sprache: index.html ist „/“ bzw. „/en/“
-const url = (file, lang) => SITE + (lang === 'en' ? 'en/' : '') + (file === 'index.html' ? '' : file);
+const url = (file, lang) => {
+  const name = lang === 'en' ? I.enName(file) : file;
+  return SITE + (lang === 'en' ? 'en/' : '') + (name === 'index.html' ? '' : name);
+};
 const alt = file => ['de', 'en'].map(l => '<link rel="alternate" hreflang="' + l + '" href="' + url(file, l) + '">').join('') +
   '<link rel="alternate" hreflang="x-default" href="' + url(file, 'de') + '">';
 
@@ -133,6 +136,8 @@ for (const file of I.PAGES) {
     .replace(/(<link rel="canonical" href="|<meta property="og:url" content=")[^"]*"/g, (m, a) => a + url(file, 'en') + '"')
     // Dateien liegen eine Ebene höher
     .replace(/(src|href)="(assets\/|data\/|favicon)/g, '$1="/$2')
+    // Links auf englische Seiten mit eigenem Dateinamen (ueber.html → about.html)
+    .replace(/href="([\w-]+\.html)(#[^"]*)?"/g, (m, f, h) => (I.PAGES.includes(f) ? 'href="' + I.enName(f) + (h || '') + '"' : m))
     // Startseite der englischen Fassung
     .replace(/href="\/(#[^"]*)?"/g, (m, h) => 'href="/en/' + (h || '') + '"')
     // Impressum und Datenschutz: deutsche Seiten, so gekennzeichnet
@@ -142,8 +147,8 @@ for (const file of I.PAGES) {
     // Wörterbuch vor render.js laden
     .replace(/(\s*)<script src="\/assets\/render\.js/, '$1<script src="/assets/i18n.en.js?v="></script>$1<script src="/assets/render.js');
   for (const [name, content] of Object.entries(parts(file, 'en'))) html = fill(html, name, content);
-  fs.writeFileSync(path.join(root, 'en', file), html);
-  console.log('vorgerendert: en/' + file);
+  fs.writeFileSync(path.join(root, 'en', I.enName(file)), html);
+  console.log('vorgerendert: en/' + I.enName(file));
 }
 RV.setLang('de', {});
 
@@ -151,7 +156,7 @@ RV.setLang('de', {});
 // So laden Browser nach einer Änderung die neue Fassung statt einer zwischengespeicherten.
 // Muss nach dem CSS-Build laufen (siehe package.json), damit app.css schon fertig ist.
 const hashOf = file => crypto.createHash('sha256').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 10);
-for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html', ...I.PAGES.map(f => 'en/' + f)]) {
+for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html', ...I.PAGES.map(f => 'en/' + I.enName(f))]) {
   const p = path.join(root, file);
   const html = fs.readFileSync(p, 'utf8');
   const next = html.replace(/="([\w./-]+)\?v=[\w]*"/g, (m, asset) => '="' + asset + '?v=' + hashOf(asset.replace(/^\//, '')) + '"');
