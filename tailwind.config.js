@@ -2,7 +2,7 @@
 // Swiss Style: zwei Hauptfarben (Papier, Tinte) und eine Akzentfarbe (Signalrot).
 // Hell/Dunkel tauscht nur die CSS-Variablen in src/input.css.
 module.exports = {
-  content: ['./*.html', './data/*.js', './assets/*.js'],
+  content: ['./*.html', './data/vcs.js', './data/experts.js', './assets/*.js'], // glossary.js bewusst nicht: Wörter wie „fixed“ würden sonst CSS-Klassen erzeugen
   darkMode: 'class',
   theme: {
     extend: {

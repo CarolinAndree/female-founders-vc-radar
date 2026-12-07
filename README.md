@@ -86,6 +86,8 @@ Regeln für Einträge:
 - **Fokus:** `Nur Gründerinnen` · `Gründerinnen-Quote`
 - **Region:** `Deutschland` · `Europa` · `Nordamerika` · `Asien-Pazifik` · `Afrika` · `Weltweit`
 - **Art:** `VC-Fonds` · `Angel-Netzwerk` · `Programm`
+- **Branchen:** nur aus der festen Liste `SECTORS` oben in `data/vcs.js`, wichtigste zuerst.
+- **Neue feste Werte** (Branche, Land, Stadt, Rolle) brauchen eine englische Entsprechung in [`data/glossary.js`](data/glossary.js). `npm run check` meldet, was fehlt.
 
 ## Expertinnen
 
@@ -103,6 +105,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── sitemap.xml         Seitenliste für Google & Bing
 ├── data/vcs.js         Alle Fonds & Programme (hier pflegen)
 ├── data/experts.js     Expertinnen (nur mit Einwilligung)
+├── data/glossary.js    Glossar Deutsch → Englisch (feste Begriffe, für die englische Fassung)
 ├── assets/
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
 │   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel)

@@ -125,6 +125,28 @@ for (const e of experts) {
   if (!(httpsUrl(e.linkedin) && domain(e.linkedin).endsWith('linkedin.com'))) fail(w, 'linkedin ist keine linkedin.com-Adresse');
 }
 
+// ─── Glossar ───
+// Jeder feste Wert aus den Daten braucht eine englische Entsprechung in data/glossary.js
+const gl = loadData('data/glossary.js').GLOSSARY;
+if (!gl || !gl.fixed || !gl.terms) fail('Glossar', 'data/glossary.js fehlt oder ist unvollständig');
+else {
+  const need = (group, values, where) => {
+    const dict = gl.fixed[group] || {};
+    for (const v of new Set(values.filter(filled))) if (!filled(dict[v])) fail('Glossar', where + ' „' + v + '“ fehlt in fixed.' + group);
+  };
+  need('region', vcs.map(d => d.region), 'Region');
+  need('type', vcs.map(d => d.type), 'Art');
+  need('focus', vcs.map(d => d.focus), 'Fokus');
+  need('stages', vcs.flatMap(d => d.stages || []), 'Phase');
+  need('sectors', vc.SECTORS || [], 'Branche');
+  need('country', [...vcs, ...experts].map(d => d.country), 'Land');
+  need('city', [...vcs, ...experts].map(d => d.city), 'Stadt');
+  need('roles', experts.flatMap(e => e.roles || []), 'Rolle');
+  need('fields', experts.flatMap(e => e.fields || []), 'Fachgebiet');
+  need('phases', experts.flatMap(e => e.phases || []), 'Expertinnen-Phase');
+  for (const s of strings(gl)) if (LONG_DASH.test(s)) fail('Glossar', 'langer Gedankenstrich in „' + s + '“');
+}
+
 // ─── IDs als Sprungadresse ───
 // Jeder Eintrag ist unter #id erreichbar (z. B. gruenderinnen-radar.de/#nucleus-capital).
 // Die id darf daher nicht mit einer festen id der Seite kollidieren. Bestehende ids nie umbenennen, sonst gehen geteilte Links kaputt.
