@@ -13,7 +13,7 @@
 //   Nur aktiv: belegte Neuinvestition oder offene Ausschreibung in den letzten 18 Monaten, sonst entfernen.
 //   stages:  ["Pre-Seed","Seed","Series A","Growth"]
 
-window.LAST_UPDATED = "2026-12-05";
+window.LAST_UPDATED = "2026-12-07";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -57,7 +57,7 @@ window.VC_DATA = [
     region: "Deutschland", country: "Deutschland", city: "München",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Impact-Startups mit Frontier-Technologie in Europa, die ganze Systeme verändern",
-    quota: "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 28, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 28, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed", "Series A"],
     ticket: "€ 0,5 bis 3 Mio. Erstinvestment, bis zu € 8 Mio. insgesamt",
     sectors: "Klima und Energie, Industrie, Natur und Biodiversität, Gesundheit, FemTech, Biosicherheit",
@@ -79,7 +79,7 @@ window.VC_DATA = [
     region: "Deutschland", country: "Deutschland", city: "Berlin",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Food-, Agrar-, Energie- und Ressourcen-Tech; 70 % Europa, 30 % weltweit",
-    quota: "Mindestens 35 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 26, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 34 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 26, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed", "Series A"],
     ticket: "€ 500k bis 2,5 Mio.",
     sectors: "Food, Landwirtschaft, Energie, Ressourcen; Deep Tech, KI, Consumer",
@@ -99,7 +99,7 @@ window.VC_DATA = [
     region: "Deutschland", country: "Deutschland", city: "Berlin",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Technische Teams in programmierbarer Biologie, Food Tech und Industrie; Europa und USA",
-    quota: "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 37, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 37, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). Nucleus selbst nennt 51 % mit Mitgründerin (eigene Website, Dezember 2026).",
     stages: ["Pre-Seed"],
     ticket: "bis zu € 1 Mio., Lead oder Co-Lead",
     sectors: "Programmierbare Biologie, Food Tech, Energie, Fertigung, Materialien, Lieferketten",
@@ -197,7 +197,7 @@ window.VC_DATA = [
     region: "Europa", country: "Großbritannien", city: "London",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "„Inclusive VC“, sucht gezielt übersehene Gründer:innen",
-    quota: "Mindestens 34 % der Portfolio-Firmen mit einer Frau als CEO (19 von 56, eigene Zählung, Stand Dezember 2026). Ada selbst nennt 48 %, wahrscheinlich inklusive Mitgründerinnen.",
+    quota: "Mindestens 33 % der Portfolio-Firmen mit einer Frau als CEO (19 von 56, eigene Zählung, Stand Dezember 2026). Ada selbst nennt 48 % mit Gründerin (Ankündigung Fonds II, 2024).",
     stages: ["Pre-Seed"],
     ticket: "£ 250k bis 1 Mio.",
     sectors: "Klima, Gesundheit, Economic Empowerment",
@@ -523,7 +523,7 @@ window.VC_DATA = [
     region: "Nordamerika", country: "USA", city: "New York",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Diverse Gründer:innen mit eigener Erfahrung im Problem („lived experience“), B2B und B2C",
-    quota: "82 % der Portfolio-Firmen mit mindestens einer Gründerin (50 von 61, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 81 % der Portfolio-Firmen mit mindestens einer Gründerin (50 von 61, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "$ 500k bis 2 Mio.",
     sectors: "Health, Work, Vertical AI, Consumer, Fintech, Climate",
@@ -579,7 +579,7 @@ window.VC_DATA = [
     region: "Afrika", country: "Afrika (pan-afrikanisch)", city: "",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Tech-Startups in Afrika, Ziel: 50 % des Fonds in von Frauen gegründete oder geführte Startups",
-    quota: "Ca. 30 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 20, eigene Zählung, Stand Dezember 2026). Janngo selbst nennt 56 %, zählt dabei aber auch von Frauen geführte Firmen mit.",
+    quota: "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 20, eigene Zählung, Stand Dezember 2026). Janngo selbst nennt über 50 % „women-led“, also von Frauen geführt, nicht unbedingt gegründet (eigene Website, Dezember 2026).",
     stages: ["Seed", "Series A"],
     ticket: "",
     sectors: "Tech-Plattformen, KMU, SDGs",
@@ -596,7 +596,7 @@ window.VC_DATA = [
     region: "Afrika", country: "Mauritius", city: "",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "„Female focused“: Frauen in Gründung, Führung oder Team oder als Zielgruppe; tech-basierte B2B- und B2B2C-Startups in Afrika",
-    quota: "Mindestens 44 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 16, gezählt auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 43 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 16, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "",
     sectors: "Sektor-agnostisch, u. a. Health, Logistik, Agritech, Future of Work",
