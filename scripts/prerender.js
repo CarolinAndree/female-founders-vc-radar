@@ -136,7 +136,7 @@ for (const file of I.PAGES) {
     .replace(/(<link rel="canonical" href="|<meta property="og:url" content=")[^"]*"/g, (m, a) => a + url(file, 'en') + '"')
     // Dateien liegen eine Ebene höher
     .replace(/(src|href)="(assets\/|data\/|favicon)/g, '$1="/$2')
-    // Links auf englische Seiten mit eigenem Dateinamen (ueber.html → about.html)
+    // Links auf englische Seiten mit eigenem Dateinamen (ueber.html → about.html, expertinnen.html → experts.html)
     .replace(/href="([\w-]+\.html)(#[^"]*)?"/g, (m, f, h) => (I.PAGES.includes(f) ? 'href="' + I.enName(f) + (h || '') + '"' : m))
     // Startseite der englischen Fassung
     .replace(/href="\/(#[^"]*)?"/g, (m, h) => 'href="/en/' + (h || '') + '"')
