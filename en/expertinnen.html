@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Women experts | Female Founders VC Radar</title>
+  <meta name="description" content="Female lawyers, notaries and advisers specialising in start-ups, financing and exits. Only those who have given their consent will be included.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Women experts | Female Founders VC Radar">
+  <meta property="og:description" content="Female lawyers, notaries and advisers specialising in start-ups, financing and exits. Only those who have given their consent will be included.">
+  <meta property="og:url" content="https://gruenderinnen-radar.de/en/expertinnen.html">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Female Founders VC Radar">
+  <meta property="og:image" content="https://gruenderinnen-radar.de/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Funding for female founders. Female Founders VC Radar, gruenderinnen-radar.de">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gruenderinnen-radar.de/en/expertinnen.html">
+  <!-- prerender:alt --><link rel="alternate" hreflang="de" href="https://gruenderinnen-radar.de/expertinnen.html"><link rel="alternate" hreflang="en" href="https://gruenderinnen-radar.de/en/expertinnen.html"><link rel="alternate" hreflang="x-default" href="https://gruenderinnen-radar.de/expertinnen.html"><!-- /prerender:alt -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=51214057bf">
+  <!-- Alles lokal: keine Anfragen an Google, CDNs oder andere fremde Server -->
+  <link rel="stylesheet" href="/assets/app.css?v=2e2899e244">
+  <script src="/assets/theme.js?v=36d7f6ac5f"></script>
+</head>
+<body class="min-h-screen antialiased">
+
+  <!-- Kopfzeile -->
+  <header class="border-b border-ink">
+    <div class="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-3 sm:px-8">
+      <a href="/en/" class="flex items-center gap-3" aria-label="Female Founders VC Radar, Home">
+        <span class="block h-4 w-4 bg-accent" aria-hidden="true"></span>
+        <span class="hidden font-mono text-[11px] uppercase tracking-[0.12em] sm:inline">Female Founders VC Radar</span>
+      </a>
+      <nav class="flex items-center gap-1 sm:gap-2 max-sm:[&_.btn]:px-2" aria-label="Main navigation">
+        <span class="label mr-2 hidden lg:inline"><!-- prerender:updated -->As of 27 November 2026<!-- /prerender:updated --></span>
+        <a href="/en/" class="btn">Capital</a>
+        <a href="expertinnen.html" class="btn is-active" aria-current="page">Women experts</a>
+        <a href="ueber.html" class="btn">About</a>
+        <a href="/expertinnen.html" class="btn" lang="de" hreflang="de" translate="no" data-lang aria-label="Deutsche Fassung">DE</a>
+        <button type="button" data-action="toggleTheme" class="btn" aria-label="Switch between light and dark mode">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-[1440px] px-4 sm:px-8">
+
+    <!-- Einstieg: Titel links, Erklärung rechts -->
+    <section class="grid grid-cols-12 gap-x-8 gap-y-10 border-b border-ink py-16 sm:py-28">
+      <div class="col-span-12 lg:col-span-8">
+        <h1 class="text-[44px] font-bold leading-[0.95] tracking-[-0.04em] sm:text-7xl lg:text-[96px]">Law, notarial services<br>&amp; exit.</h1>
+      </div>
+      <div class="col-span-12 border-t border-ink pt-4 lg:col-span-4 lg:self-end lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+        <p class="label">Women experts</p>
+        <p class="mt-4 max-w-sm text-lg leading-relaxed text-ink/75">Anyone setting up, financing or selling a business needs women lawyers, notaries and advisers. There are few of them. Only those who have given their consent are accepted.</p>
+        <div class="mt-6 max-w-sm border border-ink p-4">
+          <p class="label text-accent">Under construction</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/75">The directory is currently being compiled. Further women experts are being added gradually, each only with their express consent.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suche & Filter: wie beim Kapital-Radar -->
+    <section class="border-b border-ink py-8" aria-labelledby="dirTitle">
+      <h2 id="dirTitle" class="label mb-6">Directory</h2>
+      <div class="grid grid-cols-12 gap-x-4 gap-y-4">
+        <label class="col-span-12 md:col-span-7">
+          <span class="label mb-2 block">Search</span>
+          <input id="searchInput" type="search" placeholder="Name, city, practice area" class="field">
+        </label>
+        <label class="col-span-7 md:col-span-3">
+          <span class="label mb-2 block">Stage</span>
+          <select id="fPhase" class="field"></select>
+        </label>
+        <div class="col-span-5 flex items-end md:col-span-2">
+          <button type="button" id="advToggle" data-action="toggleAdvanced" class="btn h-[42px] w-full justify-center" aria-expanded="false" aria-controls="advFilters">More filters +</button>
+        </div>
+      </div>
+
+      <div id="rolePills" class="mt-5 flex flex-wrap items-center gap-2" aria-label="Quick filter by role"></div>
+
+      <div id="advFilters" class="mt-6 hidden grid-cols-12 gap-x-4 gap-y-4 border-t border-ink/20 pt-6">
+        <label class="col-span-6 md:col-span-3"><span class="label mb-2 block">Practice area</span><select id="fField" class="field"></select></label>
+        <label class="col-span-6 md:col-span-3"><span class="label mb-2 block">Location</span><select id="fCity" class="field"></select></label>
+      </div>
+    </section>
+
+    <!-- Ergebniszeile -->
+    <section class="py-5" aria-label="Result">
+      <p aria-live="polite"><span id="statTotal" class="font-mono text-2xl font-semibold"><!-- prerender:total -->1<!-- /prerender:total --></span> <span id="statLabel" class="text-ink/70"><!-- prerender:label -->woman expert<!-- /prerender:label --></span></p>
+      <div id="chips" class="mt-3 flex flex-wrap gap-2"></div>
+    </section>
+
+    <!-- Liste: Tabelle auf dem Desktop, Karten auf dem Handy (gleiches HTML, Darstellung per CSS) -->
+    <!-- Die Einträge zwischen den prerender-Markierungen schreibt „npm run build“ (scripts/prerender.js). Nicht von Hand bearbeiten. -->
+    <div id="tableWrap">
+      <table class="entries w-full border-collapse text-left text-sm max-md:border-t max-md:border-ink">
+        <thead>
+          <tr class="border-y border-ink">
+            <th class="py-3 pr-4 font-normal" aria-sort="none"><button type="button" class="label inline-flex items-center gap-1.5 hover:text-ink" data-sort="name">Name &amp; location<span class="sorti"></span></button></th>
+            <th class="py-3 pr-4 font-normal" aria-sort="none"><button type="button" class="label inline-flex items-center gap-1.5 hover:text-ink" data-sort="role">Role<span class="sorti"></span></button></th>
+            <th class="py-3 pr-4 font-normal" aria-sort="none"><button type="button" class="label inline-flex items-center gap-1.5 hover:text-ink" data-sort="field">Practice area<span class="sorti"></span></button></th>
+            <th class="py-3 pr-4 font-normal" aria-sort="none"><button type="button" class="label inline-flex items-center gap-1.5 hover:text-ink" data-sort="phase">Stage<span class="sorti"></span></button></th>
+            <th class="label py-3 pr-4 font-normal">Contact</th>
+            <th class="w-8 py-3"><span class="sr-only">Expand</span></th>
+          </tr>
+        </thead>
+        <tbody id="tbody"><!-- prerender:rows --><tr id="andrea-reichert-clauss" data-toggle="andrea-reichert-clauss" class="entry"><td class="cell cell-name"><button type="button" class="toggle-btn" aria-expanded="false" aria-controls="d-andrea-reichert-clauss">Dr. Andrea Reichert-Clauss</button><div class="mt-1 text-xs text-ink/55">Berlin, Germany</div></td><td class="cell cell-meta"><div class="flex flex-wrap gap-1"><span class="tag">Lawyer</span><span class="tag">Civil-law notary</span></div></td><td class="cell cell-meta max-md:text-xs">M&amp;A</td><td class="cell cell-meta"><span class="font-mono text-xs">Financing / Exit</span></td><td class="cell cell-contact"><div class="flex flex-wrap gap-1"><a href="https://www.linkedin.com/in/dr-andrea-reichert-clauss-357734a/" target="_blank" rel="noopener noreferrer" title="LinkedIn: Dr. Andrea Reichert-Clauss" aria-label="LinkedIn: Dr. Andrea Reichert-Clauss" class="icon-btn"><span class="font-mono text-[11px] font-semibold leading-none" aria-hidden="true">in</span></a></div></td><td class="cell-toggle"><span class="toggle-sign" aria-hidden="true"></span></td></tr><tr id="d-andrea-reichert-clauss" class="entry-detail" hidden><td colspan="6"><div class="detail-grid"><div class="col-span-12 lg:col-span-5"><p class="label mb-3">Focus</p><p class="text-lg leading-relaxed">Lawyer &amp; Civil-law notary with a focus on M&amp;A.</p><div class="mt-6 flex flex-wrap gap-2"><a href="https://www.linkedin.com/in/dr-andrea-reichert-clauss-357734a/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">LinkedIn profile <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a></div></div><div class="col-span-12 lg:col-span-7"><p class="label mb-3">Key facts</p><dl class="border-b border-ink/20"><div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">Role</dt><dd>Lawyer, Civil-law notary</dd></div><div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">Practice area</dt><dd>M&amp;A</dd></div><div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">Stage</dt><dd>Financing / Exit</dd></div><div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">Location</dt><dd>Berlin, Germany</dd></div><div class="grid grid-cols-[7rem_1fr] gap-4 border-t border-ink/20 py-2.5 sm:grid-cols-[9rem_1fr]"><dt class="label pt-0.5">Recognition</dt><dd>Best Lawyers in Germany, since 2021</dd></div></dl></div></div></td></tr><!-- /prerender:rows --></tbody>
+      </table>
+    </div>
+
+    <div id="emptyState" class="border-y border-ink py-20" hidden>
+      <p class="label">0 results</p>
+      <p class="mt-3 text-2xl font-bold tracking-tight">No matching women experts.</p>
+      <button type="button" data-action="resetFilters" class="btn btn-accent mt-6">Reset all filters</button>
+    </div>
+
+    <p class="max-w-4xl py-6 text-xs leading-relaxed text-ink/55">Information provided without guarantee and without recommendation. The list is a directory, not a ranking. Each woman expert has been included only with their express consent, which they may withdraw at any time. This site does not store anything in your browser.</p>
+  </main>
+
+  <footer class="border-t border-ink">
+    <div class="mx-auto grid max-w-[1440px] gap-px bg-ink sm:grid-cols-2 lg:grid-cols-4">
+      <div class="bg-paper px-4 py-6 sm:px-8">
+        <p class="label text-ink">Female Founders VC Radar</p>
+        <p class="mt-3 text-sm text-ink/70">Capital &amp; women experts<br>for female founders.</p>
+        <p class="label mt-6"><!-- prerender:stand -->As of 7 December 2026<br>34 funds &amp; programmes<!-- /prerender:stand --></p>
+      </div>
+      <nav class="bg-paper px-4 py-6 sm:px-8" aria-label="Pages">
+        <p class="label">Pages</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="/en/" class="hover:text-accent">Capital</a></li>
+          <li><a href="expertinnen.html" class="hover:text-accent">Women experts</a></li>
+          <li><a href="ueber.html" class="hover:text-accent">About</a></li>
+        </ul>
+      </nav>
+      <nav class="bg-paper px-4 py-6 sm:px-8" aria-label="Project">
+        <p class="label">Project</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="ueber.html#methode" class="hover:text-accent">Admission rules</a></li>
+          <li><a href="https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/.github/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Suggest a fund<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a></li>
+          <li><a href="https://github.com/CarolinAndree/female-founders-vc-radar" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Source code<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="hover:text-accent">LinkedIn<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a></li>
+        </ul>
+      </nav>
+      <nav class="bg-paper px-4 py-6 sm:px-8" aria-label="Legal">
+        <p class="label">Legal</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="/impressum.html" class="hover:text-accent" hreflang="de">Legal notice (German)</a></li>
+          <li><a href="/datenschutz.html" class="hover:text-accent" hreflang="de">Privacy policy (German)</a></li>
+          <li><a href="https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" class="hover:text-accent">Licence (MIT)<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="border-t border-ink">
+      <p class="label mx-auto max-w-[1440px] px-4 py-5 sm:px-8">© SmoochyPod UG (haftungsbeschränkt)</p>
+    </div>
+  </footer>
+
+  <script src="/data/experts.js?v=19e954312c"></script>
+  <script src="/assets/i18n.en.js?v=ac311e818b"></script>
+  <script src="/assets/render.js?v=f839e62c0b"></script>
+  <script src="/assets/common.js?v=2479fad758"></script>
+  <script src="/assets/expertinnen.js?v=afde522f37"></script>
+</body>
+</html>

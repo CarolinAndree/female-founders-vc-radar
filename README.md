@@ -31,6 +31,7 @@ Es gibt Investor:innen, die das ändern wollen, aber sie sind schwer zu finden. 
 | **Kontakt** | Website, öffentliche E-Mail und Ansprechpartner:innen mit LinkedIn-Link |
 | **CSV-Export** | Gefilterte Liste für Excel/Numbers herunterladen |
 | **Hell & Dunkel** | Folgt der Systemeinstellung, umschaltbar |
+| **Englisch** | Ganze Seite auch auf Englisch unter `/en/`, Umschalter DE/EN oben rechts |
 | **Mobil** | Auf dem Handy werden die Zeilen zu Karten (gleiches HTML, nur anderes CSS) |
 
 ## Kategorien
@@ -89,6 +90,18 @@ Regeln für Einträge:
 - **Branchen:** nur aus der festen Liste `SECTORS` oben in `data/vcs.js`, wichtigste zuerst.
 - **Neue feste Werte** (Branche, Land, Stadt, Rolle) brauchen eine englische Entsprechung in [`data/glossary.js`](data/glossary.js). `npm run check` meldet, was fehlt.
 
+## Englische Fassung
+
+Unter [`/en/`](https://gruenderinnen-radar.de/en/) gibt es Startseite, Expertinnen und Über auf Englisch (britisch). Impressum und Datenschutz gibt es nur auf Deutsch.
+
+- **Deutsch ist die Quelle.** Texte werden nur auf Deutsch gepflegt, in den HTML-Seiten, in `data/` und in `T('…')` im JavaScript.
+- **`npm run translate`** schickt neue oder geänderte deutsche Texte an DeepL und speichert das Ergebnis in [`data/en.json`](data/en.json). Dafür muss in der Datei `.env` die Zeile `DEEPL_API_KEY=…` stehen. Die Datei kommt nie ins Repo. DeepL wird nur dabei aufgerufen, nie von der Website.
+- **Von Hand verbessern:** In `data/en.json` den Wert `"en"` ändern. Weicht er von `"deepl"` ab, fasst `npm run translate` ihn nie wieder an.
+- **Feste Begriffe** (Kategorien, Branchen, Länder, Städte) kommen aus [`data/glossary.js`](data/glossary.js), nicht von DeepL. Die übrigen Fachbegriffe im Glossar bekommt DeepL bei jedem Lauf mit.
+- `npm run check` bricht ab, wenn ein deutscher Text noch keine Übersetzung hat.
+
+Reihenfolge nach einer Änderung: `npm run translate`, dann `npm run build`.
+
 ## Expertinnen
 
 Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit haben eine eigene Seite (`expertinnen.html`) und stehen in [`data/experts.js`](data/experts.js). **Einzelpersonen werden nur mit ihrer ausdrücklichen Einwilligung aufgenommen**, das Datum steht im Feld `consent`. Die Kanzlei wird erst eingetragen, wenn die Person sie bestätigt hat.
@@ -106,6 +119,8 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── data/vcs.js         Alle Fonds & Programme (hier pflegen)
 ├── data/experts.js     Expertinnen (nur mit Einwilligung)
 ├── data/glossary.js    Glossar Deutsch → Englisch (feste Begriffe, für die englische Fassung)
+├── data/en.json        Englische Übersetzungen (erzeugt von npm run translate, von Hand verbesserbar)
+├── en/                 Englische Seiten (erzeugt von npm run build, nicht von Hand bearbeiten)
 ├── assets/
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
 │   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel)
@@ -116,6 +131,8 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── fonts/          DM Sans, JetBrains Mono
 │   └── img/            Porträt, Vorschaubild für Links (og.png)
 ├── scripts/check.js    Prüft die Daten vor dem Build
+├── scripts/translate.js  Übersetzt neue Texte mit DeepL (npm run translate)
+├── scripts/i18n.js     Bausteine für die englische Fassung
 ├── scripts/prerender.js  Schreibt Einträge ins HTML, setzt Versionsnummern
 └── src/input.css       Quelle für assets/app.css
 ```

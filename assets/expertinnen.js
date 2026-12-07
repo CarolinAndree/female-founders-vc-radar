@@ -2,7 +2,7 @@
 // Zeichnen: render.js (RV), Seiten-Helfer: common.js (RC).
 (function () {
   'use strict';
-  const { esc, expertRow, expertCount } = window.RV;
+  const { T, esc, expertRow, expertCount } = window.RV;
   const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions } = window.RC;
 
   const DATA = (window.EXPERT_DATA || []).slice();
@@ -23,7 +23,8 @@
       if (field !== 'ALL' && !e.fields.includes(field)) return false;
       if (city !== 'ALL' && e.city !== city) return false;
       if (q) {
-        const hay = [e.name, e.city, e.country, e.firm, e.recognition, ...e.roles, ...e.fields, ...e.phases].join(' ').toLowerCase();
+        const de = [e.name, e.city, e.country, e.firm, e.recognition, ...e.roles, ...e.fields, ...e.phases];
+        const hay = de.concat(de.map(x => T(x))).join(' ').toLowerCase();
         if (!q.split(/\s+/).every(t => hay.includes(t))) return false;
       }
       return true;
@@ -44,11 +45,11 @@
   function activeFilters() {
     const out = [];
     const q = $('searchInput').value.trim();
-    if (q) out.push(['search', 'Suche: ' + q]);
-    if (state.role !== 'ALL') out.push(['role', state.role]);
+    if (q) out.push(['search', T('Suche: {q}', { q })]);
+    if (state.role !== 'ALL') out.push(['role', T(state.role)]);
     [['fPhase', 'phase'], ['fField', 'field'], ['fCity', 'city']].forEach(([id, key]) => {
       const v = $(id).value;
-      if (v !== 'ALL') out.push([key, v]);
+      if (v !== 'ALL') out.push([key, T(v)]);
     });
     return out;
   }
@@ -62,7 +63,7 @@
     document.querySelectorAll('[data-action="setRole"]').forEach(b => b.classList.toggle('is-active', state.role === b.dataset.arg));
     $('advFilters').classList.toggle('hidden', !state.advanced);
     $('advFilters').classList.toggle('grid', state.advanced);
-    $('advToggle').textContent = state.advanced ? 'Weniger Filter −' : 'Weitere Filter +';
+    $('advToggle').textContent = state.advanced ? T('Weniger Filter −') : T('Weitere Filter +');
     $('advToggle').setAttribute('aria-expanded', String(state.advanced));
     markSort(state.sort);
     $('chips').innerHTML = chipsHtml(activeFilters());
@@ -106,10 +107,10 @@
   };
 
   // ───────── Start ─────────
-  $('rolePills').innerHTML = ROLES.map(r => '<button type="button" class="pill" data-action="setRole" data-arg="' + esc(r) + '">' + esc(r) + '</button>').join('');
-  fillSelect('fPhase', 'Alle', PHASES);
-  fillSelect('fField', 'Alle', FIELDS);
-  fillSelect('fCity', 'Alle', CITIES);
+  $('rolePills').innerHTML = ROLES.map(r => '<button type="button" class="pill" data-action="setRole" data-arg="' + esc(r) + '">' + esc(T(r)) + '</button>').join('');
+  fillSelect('fPhase', T('Alle'), PHASES, T);
+  fillSelect('fField', T('Alle'), FIELDS, T);
+  fillSelect('fCity', T('Alle'), CITIES, T);
   $('searchInput').addEventListener('input', render);
   ['fPhase', 'fField', 'fCity'].forEach(id => $(id).addEventListener('change', render));
 

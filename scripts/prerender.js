@@ -10,6 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const RV = require('../assets/render.js');
+const I = require('./i18n.js');
 
 const root = path.join(__dirname, '..');
 
@@ -51,64 +52,109 @@ const jsonLd = obj => '<script type="application/ld+json">' +
 
 const vc = loadData('data/vcs.js');
 const vcs = RV.byName(vc.VC_DATA);
-// Stand und Anzahl im Footer aller drei Seiten
-const stand = RV.esc(RV.updatedText(vc.LAST_UPDATED)) + '<br>' + vcs.length + ' Fonds &amp; Programme';
-page('index.html', {
-  jsonld: jsonLd({
-    '@type': 'Dataset',
-    name: 'Female Founders VC Radar',
-    alternateName: 'Gründerinnen-Radar',
-    description: 'Kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die in Gründerinnen investieren: ' +
-      'nur mit mindestens einer Gründerin im Team oder mit öffentlich belegter Gründerinnen-Quote von mindestens 30 %. ' +
-      'Mit Region, Phase, Kriterium und Kontaktweg, jeder Eintrag öffentlich belegt.',
-    url: SITE,
-    inLanguage: 'de',
-    isAccessibleForFree: true,
-    license: 'https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/LICENSE',
-    dateModified: vc.LAST_UPDATED,
-    creator: PERSON,
-    publisher: { '@type': 'Organization', name: 'SmoochyPod UG (haftungsbeschränkt)' },
-    about: {
-      '@type': 'ItemList',
-      numberOfItems: vcs.length,
-      itemListElement: vcs.map((d, i) => ({
-        '@type': 'ListItem', position: i + 1,
-        item: { '@type': 'Organization', name: d.name, url: d.website }
-      }))
-    }
-  }),
-  updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
-  total: String(vcs.length),
-  label: RV.esc(RV.vcCount(vcs.length, vcs.length)),
-  rows: vcs.map(d => RV.vcRow(d, false)).join(''),
-  stand
-});
-
 const ex = loadData('data/experts.js');
 const experts = ex.EXPERT_DATA;
-page('expertinnen.html', {
-  updated: RV.esc(RV.updatedText(ex.EXPERTS_UPDATED)),
-  total: String(experts.length),
-  label: RV.esc(RV.expertCount(experts.length, experts.length)),
-  rows: experts.map(e => RV.expertRow(e, false)).join(''),
-  stand
-});
+const T = RV.T;
 
-page('ueber.html', {
-  jsonld: jsonLd(PERSON),
-  updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
-  date: RV.esc(new Date(vc.LAST_UPDATED).toLocaleDateString('de-DE')),
-  stand
-});
+// Adresse einer Seite je Sprache: index.html ist „/“ bzw. „/en/“
+const url = (file, lang) => SITE + (lang === 'en' ? 'en/' : '') + (file === 'index.html' ? '' : file);
+const alt = file => ['de', 'en'].map(l => '<link rel="alternate" hreflang="' + l + '" href="' + url(file, l) + '">').join('') +
+  '<link rel="alternate" hreflang="x-default" href="' + url(file, 'de') + '">';
+
+// Inhalte der prerender-Bereiche, in der gerade eingestellten Sprache (RV.setLang)
+function parts(file, lang) {
+  // Stand und Anzahl im Footer aller drei Seiten
+  const stand = RV.esc(RV.updatedText(vc.LAST_UPDATED)) + '<br>' + RV.esc(T('{n} Fonds & Programme', { n: vcs.length }));
+  if (file === 'index.html') return {
+    alt: alt(file),
+    jsonld: jsonLd({
+      '@type': 'Dataset',
+      name: 'Female Founders VC Radar',
+      alternateName: 'Gründerinnen-Radar',
+      description: T('Kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die in Gründerinnen investieren: nur mit mindestens einer Gründerin im Team oder mit öffentlich belegter Gründerinnen-Quote von mindestens 30 %. Mit Region, Phase, Kriterium und Kontaktweg, jeder Eintrag öffentlich belegt.'),
+      url: url(file, lang),
+      inLanguage: lang,
+      isAccessibleForFree: true,
+      license: 'https://github.com/CarolinAndree/female-founders-vc-radar/blob/main/LICENSE',
+      dateModified: vc.LAST_UPDATED,
+      creator: PERSON,
+      publisher: { '@type': 'Organization', name: 'SmoochyPod UG (haftungsbeschränkt)' },
+      about: {
+        '@type': 'ItemList',
+        numberOfItems: vcs.length,
+        itemListElement: vcs.map((d, i) => ({
+          '@type': 'ListItem', position: i + 1,
+          item: { '@type': 'Organization', name: d.name, url: d.website }
+        }))
+      }
+    }),
+    updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
+    total: String(vcs.length),
+    label: RV.esc(RV.vcCount(vcs.length, vcs.length)),
+    rows: vcs.map(d => RV.vcRow(d, false)).join(''),
+    stand
+  };
+  if (file === 'expertinnen.html') return {
+    alt: alt(file),
+    updated: RV.esc(RV.updatedText(ex.EXPERTS_UPDATED)),
+    total: String(experts.length),
+    label: RV.esc(RV.expertCount(experts.length, experts.length)),
+    rows: experts.map(e => RV.expertRow(e, false)).join(''),
+    stand
+  };
+  return {
+    alt: alt(file),
+    jsonld: jsonLd(PERSON),
+    updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
+    date: RV.esc(RV.dateText(vc.LAST_UPDATED)),
+    stand
+  };
+}
+
+// ───────── Deutsch ─────────
+RV.setLang('de', {});
+for (const file of I.PAGES) page(file, parts(file, 'de'));
+
+// ───────── Englisch unter /en/ ─────────
+// Ausgangspunkt ist die fertige deutsche Seite. Texte kommen aus data/en.json und data/glossary.js.
+// Impressum und Datenschutz gibt es nur auf Deutsch, die englischen Seiten verlinken dorthin.
+const dict = I.dict();
+fs.mkdirSync(path.join(root, 'en'), { recursive: true });
+fs.writeFileSync(path.join(root, 'assets/i18n.en.js'),
+  '// Erzeugt von scripts/prerender.js aus data/en.json und data/glossary.js. Nicht von Hand bearbeiten.\n' +
+  'window.I18N = ' + JSON.stringify({ lang: 'en', dict }) + ';\n');
+RV.setLang('en', dict);
+for (const file of I.PAGES) {
+  let html = I.translateHtml(fs.readFileSync(path.join(root, file), 'utf8'), dict);
+  html = html
+    .replace('<html lang="de">', '<html lang="en">')
+    .replace('<meta property="og:locale" content="de_DE">', '<meta property="og:locale" content="en_GB">')
+    .replace('<meta property="og:site_name" content="Gründerinnen-Radar">', '<meta property="og:site_name" content="Female Founders VC Radar">')
+    .replace(/(<link rel="canonical" href="|<meta property="og:url" content=")[^"]*"/g, (m, a) => a + url(file, 'en') + '"')
+    // Dateien liegen eine Ebene höher
+    .replace(/(src|href)="(assets\/|data\/|favicon)/g, '$1="/$2')
+    // Startseite der englischen Fassung
+    .replace(/href="\/(#[^"]*)?"/g, (m, h) => 'href="/en/' + (h || '') + '"')
+    // Impressum und Datenschutz: deutsche Seiten, so gekennzeichnet
+    .replace(/(<a [^>]*href=")((?:impressum|datenschutz)\.html)("[^>]*)>([\s\S]*?)<\/a>/g, '$1/$2$3 hreflang="de">$4 (German)</a>')
+    // Sprachumschalter zeigt auf die deutsche Seite
+    .replace(/<a [^>]*data-lang[^>]*>EN<\/a>/, '<a href="/' + (file === 'index.html' ? '' : file) + '" class="btn" lang="de" hreflang="de" translate="no" data-lang aria-label="Deutsche Fassung">DE</a>')
+    // Wörterbuch vor render.js laden
+    .replace(/(\s*)<script src="\/assets\/render\.js/, '$1<script src="/assets/i18n.en.js?v="></script>$1<script src="/assets/render.js');
+  for (const [name, content] of Object.entries(parts(file, 'en'))) html = fill(html, name, content);
+  fs.writeFileSync(path.join(root, 'en', file), html);
+  console.log('vorgerendert: en/' + file);
+}
+RV.setLang('de', {});
 
 // Versionsnummer ?v= = Fingerabdruck des Dateiinhalts: ändert sich nur, wenn sich die Datei ändert.
 // So laden Browser nach einer Änderung die neue Fassung statt einer zwischengespeicherten.
 // Muss nach dem CSS-Build laufen (siehe package.json), damit app.css schon fertig ist.
 const hashOf = file => crypto.createHash('sha256').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 10);
-for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html']) {
+for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html', ...I.PAGES.map(f => 'en/' + f)]) {
   const p = path.join(root, file);
   const html = fs.readFileSync(p, 'utf8');
-  const next = html.replace(/="([\w./-]+)\?v=[\w]*"/g, (m, asset) => '="' + asset + '?v=' + hashOf(asset) + '"');
+  const next = html.replace(/="([\w./-]+)\?v=[\w]*"/g, (m, asset) => '="' + asset + '?v=' + hashOf(asset.replace(/^\//, '')) + '"');
   if (next !== html) fs.writeFileSync(p, next);
 }
 console.log('Versionsnummern gesetzt');

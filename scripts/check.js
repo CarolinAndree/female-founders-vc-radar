@@ -147,6 +147,18 @@ else {
   for (const s of strings(gl)) if (LONG_DASH.test(s)) fail('Glossar', 'langer Gedankenstrich in „' + s + '“');
 }
 
+// ─── Englische Fassung ───
+// Jeder deutsche Text braucht eine Übersetzung in data/en.json (sonst: npm run translate)
+{
+  const I = require('./i18n.js');
+  const missing = I.missingTranslations();
+  if (missing.length) fail('Übersetzung', missing.length + ' Text(e) ohne Englisch, „npm run translate“ ausführen:\n    ' + missing.slice(0, 10).join('\n    '));
+  for (const [k, v] of Object.entries(I.readEn())) {
+    if (LONG_DASH.test(v.en)) fail('Übersetzung', 'langer Gedankenstrich in „' + v.en + '“ (zu „' + k + '“)');
+    if (/dealroom/i.test(v.en)) fail('Übersetzung', 'Dealroom in „' + v.en + '“');
+  }
+}
+
 // ─── IDs als Sprungadresse ───
 // Jeder Eintrag ist unter #id erreichbar (z. B. gruenderinnen-radar.de/#nucleus-capital).
 // Die id darf daher nicht mit einer festen id der Seite kollidieren. Bestehende ids nie umbenennen, sonst gehen geteilte Links kaputt.

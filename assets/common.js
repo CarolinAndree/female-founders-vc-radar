@@ -4,7 +4,7 @@
   'use strict';
 
   const $ = id => document.getElementById(id);
-  const { esc, ICON } = window.RV; // aus render.js
+  const { T, esc, ICON } = window.RV; // aus render.js
 
   function fillSelect(id, allLabel, values, labelFn) {
     const el = $(id), cur = el.value;
@@ -15,8 +15,8 @@
 
   // Aktive Filter als löschbare Chips
   const chipsHtml = chips => chips.map(([key, label]) =>
-      '<button type="button" class="chip" data-clear="' + esc(key) + '" aria-label="Filter ' + esc(label) + ' entfernen">' + esc(label) + ' <span aria-hidden="true">×</span></button>').join('') +
-    (chips.length > 1 ? '<button type="button" class="label px-2 underline-offset-4 hover:text-accent hover:underline" data-action="resetFilters">Alle zurücksetzen</button>' : '');
+      '<button type="button" class="chip" data-clear="' + esc(key) + '" aria-label="' + esc(T('Filter {label} entfernen', { label })) + '">' + esc(label) + ' <span aria-hidden="true">×</span></button>').join('') +
+    (chips.length > 1 ? '<button type="button" class="label px-2 underline-offset-4 hover:text-accent hover:underline" data-action="resetFilters">' + esc(T('Alle zurücksetzen')) + '</button>' : '');
 
   // 3-stufige Sortierung: auf, ab, aus
   function nextSort(sort, key) {

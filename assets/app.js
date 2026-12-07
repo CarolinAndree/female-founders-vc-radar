@@ -2,14 +2,14 @@
 // Zeichnen: render.js (RV), Seiten-Helfer: common.js (RC).
 (function () {
   'use strict';
-  const { FOCUS_MARK, vcRow, vcCount, byName } = window.RV;
+  const { T, FOCUS_MARK, vcRow, vcCount, byName } = window.RV;
   const { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions } = window.RC;
 
   const DATA = byName(window.VC_DATA || []);
   const STAGES = ['Pre-Seed', 'Seed', 'Series A', 'Growth'];
   const REGION_LABEL = {
-    ALL: 'Alle', Deutschland: 'Deutschland', Europa: 'Europa (ohne DE)', WORLD: 'Rest der Welt',
-    Nordamerika: 'Nordamerika', 'Asien-Pazifik': 'Asien-Pazifik', Afrika: 'Afrika', Weltweit: 'Weltweit (global)'
+    ALL: T('Alle'), Deutschland: T('Deutschland'), Europa: T('Europa (ohne DE)'), WORLD: T('Rest der Welt'),
+    Nordamerika: T('Nordamerika'), 'Asien-Pazifik': T('Asien-Pazifik'), Afrika: T('Afrika'), Weltweit: T('Weltweit (global)')
   };
 
   const state = { region: 'ALL', flags: { exclusive: false, email: false }, sort: { key: null, dir: 1 }, open: new Set(), advanced: false };
@@ -31,8 +31,10 @@
       if (focus !== 'ALL' && d.focus !== focus) return false;
       if (type !== 'ALL' && d.type !== type) return false;
       if (q) {
-        const hay = [d.name, d.city, d.country, d.region, d.sectors.join(' '), d.criterion, d.description, d.focus, d.email,
-          ...(d.people || []).map(p => p.name + ' ' + p.role)].join(' ').toLowerCase();
+        // Gesucht wird im deutschen Text und (auf /en/) zusätzlich in der Übersetzung
+        const de = [d.name, d.city, d.country, d.region, ...d.sectors, d.criterion, d.description, d.focus, d.type, d.email,
+          ...(d.people || []).map(p => p.name + ' ' + p.role)];
+        const hay = de.concat(de.map(x => T(x))).join(' ').toLowerCase();
         if (!q.split(/\s+/).every(t => hay.includes(t))) return false;
       }
       return true;
@@ -56,21 +58,21 @@
   function activeFilters() {
     const out = [];
     const q = $('searchInput').value.trim();
-    if (q) out.push(['search', 'Suche: ' + q]);
-    if (state.flags.exclusive) out.push(['exclusive', 'Nur Gründerinnen']);
-    if (state.flags.email) out.push(['email', 'Mit E-Mail']);
+    if (q) out.push(['search', T('Suche: {q}', { q })]);
+    if (state.flags.exclusive) out.push(['exclusive', T('Nur Gründerinnen')]);
+    if (state.flags.email) out.push(['email', T('Mit E-Mail')]);
     if (state.region !== 'ALL') out.push(['region', REGION_LABEL[state.region] || state.region]);
     [['fCountry', 'country'], ['fStage', 'stage'], ['fFocus', 'focus'], ['fType', 'type']].forEach(([id, key]) => {
       const v = $(id).value;
-      if (v !== 'ALL') out.push([key, v]);
+      if (v !== 'ALL') out.push([key, T(v)]);
     });
     return out;
   }
 
   // ───────── Zeichnen ─────────
   function render() {
-    const countries = [...new Set(baseFiltered(true).map(d => d.country))].sort((a, b) => a.localeCompare(b, 'de'));
-    fillSelect('fCountry', 'Alle Länder', countries);
+    const countries = [...new Set(baseFiltered(true).map(d => d.country))].sort((a, b) => T(a).localeCompare(T(b), 'de'));
+    fillSelect('fCountry', T('Alle Länder'), countries, T);
     $('fRegion').value = state.region;
 
     const list = sortList(applyFlags(baseFiltered(false)));
@@ -82,7 +84,7 @@
     document.querySelectorAll('[data-action="setRegion"]').forEach(b => b.classList.toggle('is-active', state.region === b.dataset.arg));
     $('advFilters').classList.toggle('hidden', !state.advanced);
     $('advFilters').classList.toggle('grid', state.advanced);
-    $('advToggle').textContent = state.advanced ? 'Weniger Filter −' : 'Weitere Filter +';
+    $('advToggle').textContent = state.advanced ? T('Weniger Filter −') : T('Weitere Filter +');
     $('advToggle').setAttribute('aria-expanded', String(state.advanced));
     markSort(state.sort);
     $('chips').innerHTML = chipsHtml(activeFilters());
@@ -96,10 +98,10 @@
   // ───────── Aktionen ─────────
   function exportCSV() {
     const list = sortList(applyFlags(baseFiltered(false)));
-    const cols = ['Name', 'Region', 'Land', 'Stadt', 'Art', 'Fokus', 'Kriterium', 'Gründerinnen-Quote', 'Phasen', 'Ticket', 'Branchen', 'Website', 'E-Mail', 'Ansprechpartner'];
+    const cols = ['Name', 'Region', 'Land', 'Stadt', 'Art', 'Fokus', 'Kriterium', 'Gründerinnen-Quote', 'Phasen', 'Ticket', 'Branchen', 'Website', 'E-Mail', 'Ansprechpartner'].map(c => T(c));
     // Schutz vor Formel-Injection in Excel: Zellen, die (nach Leerzeichen) mit = + - @ | beginnen, werden entschärft
     const q = v => { let s = String(v ?? ''); if (/^[\s]*[=+\-@|]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
-    const rows = list.map(d => [d.name, d.region, d.country, d.city, d.type, d.focus, d.criterion, d.quota, d.stages.join(' / '), d.ticket, d.sectors.join(' / '), d.website, d.email,
+    const rows = list.map(d => [d.name, T(d.region), T(d.country), T(d.city), T(d.type), T(d.focus), T(d.criterion), T(d.quota), d.stages.join(' / '), T(d.ticket), d.sectors.map(x => T(x)).join(' / '), d.website, d.email,
       (d.people || []).map(p => p.name + ' (' + p.role + ')').join('; ')].map(q).join(';'));
     const blob = new Blob(['﻿' + [cols.map(q).join(';'), ...rows].join('\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
@@ -146,10 +148,10 @@
   };
 
   // ───────── Start ─────────
-  fillSelect('fRegion', 'Alle', ['Deutschland', 'Europa', 'WORLD', 'Nordamerika', 'Asien-Pazifik', 'Afrika', 'Weltweit'], v => REGION_LABEL[v]);
-  fillSelect('fStage', 'Alle', STAGES);
-  fillSelect('fFocus', 'Alle', Object.keys(FOCUS_MARK));
-  fillSelect('fType', 'Alle', [...new Set(DATA.map(d => d.type))].sort());
+  fillSelect('fRegion', T('Alle'), ['Deutschland', 'Europa', 'WORLD', 'Nordamerika', 'Asien-Pazifik', 'Afrika', 'Weltweit'], v => REGION_LABEL[v]);
+  fillSelect('fStage', T('Alle'), STAGES, T);
+  fillSelect('fFocus', T('Alle'), Object.keys(FOCUS_MARK), T);
+  fillSelect('fType', T('Alle'), [...new Set(DATA.map(d => d.type))].sort(), T);
   $('searchInput').addEventListener('input', render);
   $('fRegion').addEventListener('change', e => { state.region = e.target.value; $('fCountry').value = 'ALL'; render(); });
   ['fCountry', 'fStage', 'fFocus', 'fType'].forEach(id => $(id).addEventListener('change', render));
