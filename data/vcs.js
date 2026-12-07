@@ -529,6 +529,27 @@ window.VC_DATA = [
     description: "Investiert in „Female Founders & Funders“, von Early Stage bis Growth."
   },
   {
+    id: "forerunner",
+    name: "Forerunner Ventures",
+    website: "https://www.forerunnerventures.com/",
+    contactUrl: "https://www.forerunnerventures.com/faq.html",
+    region: "Nordamerika", country: "USA", city: "San Francisco",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Consumer-Apps und KI-Infrastruktur, meist Lead bei Seed und Series A",
+    quota: "Mindestens 34 % der Portfolio-Firmen mit mindestens einer Gründerin (28 von 81, eigene Zählung: Firmen laut Portfolio-Seite, Gründerinnen laut Websites der Firmen und Presse, Stand Dezember 2026). Bei den Investments seit 2024 sind es 12 von 45.",
+    stages: ["Seed", "Series A", "Growth"],
+    ticket: "Bis zu $ 20 Mio. Erstinvestment",
+    sectors: ["KI", "Consumer & Commerce", "Software & Plattformen", "Gesundheit", "Fintech"],
+    fundSize: "",
+    email: "investments@forerunnerventures.com",
+    people: [
+      { name: "Kirsten Green", role: "Founder, Managing Partner", linkedin: "https://www.linkedin.com/in/kirstengreen" },
+      { name: "Eurie Kim", role: "Managing Partner", linkedin: "https://www.linkedin.com/in/euriekim/" },
+      { name: "Nicole Johnson", role: "Partner", linkedin: "https://www.linkedin.com/in/nicole-johnson-30702852/" }
+    ],
+    description: "2012 von Kirsten Green gegründet, früh investiert in Glossier, Away, Zola und Hims & Hers. Heute vor allem KI-Firmen."
+  },
+  {
     id: "bbg-ventures",
     name: "BBG Ventures",
     website: "https://www.bbgventures.com/",
