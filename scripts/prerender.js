@@ -179,6 +179,13 @@ for (const file of I.PAGES) {
 }
 RV.setLang('de', {});
 
+// Sitemap: Änderungsdatum aller Seiten = jüngstes Stand-Datum (Fonds oder Expertinnen).
+// Alle Seiten zeigen den Stand im Footer, ändern sich also mit. So muss nur LAST_UPDATED gepflegt werden.
+const lastmod = [vc.LAST_UPDATED, ex.EXPERTS_UPDATED].sort().pop();
+const sitemapFile = path.join(root, 'sitemap.xml');
+fs.writeFileSync(sitemapFile, fs.readFileSync(sitemapFile, 'utf8').replace(/<lastmod>[^<]*<\/lastmod>/g, '<lastmod>' + lastmod + '</lastmod>'));
+console.log('Sitemap-Datum: ' + lastmod);
+
 // Versionsnummer ?v= = Fingerabdruck des Dateiinhalts: ändert sich nur, wenn sich die Datei ändert.
 // So laden Browser nach einer Änderung die neue Fassung statt einer zwischengespeicherten.
 // Muss nach dem CSS-Build laufen (siehe package.json), damit app.css schon fertig ist.
