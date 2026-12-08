@@ -484,17 +484,17 @@ window.VC_DATA = [
     id: "astia",
     name: "Astia",
     website: "https://www.astia.org/",
-    contactUrl: "",
+    contactUrl: "https://astia.my.site.com/connect/s/raiseapplication",
     region: "Nordamerika", country: "USA", city: "San Francisco",
     type: "Angel-Netzwerk", focus: "Nur Gründerinnen",
     criterion: "Pflicht: mind. eine Frau in Führungsposition mit Unternehmensanteilen",
     stages: ["Seed", "Series A"],
     ticket: "",
-    sectors: ["Branchenoffen"],
-    fundSize: "",
+    sectors: ["Gesundheit", "Klima & Energie", "Wirtschaftliche Teilhabe"],
+    fundSize: "Über $ 65 Mio. verwaltetes Vermögen",
     email: "info@astia.org",
-    people: [],
-    description: "Seit 2000 aktiv, Angels + Fonds."
+    people: [{ name: "Victoria Pettibone", role: "CIO and Managing Partner, Astia Fund", linkedin: "https://www.linkedin.com/in/victoriapettibone/" }],
+    description: "Seit 2000 aktiv, Angels + Fonds, über 180 Investments. Investiert in Gesundheit, Klima und wirtschaftlichen Wohlstand, in Firmen über die Konzeptphase hinaus mit Marktbestätigung."
   },
   {
     id: "standup",

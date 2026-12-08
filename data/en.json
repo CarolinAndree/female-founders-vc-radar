@@ -1007,9 +1007,9 @@
     "en": "A seed fund based in Los Angeles, with over 100 investments, including Babylist, ThirdLove and Trust & Will.",
     "deepl": "A seed fund based in Los Angeles, with over 100 investments, including Babylist, ThirdLove and Trust & Will."
   },
-  "Seit 2000 aktiv, Angels + Fonds.": {
-    "en": "Active since 2000, angels + fund.",
-    "deepl": "Active since 2000, angels + Fonds."
+  "Seit 2000 aktiv, Angels + Fonds, über 180 Investments. Investiert in Gesundheit, Klima und wirtschaftlichen Wohlstand, in Firmen über die Konzeptphase hinaus mit Marktbestätigung.": {
+    "en": "Active since 2000, angels + fund, more than 180 investments. Invests in health, climate and economic prosperity, in companies beyond the concept stage with market validation.",
+    "deepl": "Active since 2000, Angels + Fonds, over 180 investments. Invests in health, climate and economic prosperity, in companies that have moved beyond the concept phase and have gained market validation."
   },
   "Seiten": {
     "en": "Pages",
@@ -1066,6 +1066,10 @@
   "Über": {
     "en": "About",
     "deepl": "About"
+  },
+  "Über $ 65 Mio. verwaltetes Vermögen": {
+    "en": "Over $65 million in assets under management",
+    "deepl": "Over $65 million in assets under management"
   },
   "Über den Radar": {
     "en": "About the radar",
