@@ -64,6 +64,27 @@ const url = (file, lang) => {
 const alt = file => ['de', 'en'].map(l => '<link rel="alternate" hreflang="' + l + '" href="' + url(file, l) + '">').join('') +
   '<link rel="alternate" hreflang="x-default" href="' + url(file, 'de') + '">';
 
+// „Der Radar in Zahlen“ auf der Startseite. Jede Kachel ist ein Filter (assets/app.js, Aktion „stat“ bzw. „setRegion“).
+// Die Zahlen müssen genau das ergeben, was der jeweilige Filter anzeigt.
+function stats() {
+  const n = f => vcs.filter(f).length;
+  const tiles = [
+    ['all', vcs.length, T('Fonds & Programme')],
+    ['exclusive', n(d => d.focus === 'Nur Gründerinnen'), T('nur Gründerinnen')],
+    ['quota', n(d => d.focus === 'Gründerinnen-Quote'), T('mit belegter Quote ab 30 %')],
+    ['preseed', n(d => d.stages.includes('Pre-Seed')), T('ab Pre-Seed')],
+    ['email', n(d => d.email), T('mit E-Mail-Kontakt')]
+  ];
+  const regions = [['Deutschland', T('Deutschland')], ['Europa', T('Europa (ohne DE)')], ['Nordamerika', T('Nordamerika')],
+    ['Afrika', T('Afrika')], ['Asien-Pazifik', T('Asien-Pazifik')], ['Weltweit', T('Weltweit')]]
+    .map(([r, label]) => [r, label, n(d => d.region === r)]).filter(x => x[2] > 0);
+  return '<div class="stats">' + tiles.map(([k, num, label]) =>
+    '<button type="button" class="stat" data-action="stat" data-arg="' + k + '"><span class="stat-num">' + num + '</span>' +
+    '<span class="label">' + RV.esc(label) + '</span></button>').join('') + '</div>' +
+    '<p class="stats-regions"><span class="label">' + RV.esc(T('Nach Region')) + '</span> ' + regions.map(([r, label, c]) =>
+      '<button type="button" class="stats-region" data-action="setRegion" data-arg="' + r + '">' + RV.esc(label) + ' <span class="font-mono">' + c + '</span></button>').join(' ') + '</p>';
+}
+
 // Inhalte der prerender-Bereiche, in der gerade eingestellten Sprache (RV.setLang)
 function parts(file, lang) {
   // Stand und Anzahl im Footer aller drei Seiten
@@ -95,6 +116,7 @@ function parts(file, lang) {
     total: String(vcs.length),
     label: RV.esc(RV.vcCount(vcs.length, vcs.length)),
     rows: vcs.map(d => RV.vcRow(d, false)).join(''),
+    stats: stats(),
     stand
   };
   if (file === 'expertinnen.html') return {

@@ -151,6 +151,10 @@
     "en": "94% male",
     "deepl": "94% male"
   },
+  "ab Pre-Seed": {
+    "en": "from pre-seed",
+    "deepl": "from pre-seed stage onwards"
+  },
   "Accelerator-Programme, Angel-Syndikat und FemTech-Report. Guter Einstieg, um in den Arāya Sie Fund zu kommen.": {
     "en": "Accelerator programmes, angel syndicate and FemTech report. A good way to get involved with the Arāya Sie Fund.",
     "deepl": "Accelerator programmes, angel syndicate and FemTech report. A good way to get involved with the Arāya Sie Fund."
@@ -347,6 +351,10 @@
     "en": "A deep-tech team with at least one active female founder holding a stake of ≥ 10%",
     "deepl": "A deep-tech team with at least one active female founder holding a stake of ≥ 10%"
   },
+  "Der Radar in Zahlen": {
+    "en": "The radar in numbers",
+    "deepl": "The radar in figures"
+  },
   "Der Radar ist eine kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die nachweislich in Gründerinnen investieren: entweder ausschließlich oder mit einer belegten Quote von mindestens 30&nbsp;%. Es zählt, wer gründet, nicht das Thema. Jeder Eintrag ist öffentlich belegt.": {
     "en": "The radar is a curated list of VC funds, angel networks and programmes that have a proven track record of investing in female founders: either exclusively or with a documented quota of at least 30%. What matters is who is founding the business, not the sector. Every entry is publicly verified.",
     "deepl": "Radar is a curated list of VC funds, angel networks and programmes that have a proven track record of investing in female founders: either exclusively or with a documented quota of at least 30%. What matters is who is founding the business, not the sector. Every entry is publicly verified."
@@ -482,6 +490,10 @@
   "Fokus": {
     "en": "Focus",
     "deepl": "Focus"
+  },
+  "Fonds & Programme": {
+    "en": "funds & programmes",
+    "deepl": "Funds & Programmes"
   },
   "Fonds &amp; Ort": {
     "en": "Fund &amp; location",
@@ -799,9 +811,21 @@
     "en": "Mission: to close the gender funding gap. Submit your pitch via ‘Pitch Us’ on the website.",
     "deepl": "Mission: to close the gender funding gap. Submit your pitch via ‘Pitch Us’ on the website."
   },
+  "mit belegter Quote ab 30 %": {
+    "en": "with a verified share of at least 30%",
+    "deepl": "with a proven quota of 30% or more"
+  },
   "Mit E-Mail": {
     "en": "With email",
     "deepl": "By email"
+  },
+  "mit E-Mail-Kontakt": {
+    "en": "with an email address",
+    "deepl": "with an email address"
+  },
+  "Nach Region": {
+    "en": "By region",
+    "deepl": "By region"
   },
   "Name &amp; Ort": {
     "en": "Name &amp; location",
@@ -818,6 +842,10 @@
   "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa.": {
     "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe.",
     "deepl": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe."
+  },
+  "nur Gründerinnen": {
+    "en": "female founders only",
+    "deepl": "female founders only"
   },
   "Nur Gründerinnen": {
     "en": "Female founders only",

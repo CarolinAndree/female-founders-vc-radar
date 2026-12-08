@@ -82,6 +82,11 @@
     $('pillExclusive').classList.toggle('is-active', state.flags.exclusive);
     $('pillEmail').classList.toggle('is-active', state.flags.email);
     document.querySelectorAll('[data-action="setRegion"]').forEach(b => b.classList.toggle('is-active', state.region === b.dataset.arg));
+    document.querySelectorAll('[data-action="stat"]').forEach(b => {
+      const on = statActive(b.dataset.arg);
+      b.classList.toggle('is-active', on);
+      if (b.dataset.arg !== 'all') b.setAttribute('aria-pressed', String(on));
+    });
     $('advFilters').classList.toggle('hidden', !state.advanced);
     $('advFilters').classList.toggle('grid', state.advanced);
     $('advToggle').textContent = state.advanced ? T('Weniger Filter −') : T('Weitere Filter +');
@@ -93,6 +98,23 @@
     $('tableWrap').hidden = list.length === 0;
 
     $('tbody').innerHTML = list.map(d => vcRow(d, state.open.has(d.id))).join('');
+  }
+
+  // ───────── Der Radar in Zahlen ─────────
+  // Kachel an/aus, passend zu den Zahlen aus scripts/prerender.js
+  const QUOTA = 'Gründerinnen-Quote';
+  function statActive(k) {
+    return { exclusive: state.flags.exclusive, email: state.flags.email,
+      quota: $('fFocus').value === QUOTA, preseed: $('fStage').value === 'Pre-Seed' }[k] || false;
+  }
+  function stat(k) {
+    if (k === 'all') return resetFilters(), $('dirTitle').scrollIntoView();
+    if (k === 'exclusive') { state.flags.exclusive = !state.flags.exclusive; if (state.flags.exclusive) $('fFocus').value = 'ALL'; }
+    if (k === 'quota') { $('fFocus').value = $('fFocus').value === QUOTA ? 'ALL' : QUOTA; state.flags.exclusive = false; }
+    if (k === 'preseed') $('fStage').value = $('fStage').value === 'Pre-Seed' ? 'ALL' : 'Pre-Seed';
+    if (k === 'email') state.flags.email = !state.flags.email;
+    render();
+    if (statActive(k)) $('dirTitle').scrollIntoView();
   }
 
   // ───────── Aktionen ─────────
@@ -130,7 +152,7 @@
   }
 
   Object.assign(actions, {
-    exportCSV, resetFilters,
+    exportCSV, resetFilters, stat,
     toggleAdvanced: () => { state.advanced = !state.advanced; render(); },
     setRegion: r => { state.region = state.region === r ? 'ALL' : r; $('fCountry').value = 'ALL'; render(); },
     toggleFlag: f => { if (f in state.flags) { state.flags[f] = !state.flags[f]; render(); } }

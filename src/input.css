@@ -61,6 +61,12 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .entry.open { @apply max-md:border-ink; }
   .entry-detail { @apply border-b border-ink; }
   .detail-grid { @apply grid cursor-default grid-cols-12 gap-y-8 py-8 text-sm sm:gap-x-8; }
+  /* Der Radar in Zahlen: Kacheln mit 1px-Linien, jede ein Filter */
+  .stats { @apply grid grid-cols-2 gap-px border border-ink bg-ink sm:grid-cols-5; }
+  .stat { @apply flex flex-col items-start gap-3 p-4 text-left hover:bg-ink hover:text-paper max-sm:last:col-span-2 sm:p-5; background: rgb(var(--paper)); }
+  .stat-num { @apply font-mono text-4xl font-semibold leading-none tracking-tight sm:text-5xl; }
+  .stats-regions { @apply mt-5 flex flex-wrap items-baseline gap-x-4 gap-y-2 text-sm; }
+  .stats-region { @apply px-1 underline-offset-4 hover:text-accent hover:underline; }
   /* Markierung für die Fokus-Kategorie */
   .mark { @apply inline-block h-2.5 w-2.5 shrink-0; }
   .mark-nur { @apply bg-accent; }
@@ -81,6 +87,8 @@ select.field option { background: rgb(var(--paper)); color: rgb(var(--ink)); }
 .is-active { background: rgb(var(--ink)); color: rgb(var(--paper)); }
 .is-active .label { color: rgb(var(--paper) / .7); }
 .is-active .text-accent { color: rgb(var(--paper)); }
+.stat.is-active, .stat:hover { background: rgb(var(--ink)); }
+.stat:hover .label { color: rgb(var(--paper) / .7); }
 
 /* Handy: Tabelle wird zur Kartenliste (Kopfzeile aus, Zeilen als Blöcke) */
 @media (max-width: 767.98px) {
