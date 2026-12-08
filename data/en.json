@@ -807,10 +807,6 @@
     "en": "Male",
     "deepl": "Male"
   },
-  "Mehrheit der Anteile bei Gründer:innen, die Frauen oder anderweitig unterrepräsentiert sind": {
-    "en": "A majority of shares held by founders who are women or belong to other under-represented groups",
-    "deepl": "A majority of shares held by founders who are women or belong to other under-represented groups"
-  },
   "Mind. eine Frau im C-Level mit fairem Anteil": {
     "en": "At least one woman at C-level, representing a fair proportion",
     "deepl": "At least one woman at C-level, representing a fair proportion"
@@ -899,9 +895,9 @@
     "en": "Nothing. No sign-up, no cookies and no tracking. The list can also be downloaded as a CSV file.",
     "deepl": "Nothing. There’s no need to log in, no cookies and no tracking. The list can also be downloaded as a CSV file."
   },
-  "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa.": {
-    "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe.",
-    "deepl": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe."
+  "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa, offen für alle Branchen, bevorzugt Klima, Gesundheit und FemTech, Bildung und finanzielle Teilhabe.": {
+    "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe; open to all sectors, with a preference for climate, health and FemTech, education and financial inclusion.",
+    "deepl": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe; open to all sectors, with a preference for climate, health and FemTech, education and financial inclusion."
   },
   "Nur Gründerinnen": {
     "en": "Female founders only",
@@ -1018,6 +1014,10 @@
   "Seiten": {
     "en": "Pages",
     "deepl": "Pages"
+  },
+  "Skalierbare Tech mit ökologischem oder sozialem Impact; Mehrheit der Anteile bei Gründer:innen, die Frauen, People of Color oder LGBTQ+ sind": {
+    "en": "Scalable tech with an environmental or social impact; a majority of shares held by founders who are women, people of colour or LGBTQ+",
+    "deepl": "Scalable tech with an environmental or social impact; a majority of shares held by founders who are women, people of colour or LGBTQ+"
   },
   "Stand {date}": {
     "en": "As of {date}",

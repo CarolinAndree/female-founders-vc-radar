@@ -144,11 +144,11 @@ window.VC_DATA = [
     contactUrl: "",
     region: "Europa", country: "Dänemark", city: "Kopenhagen",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
-    criterion: "Mehrheit der Anteile bei Gründer:innen, die Frauen oder anderweitig unterrepräsentiert sind",
+    criterion: "Skalierbare Tech mit ökologischem oder sozialem Impact; Mehrheit der Anteile bei Gründer:innen, die Frauen, People of Color oder LGBTQ+ sind",
     quota: "Mindestens 70 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 20, Portfolio-Seite plus 5 neuere Investments, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "",
-    sectors: ["Klima & Energie", "Gesundheit", "Bildung"],
+    sectors: ["Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Bildung", "Wirtschaftliche Teilhabe"],
     fundSize: "Fund II: Ziel € 80 Mio., zweites Closing im April 2026",
     email: "hello@unconventional.vc",
     people: [
@@ -156,7 +156,7 @@ window.VC_DATA = [
       { name: "Nora Bavey", role: "General Partner" },
       { name: "Alexis Horowitz-Burdick", role: "General Partner" }
     ],
-    description: "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa."
+    description: "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa, offen für alle Branchen, bevorzugt Klima, Gesundheit und FemTech, Bildung und finanzielle Teilhabe."
   },
   {
     id: "araya-sie",
