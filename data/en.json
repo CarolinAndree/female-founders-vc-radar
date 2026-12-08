@@ -43,13 +43,33 @@
     "en": "<t1>Sources:</t1> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press.",
     "deepl": "<t1>Sources:</t1> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press."
   },
+  "$ 100k bis 250k": {
+    "en": "$100k to 250k",
+    "deepl": "$100k to 250k"
+  },
+  "$ 100k bis 500k": {
+    "en": "$100k to 500k",
+    "deepl": "$100k to 500k"
+  },
+  "$ 125k": {
+    "en": "$125k",
+    "deepl": "$125k"
+  },
   "$ 250k bis 1 Mio.": {
     "en": "$250k to 1 million",
     "deepl": "$250k to 1 million"
   },
+  "$ 500k bis 1,5 Mio. (Seed)": {
+    "en": "$500k to 1.5 million (seed)",
+    "deepl": "$500k to 1.5 million (seed)"
+  },
   "$ 500k bis 2 Mio.": {
     "en": "$500k to 2 million",
     "deepl": "$500k to 2 million"
+  },
+  "$ 500k bis 750k": {
+    "en": "$500k to 750k",
+    "deepl": "$500k to 750k"
   },
   "$ 60 Mio. (2024)": {
     "en": "$60 million (2024)",
@@ -82,6 +102,10 @@
   "€ 500k bis 2,5 Mio.": {
     "en": "€500k to 2.5 million",
     "deepl": "€500k to 2.5 million"
+  },
+  "€ 50k bis 5 Mio.": {
+    "en": "€50k to 5 million",
+    "deepl": "€50k to 5 million"
   },
   "€ 75.000 Zuschuss (equity-free)": {
     "en": "€75,000 grant (equity-free)",
@@ -707,10 +731,6 @@
     "en": "Every entry gives the route the fund itself states: email, application form or contact page, plus the contact persons. The ‘With email’ filter shows all funds that can be reached directly by email.",
     "deepl": "Each entry lists the contact details reported by the fund itself: email, application form or contact page, along with the contacts. The ‘By email’ filter shows all funds that can be contacted directly by email."
   },
-  "k. A.": {
-    "en": "N/A",
-    "deepl": "N/A"
-  },
   "Kanzlei": {
     "en": "Law firm",
     "deepl": "Law firm"
@@ -890,6 +910,10 @@
   "Name, Stadt, Fachgebiet": {
     "en": "Name, city, practice area",
     "deepl": "Name, town, practice area"
+  },
+  "nicht veröffentlicht": {
+    "en": "not published",
+    "deepl": "unpublished"
   },
   "Nichts. Es gibt keine Anmeldung, keine Cookies und kein Tracking. Die Liste lässt sich auch als CSV-Datei herunterladen.": {
     "en": "Nothing. No sign-up, no cookies and no tracking. The list can also be downloaded as a CSV file.",

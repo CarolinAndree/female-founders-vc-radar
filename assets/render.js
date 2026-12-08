@@ -130,7 +130,7 @@
   const vcRow = (d, open) => row(d.id, open, d.name, esc(place(d) || T(d.region)) + ' · ' + esc(T(d.type)), [
     { as: 'cell-meta', html: focusTag(d) },
     { as: 'cell-meta', html: stageText(d) },
-    { as: 'cell-wide', html: esc(T(d.ticket)) || '<span class="text-ink/35">' + esc(T('k. A.')) + '</span>', cls: 'max-w-[200px] text-xs' },
+    { as: 'cell-wide', html: esc(T(d.ticket)) || '<span class="text-ink/35">' + esc(T('nicht veröffentlicht')) + '</span>', cls: 'max-w-[200px] text-xs' },
     { as: 'cell-contact', html: vcContact(d) }
   ], () => vcDetails(d));
 
