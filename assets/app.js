@@ -71,7 +71,10 @@
 
   // ───────── Zeichnen ─────────
   function render() {
-    const countries = [...new Set(baseFiltered(true).map(d => d.country))].sort((a, b) => T(a).localeCompare(T(b), 'de'));
+    // Das gewählte Land bleibt in der Liste, auch wenn es mit den anderen Filtern gerade 0 Treffer hat.
+    // Sonst würde die Auswahl unbemerkt auf „Alle Länder“ springen und fremde Länder anzeigen.
+    const chosen = $('fCountry').value;
+    const countries = [...new Set(baseFiltered(true).map(d => d.country).concat(chosen !== 'ALL' ? [chosen] : []))].sort((a, b) => T(a).localeCompare(T(b), 'de'));
     fillSelect('fCountry', T('Alle Länder'), countries, T);
     $('fRegion').value = state.region;
 
