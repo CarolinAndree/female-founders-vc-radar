@@ -125,6 +125,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── app.js          Logik Kapital-Radar (Filter, Suche, Sortierung, Export)
 │   ├── expertinnen.js  Logik Expertinnen-Seite
 │   ├── theme.js        Hell/Dunkel nach Systemeinstellung
+│   ├── ueber.js        Über-Seite: Lese-Fortschritt, große Nummer bei „Warum“, Einblenden
 │   ├── app.css         Gebautes CSS (Tailwind)
 │   ├── fonts/          DM Sans, JetBrains Mono
 │   └── img/            Porträt, Vorschaubild für Links (og.png)

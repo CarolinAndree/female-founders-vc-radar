@@ -21,146 +21,178 @@
   <link rel="canonical" href="https://gruenderinnen-radar.de/en/about.html">
   <!-- prerender:alt --><link rel="alternate" hreflang="de" href="https://gruenderinnen-radar.de/ueber.html"><link rel="alternate" hreflang="en" href="https://gruenderinnen-radar.de/en/about.html"><link rel="alternate" hreflang="x-default" href="https://gruenderinnen-radar.de/ueber.html"><!-- /prerender:alt -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=51214057bf">
-  <link rel="stylesheet" href="/assets/app.css?v=486c34d85d">
-  <script src="/assets/theme.js?v=36d7f6ac5f"></script>
+  <link rel="stylesheet" href="/assets/app.css?v=751901e77f">
+  <script src="/assets/theme.js?v=eff63a7fa9"></script>
   <!-- prerender:jsonld --><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://gruenderinnen-radar.de/ueber.html#von","name":"Carolin Andree","url":"https://gruenderinnen-radar.de/ueber.html","sameAs":["https://www.linkedin.com/in/carolinandree/","https://github.com/CarolinAndree"]}</script><!-- /prerender:jsonld -->
 </head>
 <body class="min-h-screen antialiased">
 
-  <div class="mx-auto grid max-w-[1440px] gap-2 p-2 lg:grid-cols-[22rem_1fr]">
+  <!-- Fortschritt beim Lesen (assets/ueber.js) -->
+  <div class="ab-progress" aria-hidden="true"><span id="abProgress"></span></div>
 
-    <!-- Linke Leiste: bleibt beim Scrollen stehen -->
-    <aside class="flex flex-col justify-between bg-ink/5 p-4 lg:sticky lg:top-2 lg:h-[calc(100vh-1rem)] lg:p-5">
-      <div class="flex items-center justify-between gap-2 max-sm:[&_.btn]:px-2">
-        <a href="/en/" class="btn">← To the radar</a>
-        <div class="flex items-center gap-2">
-          <a href="/ueber.html" class="btn" lang="de" hreflang="de" translate="no" data-lang aria-label="Deutsche Fassung">DE</a>
-          <button type="button" data-action="toggleTheme" class="btn" aria-label="Switch between light and dark mode">◐</button>
-          <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white">LinkedIn<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a>
-        </div>
-      </div>
-      <nav class="hidden lg:block" aria-label="On this page">
-        <p class="text-2xl font-bold tracking-tight">On this page:</p>
-        <ul class="mt-4 space-y-4">
-          <li><p class="text-lg font-bold leading-tight tracking-tight">01 Why</p><p class="text-sm text-ink/60">Why the radar exists</p><a href="#warum" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Read</a></li>
-          <li><p class="text-lg font-bold leading-tight tracking-tight">02 Focus</p><p class="text-sm text-ink/60">Who is included</p><a href="#fokus" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Read</a></li>
-          <li><p class="text-lg font-bold leading-tight tracking-tight">03 Categories</p><p class="text-sm text-ink/60">Female founders only or female founder share</p><a href="#kategorien" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Read</a></li>
-          <li><p class="text-lg font-bold leading-tight tracking-tight">04 Method</p><p class="text-sm text-ink/60">How entries are checked and maintained</p><a href="#methode" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Read</a></li>
-          <li><p class="text-lg font-bold leading-tight tracking-tight">05 Corrections</p><p class="text-sm text-ink/60">Found a mistake?</p><a href="#korrekturen" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Read</a></li>
-          <li><p class="text-lg font-bold leading-tight tracking-tight">06 By</p><p class="text-sm text-ink/60">Who runs the radar</p><a href="#von" class="btn border-ink bg-ink text-paper hover:border-accent hover:bg-accent hover:text-white mt-2 px-2 py-1 text-[10px]">Read</a></li>
-        </ul>
+  <!-- Kopfzeile -->
+  <header class="border-b border-ink">
+    <div class="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 py-3 sm:px-8">
+      <a href="/en/" class="flex items-center gap-3" aria-label="Female Founders VC Radar, Home">
+        <span class="block h-4 w-4 bg-accent" aria-hidden="true"></span>
+        <span class="hidden font-mono text-[11px] uppercase tracking-[0.12em] sm:inline">Female Founders VC Radar</span>
+      </a>
+      <nav class="flex items-center gap-1 sm:gap-2 max-sm:[&_.btn]:px-2" aria-label="Main navigation">
+        <a href="/en/" class="btn">Capital</a>
+        <a href="experts.html" class="btn">Women experts</a>
+        <a href="about.html" class="btn is-active" aria-current="page">About</a>
+        <a href="/ueber.html" class="btn" lang="de" hreflang="de" translate="no" data-lang aria-label="Deutsche Fassung">DE</a>
+        <button type="button" data-action="toggleTheme" class="btn" aria-label="Switch between light and dark mode">◐</button>
       </nav>
-    </aside>
+    </div>
+  </header>
 
-    <main class="min-w-0">
+  <!-- Aufbau wie ein Plakat: Abschnitte abwechselnd hell und dunkel (ab-light / ab-dark), Label links, Inhalt rechts -->
+  <main>
 
-      <!-- Titelbild: 100 Quadrate = 100 % des Wagniskapitals in Deutschland 2025 -->
-      <figure class="relative overflow-hidden bg-ink/5">
-        <div class="pointer-events-none absolute inset-x-4 inset-y-0 grid grid-cols-6 lg:inset-x-8 lg:grid-cols-12" aria-hidden="true">
-          <span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-l border-ink/10"></span><span class="border-x border-ink/10"></span>
-        </div>
-        <div class="relative grid items-end gap-10 px-4 pb-8 pt-20 sm:px-8 lg:grid-cols-[1fr_auto] lg:pb-12">
-          <p class="absolute left-4 top-4 bg-paper px-3 py-2 text-lg font-bold tracking-tight sm:left-8">About the radar</p>
-          <p class="text-[160px] font-bold leading-[0.8] tracking-[-0.06em] sm:text-[220px] lg:text-[280px]">1%</p>
-          <div class="w-full max-w-[300px]">
-            <div class="grid grid-cols-10 gap-1" role="img" aria-label="100 squares: 94 black for all-male teams, 5 grey for mixed teams, 1 red for all-female teams"><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-ink/25"></span><span class="aspect-square bg-accent"></span></div>
-            <ul class="mt-4 space-y-1 font-mono text-[11px] uppercase tracking-[0.1em]">
-              <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 bg-ink"></span>94% male</li>
-              <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 bg-ink/25"></span>5% mixed</li>
-              <li class="flex items-center gap-2"><span class="h-2.5 w-2.5 bg-accent"></span>1% all female</li>
-            </ul>
-          </div>
-        </div>
-        <figcaption class="sr-only">Venture capital in Germany in 2025 by founding teams, source: EY Startup Barometer</figcaption>
-      </figure>
-
-      <div class="max-w-3xl px-2 py-12 sm:px-8 sm:py-16">
-        <h1 class="text-5xl font-bold leading-[0.95] tracking-[-0.04em] sm:text-7xl">About the radar.</h1>
-        <p class="mt-6 text-lg font-bold leading-snug sm:text-xl">A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated.</p>
-        <p class="label mt-6"><!-- prerender:updated -->As of 8 December 2026<!-- /prerender:updated --><br>By Carolin Andree</p>
-
-        <div class="mt-14 space-y-14">
-
-      <section id="warum" class="scroll-mt-4 border-t border-ink pt-8">
-        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">01 Why</h2>
-        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
-          <p>According to <a href="https://www.ey.com/de_de/newsroom/2026/03/ey-startup-barometer-2026-gruenderinnen-und-gruender" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">the EY Start-up Barometer</a>, in 2025 around 94% of venture capital in Germany went to all-male founding teams. All-female founding teams received only around 1%: €53 million out of a total of €7.8 billion.</p>
-          <p>This means that Germany is actually below the European average: according to <a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">the EU Commission</a>, 2.5% of funding across the EU went to all-female teams in 2024.</p>
-        </div>
-      </section>
-
-
-      <section id="fokus" class="scroll-mt-4 border-t border-ink pt-8">
-        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">02 Focus</h2>
-        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
-          <p>The radar is a curated list of VC funds, angel networks and programmes that have a proven track record of investing in female founders: either exclusively or with a documented quota of at least 30%. What matters is who is founding the business, not the sector. Every entry is publicly verified.</p>
-          <p>There is also a list of <a href="experts.html" class="underline underline-offset-4 hover:text-accent">women experts</a>. This is because, alongside funding, there are many other issues that are crucial for start-ups: contracts, notarial services and exit strategies.</p>
-        </div>
-      </section>
-
-
-      <section id="kategorien" class="scroll-mt-4 border-t border-ink pt-8">
-        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">03 Categories</h2>
-        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
-          <table class="w-full border-collapse text-left text-sm">
-            <thead><tr class="bg-ink/5"><th class="px-3 py-2 font-semibold text-ink">Focus</th><th class="px-3 py-2 font-semibold text-ink">Meaning</th></tr></thead>
-            <tbody>
-              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink"><span class="flex items-center gap-2"><span class="mark mark-nur"></span>Female founders only</span></td><td class="px-3 py-3 align-top">invests only if at least one woman is part of the founding team</td></tr>
-              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink"><span class="flex items-center gap-2"><span class="mark mark-quote"></span>Female founder share</span></td><td class="px-3 py-3 align-top">At least 30% of the companies in the portfolio have a female founder, as publicly documented</td></tr>
-            </tbody>
-          </table>
-          <p>30% is regarded as a critical mass: once this proportion is reached, a group is no longer an exception but helps to shape the culture. By way of comparison: in 2024, not even one in eight euros invested in Europe went to teams led by a female founder (<a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">EU Commission</a>). We do not include funds that merely promise ‘diversity’ in general terms without providing evidence of a quota, nor networks that do not invest themselves.</p>
-          <table class="w-full border-collapse text-left text-sm">
-            <thead><tr class="bg-ink/5"><th class="px-3 py-2 font-semibold text-ink">Type</th><th class="px-3 py-2 font-semibold text-ink">Meaning</th></tr></thead>
-            <tbody>
-              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink">VC fund</td><td class="px-3 py-3 align-top">invests equity from a fund</td></tr>
-              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink">Angel network</td><td class="px-3 py-3 align-top">Business angels who invest individually or collectively</td></tr>
-              <tr class="border-b border-ink/20"><td class="px-3 py-3 align-top font-semibold text-ink">Programme</td><td class="px-3 py-3 align-top">Accelerator, funding programme or grant, usually without equity participation</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-
-      <section id="methode" class="scroll-mt-4 border-t border-ink pt-8">
-        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">04 Method</h2>
-        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
-          <ul class="list-disc space-y-2 pl-5">
-            <li><b class="text-ink">Sources:</b> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press.</li>
-            <li><b class="text-ink">Criterion:</b> Each entry must fall into one of two categories: female founders only, or a verified quota of at least 30%. Furthermore, the fund or programme must be active: it must have made a verified new investment or issued an open call for proposals within the last 18 months.</li>
-            <li><b class="text-ink">Maintenance:</b> Ongoing. New funds are added, out-of-date information is corrected, and those that no longer meet the criteria are removed.</li>
-            <li><b class="text-ink">Contact details:</b> Email addresses are only included if they are publicly available on the fund’s website. Women experts are only included with their express consent.</li>
-            <li><b class="text-ink">Last updated:</b> <!-- prerender:date -->8 December 2026<!-- /prerender:date --></li>
-          </ul>
-        </div>
-      </section>
-
-
-      <section id="korrekturen" class="scroll-mt-4 border-t border-ink pt-8">
-        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">05 Corrections</h2>
-        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
-          <p>Is an entry out of date or incorrect? Drop me a line on <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">LinkedIn</a> and I’ll correct it.</p>
-          <p>The data and code are openly available on <a href="https://github.com/CarolinAndree/female-founders-vc-radar" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-accent">GitHub</a>. Every change can be traced there, and corrections can be submitted directly as a pull request.</p>
-        </div>
-      </section>
-
-
-      <section id="von" class="scroll-mt-4 border-t border-ink pt-8">
-        <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">06 By</h2>
-        <div class="mt-5 space-y-4 leading-relaxed text-ink/70">
-          <div class="flex items-center gap-5">
-            <img src="/assets/img/carolin.jpg?v=e5243ea8b6" alt="Carolin Andree" width="96" height="96" class="h-24 w-24 shrink-0 rounded-full border border-ink object-cover">
-            <p class="text-2xl font-bold leading-tight tracking-tight text-ink">Carolin Andree</p>
-          </div>
-          <p>Hi, I’m Carolin. I’ve helped build and successfully sold a start-up as part of a diverse team. Today, I advise start-ups in the pre-seed and seed stages. I’ve created this radar to help female founders find investors who are genuinely willing to invest in them more quickly. Do you know of a fund that’s missing, or are you a woman expert yourself? If so, please feel free to message me on LinkedIn.</p>
-          <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Carolin on LinkedIn<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a>
-        </div>
-      </section>
-
+    <section class="ab ab-light">
+      <div class="ab-inner">
+        <div class="col-span-12">
+          <h1 class="ab-title reveal">About the radar.</h1>
+          <p class="ab-lead mt-8 max-w-4xl reveal">A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated.</p>
+          <p class="ab-label mt-8 reveal"><!-- prerender:updated -->As of 8 December 2026<!-- /prerender:updated -->· Editor Carolin Andree</p>
+          <nav class="mt-12 reveal" aria-label="On this page">
+            <ul class="ab-nav"><li><a href="#warum" class="ab-navlink"><span class="font-mono">01</span> Why</a></li><li><a href="#wirkung" class="ab-navlink"><span class="font-mono">02</span> Impact</a></li><li><a href="#fokus" class="ab-navlink"><span class="font-mono">03</span> Focus</a></li><li><a href="#methode" class="ab-navlink"><span class="font-mono">04</span> Method</a></li><li><a href="#korrekturen" class="ab-navlink"><span class="font-mono">05</span> Corrections</a></li><li><a href="#von" class="ab-navlink"><span class="font-mono">06</span> Editor</a></li></ul>
+          </nav>
         </div>
       </div>
-    </main>
-  </div>
+    </section>
+
+    <section id="warum" class="ab ab-dark" aria-labelledby="warumTitle">
+      <div class="ab-inner">
+        <div class="ab-side">
+          <h2 id="warumTitle" class="ab-label">01 Why</h2>
+          <p class="ab-big" id="warumNum" aria-hidden="true">1</p>
+        </div>
+        <div class="ab-main">
+          <p class="ab-lead reveal">Female founders receive less funding, not because their companies are any worse.</p>
+          <p class="ab-text mt-6 reveal">In Europe, teams consisting predominantly of female founders receive, on average, around €700,000 less per investment, even though female founders are, on average, better educated. The reasons for this lie with the investors and the wider context.</p>
+          <p class="ab-src reveal">Source: <a href="https://www.investeurope.eu/publications-policy/publications/2026/the-vc-factor-skills-edition/" target="_blank" rel="noopener noreferrer" class="ab-link">Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</a>, data from 2011 to 2021</p>
+          <div class="ab-acc reveal">
+            <details class="ab-item" name="warum" open>
+              <summary class="ab-sum"><h3 class="ab-q"><span class="ab-n">01</span> Male-dominated networks</h3><span class="ab-ico" aria-hidden="true"></span></summary>
+              <div class="ab-a">
+                <p>Investments often arise through existing contacts and trust. Men dominate the investor side, and people tend to invest in those who are similar to themselves. As a result, female founders are more often denied access to key networks.</p>
+                <p class="ab-src">Source: <a href="https://startupverband.de/presse/pressemitteilungen/darum-gibt-es-in-deutschland-zu-wenig-gruenderinnen-02-04-2025/" target="_blank" rel="noopener noreferrer" class="ab-link">Female Founders Monitor 2025, Startup-Verband &amp; Bertelsmann Stiftung</a></p>
+              </div>
+            </details>
+            <details class="ab-item" name="warum">
+              <summary class="ab-sum"><h3 class="ab-q"><span class="ab-n">02</span> Different questions in the pitch</h3><span class="ab-ico" aria-hidden="true"></span></summary>
+              <div class="ab-a">
+                <p>Investors tend to ask male founders about opportunities and growth, whilst they tend to ask female founders about risks and safeguards. Those who focus primarily on risks end up receiving less funding.</p>
+                <p class="ab-src">Source: <a href="https://gap.hks.harvard.edu/we-ask-men-win-and-women-not-lose-closing-gender-gap-startup-funding" target="_blank" rel="noopener noreferrer" class="ab-link">Kanze et al., Academy of Management Journal 2018</a></p>
+              </div>
+            </details>
+            <details class="ab-item" name="warum">
+              <summary class="ab-sum"><h3 class="ab-q"><span class="ab-n">03</span> Missing role models</h3><span class="ab-ico" aria-hidden="true"></span></summary>
+              <div class="ab-a">
+                <p>People who know very few female founders are less likely to plan to start a business themselves. Many women therefore decide to do so later on, often only after their first few years in the workforce.</p>
+                <p class="ab-src">Source: <a href="https://startupverband.de/presse/pressemitteilungen/darum-gibt-es-in-deutschland-zu-wenig-gruenderinnen-02-04-2025/" target="_blank" rel="noopener noreferrer" class="ab-link">Female Founders Monitor 2025, Startup-Verband &amp; Bertelsmann Stiftung</a></p>
+              </div>
+            </details>
+            <details class="ab-item" name="warum">
+              <summary class="ab-sum"><h3 class="ab-q"><span class="ab-n">04</span> Care work</h3><span class="ab-ico" aria-hidden="true"></span></summary>
+              <div class="ab-a">
+                <p>Women still do the bulk of care work. If starting a family and setting up a business coincide, it becomes more difficult to launch a capital-intensive start-up.</p>
+                <p class="ab-src">Source: <a href="https://startupverband.de/presse/pressemitteilungen/darum-gibt-es-in-deutschland-zu-wenig-gruenderinnen-02-04-2025/" target="_blank" rel="noopener noreferrer" class="ab-link">Female Founders Monitor 2025, Startup-Verband &amp; Bertelsmann Stiftung</a></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wirkung" class="ab ab-light" aria-labelledby="wirkungTitle">
+      <div class="ab-inner">
+        <div class="ab-side">
+          <h2 id="wirkungTitle" class="ab-label">02 Impact</h2>
+        </div>
+        <div class="ab-main">
+          <p class="ab-lead reveal">And yet they make more of every dollar invested.</p>
+          <div class="ab-pair reveal">
+            <div><p class="ab-num text-accent">78&nbsp;¢</p><p class="ab-text mt-4">Revenue per dollar invested at start-ups founded by women</p></div>
+            <div><p class="ab-num">31&nbsp;¢</p><p class="ab-text mt-4">Revenue per dollar invested at start-ups founded by men</p></div>
+          </div>
+          <p class="ab-text mt-8 reveal">Start-ups founded by female founders, however, received on average less than half the capital: $935,000 instead of $2.1 million. The analysis was based on five years’ worth of investment and turnover data from start-ups in the MassChallenge accelerator programme.</p>
+          <p class="ab-src reveal">Source: <a href="https://www.bcg.com/publications/2018/why-women-owned-startups-are-better-bet" target="_blank" rel="noopener noreferrer" class="ab-link">BCG &amp; MassChallenge, Why Women-Owned Start-ups Are a Better Bet (2018)</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fokus" class="ab ab-dark" aria-labelledby="fokusTitle">
+      <div class="ab-inner">
+        <div class="ab-side">
+          <h2 id="fokusTitle" class="ab-label">03 Focus</h2>
+        </div>
+        <div class="ab-main">
+          <p class="ab-lead reveal">What counts is who founds the company, not the topic.</p>
+          <p class="ab-text mt-6 reveal">The radar is a curated list of VC funds, angel networks and programmes that demonstrably invest in female founders: either exclusively or with a documented female founder share of at least 30%. Plus <a href="experts.html" class="ab-link">women experts</a> for contracts, notarisation and exits.</p>
+          <dl class="ab-rows reveal">
+            <div class="ab-row"><dt><span class="mark mark-nur"></span>Female founders only</dt><dd>invests only if at least one woman is part of the founding team</dd></div>
+            <div class="ab-row"><dt><span class="mark mark-quote"></span>Female founder share</dt><dd>At least 30% of the companies in the portfolio have a female founder, as publicly documented</dd></div>
+          </dl>
+          <p class="ab-text mt-8 reveal">30% is regarded as a critical mass: once this proportion is reached, a group is no longer an exception but helps to shape the culture. By way of comparison: in 2024, not even one in eight euros invested in Europe went to teams with a female founder (<a href="https://op.europa.eu/en/publication-detail/-/publication/44c1e585-272f-11f1-a7dd-01aa75ed71a1" target="_blank" rel="noopener noreferrer" class="ab-link">EU Commission</a>). Funds that merely promise ‘diversity’ in general terms without evidence of a quota, and networks that do not invest themselves, are not included.</p>
+          <dl class="ab-rows reveal">
+            <div class="ab-row"><dt>VC fund</dt><dd>invests equity from a fund</dd></div>
+            <div class="ab-row"><dt>Angel network</dt><dd>Business angels who invest individually or collectively</dd></div>
+            <div class="ab-row"><dt>Programme</dt><dd>Accelerator, funding programme or grant, usually without equity participation</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="methode" class="ab ab-light" aria-labelledby="methodeTitle">
+      <div class="ab-inner">
+        <div class="ab-side">
+          <h2 id="methodeTitle" class="ab-label">04 Method</h2>
+        </div>
+        <div class="ab-main">
+          <p class="ab-lead reveal">Only information that is publicly documented is included in the radar.</p>
+          <dl class="ab-rows reveal">
+            <div class="ab-row"><dt>Sources</dt><dd>Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press.</dd></div>
+            <div class="ab-row"><dt>Criterion</dt><dd>Every entry meets one of the two categories: female founders only, or a documented female founder share of at least 30%. The fund or programme must also be active: with a documented new investment or open call in the last 18 months.</dd></div>
+            <div class="ab-row"><dt>Upkeep</dt><dd>Ongoing. New funds are added, out-of-date information is corrected, and those that no longer meet the criteria are removed.</dd></div>
+            <div class="ab-row"><dt>Contact details</dt><dd>Emails are only included if they are publicly available on the fund’s website. Women experts are only included with their express consent.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="korrekturen" class="ab ab-dark" aria-labelledby="korrekturenTitle">
+      <div class="ab-inner">
+        <div class="ab-side">
+          <h2 id="korrekturenTitle" class="ab-label">05 Corrections</h2>
+        </div>
+        <div class="ab-main">
+          <p class="ab-lead reveal">Is an entry out of date or incorrect? Drop me a line on <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="ab-link">LinkedIn</a> and I’ll correct it.</p>
+          <p class="ab-text mt-6 reveal">The data and code are openly available on <a href="https://github.com/CarolinAndree/female-founders-vc-radar" target="_blank" rel="noopener noreferrer" class="ab-link">GitHub</a>. Every change can be traced there, and corrections can be submitted directly as a pull request.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="von" class="ab ab-light" aria-labelledby="vonTitle">
+      <div class="ab-inner">
+        <div class="ab-side lg:static">
+          <h2 id="vonTitle" class="ab-label">06 Editor</h2>
+        </div>
+        <div class="col-span-12">
+          <div class="ab-person reveal">
+            <img src="/assets/img/carolin.jpg?v=e5243ea8b6" alt="Carolin Andree" width="240" height="240" class="ab-photo">
+            <p class="ab-caption">Carolin Andree · Editor</p>
+            <p class="ab-quote">The radar is an independent project. Research, selection and upkeep of all entries lie with one person.</p>
+            <p class="ab-text ab-bio">Hi, I’m Carolin. I’ve helped build and successfully sold a start-up as part of a diverse team. Today, I advise start-ups in the pre-seed and seed stages. I’ve created this radar to help female founders find investors who are genuinely willing to invest in them more quickly. Do you know of a fund that’s missing, or are you a woman expert yourself? If so, please feel free to message me on LinkedIn.</p>
+            <a href="https://www.linkedin.com/in/carolinandree/" target="_blank" rel="noopener noreferrer" class="btn mt-8">LinkedIn<svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" aria-hidden="true"><path d="M5 3.5h7.5V11M12.5 3.5l-9 9"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <footer class="border-t border-ink">
     <div class="mx-auto grid max-w-[1440px] gap-px bg-ink sm:grid-cols-2 lg:grid-cols-4">
@@ -200,9 +232,10 @@
     </div>
   </footer>
 
-  <script src="/assets/i18n.en.js?v=5962452a73"></script>
+  <script src="/assets/i18n.en.js?v=e7c0b28a3f"></script>
 
   <script src="/assets/render.js?v=2cc81c9ede"></script>
   <script src="/assets/common.js?v=2479fad758"></script>
+  <script src="/assets/ueber.js?v=9317fb8ce3"></script>
 </body>
 </html>

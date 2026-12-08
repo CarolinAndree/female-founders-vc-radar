@@ -136,7 +136,6 @@ function parts(file, lang) {
     alt: alt(file),
     jsonld: jsonLd(PERSON),
     updated: RV.esc(RV.updatedText(vc.LAST_UPDATED)),
-    date: RV.esc(RV.dateText(vc.LAST_UPDATED)),
     stand
   };
 }

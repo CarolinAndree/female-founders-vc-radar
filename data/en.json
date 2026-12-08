@@ -1,4 +1,8 @@
 {
+  "· Herausgeberin Carolin Andree": {
+    "en": "· Editor Carolin Andree",
+    "deepl": "· Editor: Carolin Andree"
+  },
   "„Female focused“: Frauen in Gründung, Führung oder Team oder als Zielgruppe; tech-basierte B2B- und B2B2C-Startups in Afrika": {
     "en": "“Female-focused”: women as founders, leaders or team members, or as the target audience; tech-based B2B and B2B2C start-ups in Africa",
     "deepl": "“Female-focused”: women as founders, leaders or team members, or as the target audience; tech-based B2B and B2B2C start-ups in Africa"
@@ -27,21 +31,45 @@
     "en": "← To the radar",
     "deepl": "← Back to the radar"
   },
-  "<t1>Kontaktdaten:</t1> E-Mails stehen nur drin, wenn sie öffentlich auf der Website des Fonds stehen. Expertinnen werden nur mit ihrer ausdrücklichen Einwilligung aufgenommen.": {
-    "en": "<t1>Contact details:</t1> Email addresses are only included if they are publicly available on the fund’s website. Women experts are only included with their express consent.",
-    "deepl": "<t1>Contact details:</t1> Email addresses are only included if they are publicly available on the fund’s website. Women experts are only included with their express consent."
+  "<t1>01</t1> Männlich geprägte Netzwerke": {
+    "en": "<t1>01</t1> Male-dominated networks",
+    "deepl": "<t1>01</t1> Male-dominated networks"
   },
-  "<t1>Kriterium:</t1> Jeder Eintrag erfüllt eine der zwei Kategorien: nur Gründerinnen oder eine belegte Quote von mindestens 30&nbsp;%. Außerdem muss der Fonds oder das Programm aktiv sein: mit einer belegten Neuinvestition oder offenen Ausschreibung in den letzten 18 Monaten.": {
-    "en": "<t1>Criterion:</t1> Each entry must fall into one of two categories: female founders only, or a verified quota of at least 30%. Furthermore, the fund or programme must be active: it must have made a verified new investment or issued an open call for proposals within the last 18 months.",
-    "deepl": "<t1>Criterion:</t1> Each entry must fall into one of two categories: female founders only, or a verified quota of at least 30%. Furthermore, the fund or programme must be active: it must have made a verified new investment or issued an open call for proposals within the last 18 months."
+  "<t1>01</t1> Warum": {
+    "en": "<t1>01</t1> Why",
+    "deepl": "<t1>01</t1> Why"
   },
-  "<t1>Pflege:</t1> Laufend. Neue Fonds kommen dazu, veraltete Angaben werden korrigiert, und wer die Kriterien nicht mehr erfüllt, wird entfernt.": {
-    "en": "<t1>Maintenance:</t1> Ongoing. New funds are added, out-of-date information is corrected, and those that no longer meet the criteria are removed.",
-    "deepl": "<t1>Maintenance:</t1> Ongoing. New funds are added, out-of-date information is corrected, and those that no longer meet the criteria are removed."
+  "<t1>02</t1> Andere Fragen im Pitch": {
+    "en": "<t1>02</t1> Different questions in the pitch",
+    "deepl": "<t1>02</t1> Other questions during the pitch"
   },
-  "<t1>Quellen:</t1> Aufgenommen wird nur, was öffentlich belegt ist: auf der Website des Fonds, in Pressemitteilungen oder in der Fachpresse.": {
-    "en": "<t1>Sources:</t1> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press.",
-    "deepl": "<t1>Sources:</t1> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press."
+  "<t1>02</t1> Wirkung": {
+    "en": "<t1>02</t1> Impact",
+    "deepl": "<t1>02</t1> Effect"
+  },
+  "<t1>03</t1> Fehlende Vorbilder": {
+    "en": "<t1>03</t1> Missing role models",
+    "deepl": "<t1>03</t1> A lack of role models"
+  },
+  "<t1>03</t1> Fokus": {
+    "en": "<t1>03</t1> Focus",
+    "deepl": "<t1>03</t1> Focus"
+  },
+  "<t1>04</t1> Care-Arbeit": {
+    "en": "<t1>04</t1> Care work",
+    "deepl": "<t1>04</t1> Care work"
+  },
+  "<t1>04</t1> Methode": {
+    "en": "<t1>04</t1> Method",
+    "deepl": "<t1>04</t1> Method"
+  },
+  "<t1>05</t1> Korrekturen": {
+    "en": "<t1>05</t1> Corrections",
+    "deepl": "<t1>05</t1> Corrections"
+  },
+  "<t1>06</t1> Herausgeberin": {
+    "en": "<t1>06</t1> Editor",
+    "deepl": "<t1>06</t1> Editor"
   },
   "$ 100k bis 250k": {
     "en": "$100k to 250k",
@@ -119,13 +147,13 @@
     "en": "01 Why",
     "deepl": "01 Why"
   },
-  "02 Fokus": {
-    "en": "02 Focus",
-    "deepl": "02 Focus"
+  "02 Wirkung": {
+    "en": "02 Impact",
+    "deepl": "02 Effect"
   },
-  "03 Kategorien": {
-    "en": "03 Categories",
-    "deepl": "03 Categories"
+  "03 Fokus": {
+    "en": "03 Focus",
+    "deepl": "03 Focus"
   },
   "04 Methode": {
     "en": "04 Method",
@@ -135,21 +163,13 @@
     "en": "05 Corrections",
     "deepl": "05 Corrections"
   },
+  "06 Herausgeberin": {
+    "en": "06 Editor",
+    "deepl": "06 Editor"
+  },
   "06 Von": {
     "en": "06 By",
     "deepl": "06 From"
-  },
-  "1&#8239;%": {
-    "en": "1%",
-    "deepl": "1%"
-  },
-  "1&nbsp;% rein weiblich": {
-    "en": "1% all female",
-    "deepl": "1% all female"
-  },
-  "100 Quadrate: 94 schwarz für rein männliche Teams, 5 grau für gemischte Teams, 1 rot für rein weibliche Teams": {
-    "en": "100 squares: 94 black for all-male teams, 5 grey for mixed teams, 1 red for all-female teams",
-    "deepl": "100 squares: 94 black for all-male teams, 5 grey for mixed teams, 1 red for all-female teams"
   },
   "160 Grants bis 2028": {
     "en": "160 grants by 2028",
@@ -171,17 +191,9 @@
     "en": "Founded in 2022 as Germany’s first foodtech and greentech venture capital firm led by women. Backed by the EIF and KfW Capital.",
     "deepl": "Founded in 2022 as Germany’s first foodtech and greentech venture capital firm led by women. Backed by the EIF and KfW Capital."
   },
-  "30&nbsp;% gilt als kritische Masse: Ab diesem Anteil ist eine Gruppe keine Ausnahme mehr, sondern prägt die Kultur mit. Zum Vergleich: 2024 ging in Europa nicht einmal jeder achte investierte Euro an Teams mit Gründerin (<t1>EU-Kommission</t1>). Fonds, die nur allgemein „Diversity“ versprechen, ohne eine Quote zu belegen, und Netzwerke, die nicht selbst investieren, nehmen wir nicht auf.": {
-    "en": "30% is regarded as a critical mass: once this proportion is reached, a group is no longer an exception but helps to shape the culture. By way of comparison: in 2024, not even one in eight euros invested in Europe went to teams led by a female founder (<t1>EU Commission</t1>). We do not include funds that merely promise ‘diversity’ in general terms without providing evidence of a quota, nor networks that do not invest themselves.",
-    "deepl": "30% is regarded as a critical mass: once this proportion is reached, a group is no longer an exception but helps to shape the culture. By way of comparison: in 2024, not even one in eight euros invested in Europe went to teams led by a female founder (<t1>EU Commission</t1>). We do not include funds that merely promise ‘diversity’ in general terms without providing evidence of a quota, nor networks that do not invest themselves."
-  },
-  "5&nbsp;% gemischt": {
-    "en": "5% mixed",
-    "deepl": "5% mixed"
-  },
-  "94&nbsp;% rein männlich": {
-    "en": "94% male",
-    "deepl": "94% male"
+  "30&nbsp;% gilt als kritische Masse: Ab diesem Anteil ist eine Gruppe keine Ausnahme mehr, sondern prägt die Kultur mit. Zum Vergleich: 2024 ging in Europa nicht einmal jeder achte investierte Euro an Teams mit Gründerin (<t1>EU-Kommission</t1>). Nicht aufgenommen werden Fonds, die nur allgemein „Diversity“ versprechen, ohne eine Quote zu belegen, und Netzwerke, die nicht selbst investieren.": {
+    "en": "30% is regarded as a critical mass: once this proportion is reached, a group is no longer an exception but helps to shape the culture. By way of comparison: in 2024, not even one in eight euros invested in Europe went to teams with a female founder (<t1>EU Commission</t1>). Funds that merely promise ‘diversity’ in general terms without evidence of a quota, and networks that do not invest themselves, are not included.",
+    "deepl": "30% is regarded as a critical mass: once this proportion is reached, a group is no longer an exception but helps to shape the culture. By way of comparison: in 2024, not even one in eight euros invested in Europe went to teams with a female founder (<t1>EU Commission</t1>). The analysis excludes funds that merely make general promises of ‘diversity’ without providing evidence of a quota, and networks that do not invest themselves."
   },
   "Ab Pre-Seed": {
     "en": "From pre-seed",
@@ -263,13 +275,13 @@
     "en": "On this page",
     "deepl": "On this page"
   },
-  "Auf dieser Seite:": {
-    "en": "On this page:",
-    "deepl": "On this page:"
-  },
   "Auf LinkedIn suchen": {
     "en": "Search on LinkedIn",
     "deepl": "Search on LinkedIn"
+  },
+  "Aufgenommen wird nur, was öffentlich belegt ist: auf der Website des Fonds, in Pressemitteilungen oder in der Fachpresse.": {
+    "en": "Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press.",
+    "deepl": "Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press."
   },
   "Aufklappen": {
     "en": "Expand",
@@ -302,10 +314,6 @@
   "B#: € 100-400k + bis zu € 100k extra über B# Plus": {
     "en": "B#: €100-400k + up to €100k extra via B# Plus",
     "deepl": "B#: €100-400k + up to €100k extra via B# Plus"
-  },
-  "Bedeutung": {
-    "en": "Meaning",
-    "deepl": "Meaning"
   },
   "Benannt nach Ada Lovelace. Investiert in europäische Gründer:innen.": {
     "en": "Named after Ada Lovelace. Invests in European start-up founders.",
@@ -359,9 +367,9 @@
     "en": "Carolin Andree",
     "deepl": "Carolin Andree"
   },
-  "Carolin auf LinkedIn": {
-    "en": "Carolin on LinkedIn",
-    "deepl": "Carolin on LinkedIn"
+  "Carolin Andree · Herausgeberin": {
+    "en": "Carolin Andree · Editor",
+    "deepl": "Carolin Andree · Editor"
   },
   "Consumer-Apps und KI-Infrastruktur, meist Lead bei Seed und Series A": {
     "en": "Consumer apps and AI infrastructure, usually leading seed and Series A rounds",
@@ -371,9 +379,9 @@
     "en": "Consumer tech and B2B software with at least one woman on the founding team",
     "deepl": "Consumer tech and B2B software with at least one woman on the founding team"
   },
-  "Damit liegt Deutschland sogar unter dem europäischen Schnitt: Europaweit gingen 2024 laut <t1>EU-Kommission</t1> immerhin 2,5&nbsp;% an rein weibliche Teams.": {
-    "en": "This means that Germany is actually below the European average: according to <t1>the EU Commission</t1>, 2.5% of funding across the EU went to all-female teams in 2024.",
-    "deepl": "This means that Germany is actually below the European average: according to <t1>the EU Commission</t1>, 2.5% of funding across the EU went to all-female teams in 2024."
+  "Dabei bekamen die Startups von Gründerinnen im Schnitt weniger als die Hälfte an Kapital: 935.000&nbsp;$ statt 2,1&nbsp;Mio.&nbsp;$. Ausgewertet wurden fünf Jahre Investitions- und Umsatzdaten von Startups aus dem MassChallenge-Accelerator.": {
+    "en": "Start-ups founded by female founders, however, received on average less than half the capital: $935,000 instead of $2.1 million. The analysis was based on five years’ worth of investment and turnover data from start-ups in the MassChallenge accelerator programme.",
+    "deepl": "Start-ups founded by female founders, however, received on average less than half the capital: $935,000 instead of $2.1 million. The analysis was based on five years’ worth of investment and turnover data from start-ups in the MassChallenge accelerator programme."
   },
   "Das Verzeichnis wird gerade aufgebaut. Weitere Expertinnen kommen nach und nach dazu, jede nur mit ihrer ausdrücklichen Einwilligung.": {
     "en": "The directory is currently being compiled. Further women experts are being added gradually, each only with their express consent.",
@@ -407,6 +415,14 @@
     "en": "The radar in numbers",
     "deepl": "The radar in figures"
   },
+  "Der Radar ist ein unabhängiges Projekt. Recherche, Auswahl und Pflege aller Einträge liegen bei einer Person.": {
+    "en": "The radar is an independent project. Research, selection and upkeep of all entries lie with one person.",
+    "deepl": "Radar is an independent project. One person is responsible for researching, selecting and maintaining all entries."
+  },
+  "Der Radar ist eine kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die nachweislich in Gründerinnen investieren: entweder ausschließlich oder mit einer belegten Quote von mindestens 30&nbsp;%. Dazu kommen <t1>Expertinnen</t1> für Verträge, Notariat und Exit.": {
+    "en": "The radar is a curated list of VC funds, angel networks and programmes that demonstrably invest in female founders: either exclusively or with a documented female founder share of at least 30%. Plus <t1>women experts</t1> for contracts, notarisation and exits.",
+    "deepl": "Radar is a curated list of VC funds, angel networks and programmes with a proven track record of investing in female founders: either exclusively or with a documented quota of at least 30%. It also features <t1>women experts</t1> in contracts, notarial services and exits."
+  },
   "Der Radar ist eine kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die nachweislich in Gründerinnen investieren: entweder ausschließlich oder mit einer belegten Quote von mindestens 30&nbsp;%. Es zählt, wer gründet, nicht das Thema. Jeder Eintrag ist öffentlich belegt.": {
     "en": "The radar is a curated list of VC funds, angel networks and programmes that have a proven track record of investing in female founders: either exclusively or with a documented quota of at least 30%. What matters is who is founding the business, not the sector. Every entry is publicly verified.",
     "deepl": "Radar is a curated list of VC funds, angel networks and programmes that have a proven track record of investing in female founders: either exclusively or with a documented quota of at least 30%. What matters is who is founding the business, not the sector. Every entry is publicly verified."
@@ -434,6 +450,10 @@
   "E-Mail kopieren": {
     "en": "Copy email",
     "deepl": "Copy email"
+  },
+  "E-Mails stehen nur drin, wenn sie öffentlich auf der Website des Fonds stehen. Expertinnen werden nur mit ihrer ausdrücklichen Einwilligung aufgenommen.": {
+    "en": "Emails are only included if they are publicly available on the fund’s website. Women experts are only included with their express consent.",
+    "deepl": "Emails are only included if they are publicly available on the fund’s website. Women experts are only included with their express consent."
   },
   "Eckdaten": {
     "en": "Key facts",
@@ -475,6 +495,10 @@
     "en": "Germany’s first gender-focused venture capital firm (2019). Invests in start-ups founded or co-founded by women across Europe, regardless of sector.",
     "deepl": "Germany’s first gender-focused venture capital firm (2019). Invests in start-ups founded or co-founded by women across Europe, regardless of sector."
   },
+  "Es zählt, wer gründet, nicht das Thema.": {
+    "en": "What counts is who founds the company, not the topic.",
+    "deepl": "What matters is who sets it up, not the subject."
+  },
   "Europa": {
     "en": "Europe",
     "deepl": "Europe"
@@ -502,10 +526,6 @@
   "Fachgebiet": {
     "en": "Practice area",
     "deepl": "practice area"
-  },
-  "Fehler gefunden?": {
-    "en": "Found a mistake?",
-    "deepl": "Found a mistake?"
   },
   "Female (co-)led Startups und Scale-ups in Westeuropa & UK": {
     "en": "Start-ups and scale-ups (co-)led by women in Western Europe and the UK",
@@ -562,6 +582,10 @@
   "Fragen &amp; Antworten": {
     "en": "Questions &amp; answers",
     "deepl": "Questions &amp; Answers"
+  },
+  "Frauen leisten nach wie vor den Großteil der Care-Arbeit. Fallen Familie und Unternehmensaufbau zeitlich zusammen, wird eine kapitalintensive Gründung schwerer.": {
+    "en": "Women still do the bulk of care work. If starting a family and setting up a business coincide, it becomes more difficult to launch a capital-intensive start-up.",
+    "deepl": "Women still do the bulk of care work. If starting a family and setting up a business coincide, it becomes more difficult to launch a capital-intensive start-up."
   },
   "Führt oder co-führt Runden, mit Sitz oder Beobachtersitz im Board. Hilft australischen Firmen beim Schritt in die USA und US-Firmen beim Wachstum weltweit. LPs co-investieren zu gleichen Konditionen.": {
     "en": "Leads or co-leads funding rounds, holding a seat or observer seat on the board. Helps Australian companies expand into the USA and US companies grow worldwide. LPs co-invest on equal terms.",
@@ -631,6 +655,10 @@
     "en": "largest US fund for women in tech (according to its own figures)",
     "deepl": "largest US fund for women in tech (according to its own figures)"
   },
+  "Gründerinnen bekommen weniger Kapital, nicht weil ihre Firmen schlechter sind.": {
+    "en": "Female founders receive less funding, not because their companies are any worse.",
+    "deepl": "Female founders receive less funding, not because their companies are any worse."
+  },
   "Gründerinnen-Quote": {
     "en": "Female founder share",
     "deepl": "female founder share"
@@ -687,6 +715,14 @@
     "en": "Legal notice",
     "deepl": "Legal notice"
   },
+  "In Europa erhalten Teams aus überwiegend Gründerinnen im Schnitt rund 700.000&nbsp;€ weniger pro Investment, obwohl Gründerinnen im Schnitt besser ausgebildet sind. Die Gründe liegen bei den Geldgebern und in den Rahmenbedingungen.": {
+    "en": "In Europe, teams consisting predominantly of female founders receive, on average, around €700,000 less per investment, even though female founders are, on average, better educated. The reasons for this lie with the investors and the wider context.",
+    "deepl": "In Europe, teams consisting predominantly of female founders receive, on average, around €700,000 less per investment, even though female founders are, on average, better educated. The reasons for this lie with the investors and the wider context."
+  },
+  "In Europa erhalten Teams aus überwiegend Gründerinnen im Schnitt rund 700.000&nbsp;€ weniger pro Investment, obwohl Gründerinnen im Schnitt besser ausgebildet sind. Die Gründe liegen vor allem auf der Seite der Finanzierung.": {
+    "en": "In Europe, teams with mostly female founders receive around €700,000 less per investment on average, even though female founders are on average better educated. The reasons lie mainly on the funding side.",
+    "deepl": "In Europe, teams consisting predominantly of female founders receive, on average, around €700,000 less per investment, even though female founders are, on average, better educated. The reasons for this lie primarily with the funding side."
+  },
   "Insgesamt": {
     "en": "Total",
     "deepl": "In total"
@@ -715,9 +751,17 @@
     "en": "Until 2024, invested only in teams with at least one female founder; since then, has invested in a diverse range of founders.",
     "deepl": "Until 2024, invested only in teams with at least one female founder; since then, has invested in a diverse range of founders."
   },
+  "Investitionen entstehen oft über bestehende Kontakte und Vertrauen. Auf der Seite der Geldgeber dominieren Männer, und Menschen investieren lieber in Menschen, die ihnen ähnlich sind. Gründerinnen fehlt dadurch häufiger der Zugang zu den entscheidenden Netzwerken.": {
+    "en": "Investments often arise through existing contacts and trust. Men dominate the investor side, and people tend to invest in those who are similar to themselves. As a result, female founders are more often denied access to key networks.",
+    "deepl": "Investments often arise through existing contacts and trust. Men dominate the investor side, and people tend to invest in those who are similar to themselves. As a result, female founders are more often denied access to key networks."
+  },
   "Investment-Kriterium": {
     "en": "Investment criterion",
     "deepl": "investment criterion"
+  },
+  "Investor:innen fragen Gründer eher nach Chancen und Wachstum, Gründerinnen eher nach Risiken und Absicherung. Wer vor allem über Risiken spricht, bekommt am Ende weniger Geld.": {
+    "en": "Investors tend to ask male founders about opportunities and growth, whilst they tend to ask female founders about risks and safeguards. Those who focus primarily on risks end up receiving less funding.",
+    "deepl": "Investors tend to ask male founders about opportunities and growth, whilst they tend to ask female founders about risks and safeguards. Those who focus primarily on risks end up receiving less funding."
   },
   "Jährlicher Wettbewerb. Bewerbungsfenster bisher etwa Mitte April bis Mitte Juni.": {
     "en": "Annual competition. The application period has so far been from around mid-April to mid-June.",
@@ -726,6 +770,10 @@
   "Jeder Eintrag erfüllt eine der zwei Kategorien und ist aktiv: mit einer belegten Neuinvestition oder offenen Ausschreibung in den letzten 18 Monaten. Alle Angaben sind öffentlich überprüfbar und werden laufend kontrolliert. Fehlt ein Fonds, lässt er sich <t1>vorschlagen</t1>.": {
     "en": "Every entry meets one of the two categories and is active: with a documented new investment or an open call in the last 18 months. All details are publicly verifiable and checked on an ongoing basis. If a fund is missing, it can be <t1>suggested</t1>.",
     "deepl": "Each entry falls into one of the two categories and is active: it has either made a confirmed new investment or launched an open call for proposals within the last 18 months. All details are publicly verifiable and are subject to ongoing monitoring. If a fund is missing, it can be <t1>suggested</t1>."
+  },
+  "Jeder Eintrag erfüllt eine der zwei Kategorien: nur Gründerinnen oder eine belegte Quote von mindestens 30&nbsp;%. Außerdem muss der Fonds oder das Programm aktiv sein: mit einer belegten Neuinvestition oder offenen Ausschreibung in den letzten 18 Monaten.": {
+    "en": "Every entry meets one of the two categories: female founders only, or a documented female founder share of at least 30%. The fund or programme must also be active: with a documented new investment or open call in the last 18 months.",
+    "deepl": "Each entry falls into one of two categories: female founders only, or a verified quota of at least 30%. Furthermore, the fund or programme must be active: it must have made a verified new investment or issued an open call for proposals within the last 18 months."
   },
   "Jeder Eintrag nennt den Weg, den der Fonds selbst angibt: E-Mail, Bewerbungsformular oder Kontaktseite, dazu die Ansprechpartner:innen. Der Filter „Mit E-Mail“ zeigt alle Fonds, die direkt per E-Mail erreichbar sind.": {
     "en": "Every entry gives the route the fund itself states: email, application form or contact page, plus the contact persons. The ‘With email’ filter shows all funds that can be reached directly by email.",
@@ -783,6 +831,14 @@
     "en": "Contact / Pitch",
     "deepl": "Contact / Pitch"
   },
+  "Kontaktdaten": {
+    "en": "Contact details",
+    "deepl": "Contact details"
+  },
+  "Kriterium": {
+    "en": "Criterion",
+    "deepl": "criterion"
+  },
   "Kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die in Gründerinnen investieren: nur mit mindestens einer Gründerin im Team oder mit öffentlich belegter Gründerinnen-Quote von mindestens 30 %. Mit Region, Phase, Kriterium und Kontaktweg, jeder Eintrag öffentlich belegt.": {
     "en": "A curated list of VC funds, angel networks and programmes that invest in female-led start-ups: only those with at least one female founder on the team or with a publicly verified female founder share of at least 30%. Includes region, stage, criterion and contact details; every entry is publicly verified.",
     "deepl": "A curated list of VC funds, angel networks and programmes that invest in female-led start-ups: only those with at least one female founder on the team or with a publicly verified female founder share of at least 30%. Includes region, stage, criterion and contact details; every entry is publicly verified."
@@ -791,13 +847,13 @@
     "en": "Country",
     "deepl": "Country"
   },
-  "Laut <t1>EY Startup-Barometer</t1> flossen 2025 in Deutschland rund 94&nbsp;% des Wagniskapitals an rein männliche Gründungsteams. Rein weibliche Teams erhielten nur etwa 1&nbsp;%: 53 Mio. € von insgesamt 7,8 Mrd. €.": {
-    "en": "According to <t1>the EY Start-up Barometer</t1>, in 2025 around 94% of venture capital in Germany went to all-male founding teams. All-female founding teams received only around 1%: €53 million out of a total of €7.8 billion.",
-    "deepl": "According to <t1>the EY Start-up Barometer</t1>, in 2025 around 94% of venture capital in Germany went to all-male founding teams. All-female founding teams received only around 1%: €53 million out of a total of €7.8 billion."
+  "Laufend. Neue Fonds kommen dazu, veraltete Angaben werden korrigiert, und wer die Kriterien nicht mehr erfüllt, wird entfernt.": {
+    "en": "Ongoing. New funds are added, out-of-date information is corrected, and those that no longer meet the criteria are removed.",
+    "deepl": "Ongoing. New funds are added, out-of-date information is corrected, and those that no longer meet the criteria are removed."
   },
-  "Lesen": {
-    "en": "Read",
-    "deepl": "Read"
+  "Letzter Stand": {
+    "en": "Last updated",
+    "deepl": "As of today, the latest update is available."
   },
   "Letzter Stand:": {
     "en": "Last updated:",
@@ -935,6 +991,10 @@
     "en": "Only teams with at least one female founder",
     "deepl": "Only teams with at least one female founder"
   },
+  "Nur was öffentlich belegt ist, kommt in den Radar.": {
+    "en": "Only information that is publicly documented is included in the radar.",
+    "deepl": "Only information that is publicly documented is included in the radar."
+  },
   "Nur Women of Colour Founders in Europa & UK (Programme und Zuschüsse)": {
     "en": "Women of Colour Founders in Europe & the UK only (programmes and grants)",
     "deepl": "Women of Colour Founders in Europe & the UK only (programmes and grants)"
@@ -946,6 +1006,10 @@
   "Ort": {
     "en": "Location",
     "deepl": "Place"
+  },
+  "Pflege": {
+    "en": "Upkeep",
+    "deepl": "Care"
   },
   "Pflicht: mind. eine Frau in Führungsposition mit Unternehmensanteilen": {
     "en": "Requirement: at least one woman in a management position who holds shares in the company",
@@ -983,13 +1047,29 @@
     "en": "Source code",
     "deepl": "Source code"
   },
+  "Quelle: <t1>BCG &amp; MassChallenge, Why Women-Owned Startups Are a Better Bet (2018)</t1>": {
+    "en": "Source: <t1>BCG &amp; MassChallenge, Why Women-Owned Start-ups Are a Better Bet (2018)</t1>",
+    "deepl": "Source: <t1>BCG &amp; MassChallenge, Why Women-Owned Start-ups Are a Better Bet (2018)</t1>"
+  },
   "Quelle: <t1>EU-Kommission, Taking action on gender-conscious investment in Europe (2026)</t1>": {
     "en": "Source: <t1>EU Commission, Taking action on gender-conscious investment in Europe (2026)</t1>",
     "deepl": "Source: <t1>EU Commission, Taking action on gender-conscious investment in Europe (2026)</t1>"
   },
+  "Quelle: <t1>Female Founders Monitor 2025, Startup-Verband &amp; Bertelsmann Stiftung</t1>": {
+    "en": "Source: <t1>Female Founders Monitor 2025, Startup-Verband &amp; Bertelsmann Stiftung</t1>",
+    "deepl": "Source: <t1>Female Founders Monitor 2025, Startup Association &amp; Bertelsmann Foundation</t1>"
+  },
   "Quelle: <t1>Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</t1>, Daten 2011 bis 2021": {
     "en": "Source: <t1>Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</t1>, data from 2011 to 2021",
     "deepl": "Source: <t1>Invest Europe &amp; EIF, *The VC Factor: Skills Edition* (2026)</t1>, data from 2011 to 2021"
+  },
+  "Quelle: <t1>Kanze u. a., Academy of Management Journal 2018</t1>": {
+    "en": "Source: <t1>Kanze et al., Academy of Management Journal 2018</t1>",
+    "deepl": "Source: <t1>Kanze et al., Academy of Management Journal 2018</t1>"
+  },
+  "Quellen": {
+    "en": "Sources",
+    "deepl": "Sources"
   },
   "Recht, Notariat<br>&amp; Exit.": {
     "en": "Law, notarial services<br>&amp; exit.",
@@ -1095,10 +1175,6 @@
     "en": "Over $65 million in assets under management",
     "deepl": "Over $65 million in assets under management"
   },
-  "Über den Radar": {
-    "en": "About the radar",
-    "deepl": "About the radar"
-  },
   "Über den Radar | Female Founders VC Radar": {
     "en": "About the radar | Female Founders VC Radar",
     "deepl": "About the radar | Female Founders VC Radar"
@@ -1106,6 +1182,18 @@
   "Über den Radar.": {
     "en": "About the radar.",
     "deepl": "About the radar."
+  },
+  "Umsatz pro investiertem Dollar bei Startups von Gründerinnen": {
+    "en": "Revenue per dollar invested at start-ups founded by women",
+    "deepl": "Revenue per dollar invested in start-ups founded by female founders"
+  },
+  "Umsatz pro investiertem Dollar bei Startups von Gründern": {
+    "en": "Revenue per dollar invested at start-ups founded by men",
+    "deepl": "Revenue per dollar invested in start-ups founded by entrepreneurs"
+  },
+  "Und trotzdem machen sie mehr aus jedem investierten Dollar.": {
+    "en": "And yet they make more of every dollar invested.",
+    "deepl": "And yet they still get more out of every dollar invested."
   },
   "unter 10&nbsp;%": {
     "en": "less than 10%",
@@ -1131,10 +1219,6 @@
     "en": "of {total}",
     "deepl": "by {total}"
   },
-  "Von Carolin Andree": {
-    "en": "By Carolin Andree",
-    "deepl": "By Carolin Andree"
-  },
   "Von Frauen geführte Innovationsunternehmen": {
     "en": "Innovative companies led by women",
     "deepl": "Innovative companies led by women"
@@ -1151,17 +1235,9 @@
     "en": "Companies founded by women (funds + angel syndicate)",
     "deepl": "Companies founded by women (funds + angel syndicate)"
   },
-  "Wagniskapital in Deutschland 2025 nach Gründungsteam, Quelle: EY Startup-Barometer": {
-    "en": "Venture capital in Germany in 2025 by founding teams, source: EY Startup Barometer",
-    "deepl": "Venture capital in Germany in 2025 by founding teams, source: EY Startup Barometer"
-  },
   "Warum es den Gründerinnen-Radar gibt, welche Fonds aufgenommen werden, wie die Einträge geprüft und gepflegt werden und wer ihn zusammenstellt.": {
     "en": "Why the ‘Gründerinnen-Radar’ exists, which funds are included, how the entries are verified and maintained, and who compiles it.",
     "deepl": "Why the ‘Gründerinnen-Radar’ exists, which funds are included, how the entries are verified and maintained, and who compiles it."
-  },
-  "Warum es den Radar gibt": {
-    "en": "Why the radar exists",
-    "deepl": "Why the radar exists"
   },
   "Was bedeuten „Nur Gründerinnen“ und „Gründerinnen-Quote“?": {
     "en": "What do ‘female founders only’ and ‘female founder share’ mean?",
@@ -1211,6 +1287,10 @@
     "en": "A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated.",
     "deepl": "A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated."
   },
+  "Wer kaum Gründerinnen kennt, plant seltener selbst eine Gründung. Viele Frauen entscheiden sich deshalb später dafür, oft erst nach den ersten Berufsjahren.": {
+    "en": "People who know very few female founders are less likely to plan to start a business themselves. Many women therefore decide to do so later on, often only after their first few years in the workforce.",
+    "deepl": "People who know very few female founders are less likely to plan to start a business themselves. Many women therefore decide to do so later on, often only after their first few years in the workforce."
+  },
   "Wie geprüft und gepflegt wird": {
     "en": "How entries are checked and maintained",
     "deepl": "How inspections and maintenance are carried out"
@@ -1230,10 +1310,6 @@
   "Ziel $ 30 Mio., erstes Closing erreicht (Anker: MEDA)": {
     "en": "Target: $30 million; first closing achieved (anchor: MEDA)",
     "deepl": "Target: $30 million; first closing achieved (lead investor: MEDA)"
-  },
-  "Zusätzlich gibt es eine Liste von <t1>Expertinnen</t1>. Denn neben der Finanzierung gibt es viele weitere Themen, die für Startups entscheidend sind: Verträge, Notariat und Exit.": {
-    "en": "There is also a list of <t1>women experts</t1>. This is because, alongside funding, there are many other issues that are crucial for start-ups: contracts, notarial services and exit strategies.",
-    "deepl": "There is also a list of <t1>women experts</t1>. This is because, alongside funding, there are many other issues that are crucial for start-ups: contracts, notarial services and exit strategies."
   },
   "Zuschuss: € 2.000 Sachmittel, teils Stipendium € 1.000-3.000/Monat": {
     "en": "Grant: €2,000 in non-cash support, plus a partial scholarship of €1,000-3,000 per month",
