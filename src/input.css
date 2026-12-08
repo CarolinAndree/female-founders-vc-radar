@@ -65,13 +65,25 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .stats { @apply grid grid-cols-1 sm:grid-cols-3; }
   .stat { @apply flex flex-col items-start border-t border-ink py-6 text-left first:border-t-0 first:pt-0 sm:border-l sm:border-t-0 sm:px-6 sm:py-0 sm:first:border-l-0 sm:first:pl-0 lg:px-8; }
   .stat-pre { @apply mb-3 sm:mb-4; }
-  .stat-num { @apply text-[72px] font-extrabold leading-[0.8] tracking-[-0.05em] sm:text-[112px] lg:text-[160px]; }
+  .stat-num { @apply text-[72px] font-extrabold leading-[0.8] tracking-[-0.05em] sm:text-[112px] lg:text-[160px]; font-variant-numeric: tabular-nums; }
   .stat-text { @apply mt-4 max-w-[28ch] text-base leading-snug sm:mt-12 lg:mt-16; text-wrap: pretty; }
   .stat-go { @apply label mt-3 sm:mt-4 underline-offset-4; }
   .stats-more { @apply mt-10 space-y-3 border-t border-ink pt-5 text-sm; }
   .stats-more > p { @apply flex flex-wrap items-baseline gap-x-4 gap-y-2; }
   .stats-more .label { @apply w-28 shrink-0; }
   .stats-chip { @apply px-1 underline-offset-4 hover:text-accent hover:underline; }
+  /* Fragen & Antworten auf der Startseite: zum Aufklappen, getrennt durch feine Linien */
+  .faq-section { @apply grid grid-cols-12 gap-x-8 gap-y-6 border-t border-ink py-14 sm:py-20; }
+  .faq-label { @apply col-span-12 lg:sticky lg:top-8 lg:col-span-3 lg:self-start; }
+  .faq-body { @apply col-span-12 lg:col-span-9; }
+  .faq-intro { @apply max-w-3xl text-2xl font-medium leading-snug tracking-tight sm:text-3xl; text-wrap: pretty; }
+  .faq-source { @apply mt-4 text-xs text-ink/55; }
+  .faq { @apply mt-10 border-y border-ink sm:mt-14; }
+  .faq-item { @apply border-t border-ink first:border-t-0; }
+  .faq-sum { @apply flex cursor-pointer list-none items-baseline justify-between gap-6 py-5 hover:text-accent; }
+  .faq-q { @apply text-lg font-semibold leading-tight tracking-tight sm:text-xl; text-wrap: balance; }
+  .faq-ico { @apply shrink-0 font-mono text-xl leading-none; }
+  .faq-a { @apply max-w-2xl pb-6 leading-relaxed text-ink/70; }
   /* Markierung für die Fokus-Kategorie */
   .mark { @apply inline-block h-2.5 w-2.5 shrink-0; }
   .mark-nur { @apply bg-accent; }
@@ -96,6 +108,11 @@ select.field option { background: rgb(var(--paper)); color: rgb(var(--ink)); }
 .stat.is-active { background: none; color: rgb(var(--ink)); }
 .stat:hover .stat-num, .stat.is-active .stat-num { color: rgb(var(--accent)); }
 .stat:hover .stat-go, .stat.is-active .stat-go { color: rgb(var(--ink)); text-decoration: underline; }
+
+/* Aufklapp-Zeichen der Fragen: + zu, − offen (ohne Standard-Dreieck) */
+.faq-sum::-webkit-details-marker { display: none; }
+.faq-ico::before { content: "+"; }
+.faq-item[open] .faq-ico::before { content: "\2212"; }
 
 /* Handy: Tabelle wird zur Kartenliste (Kopfzeile aus, Zeilen als Blöcke) */
 @media (max-width: 767.98px) {

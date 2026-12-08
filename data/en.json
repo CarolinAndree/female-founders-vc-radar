@@ -7,6 +7,10 @@
     "en": "“Inclusive VC” specifically seeks out overlooked founders",
     "deepl": "“Inclusive VC” specifically seeks out overlooked founders"
   },
+  "„Nur Gründerinnen“ heißt: Der Fonds oder das Programm investiert nur, wenn mindestens eine Frau im Gründungsteam ist. „Gründerinnen-Quote“ heißt: Mindestens 30&nbsp;% der Portfolio-Firmen haben eine Gründerin, öffentlich belegt. <t1>Mehr zur Methode</t1>": {
+    "en": "‘Female founders only’ means the fund or programme invests only if there is at least one woman on the founding team. ‘Female founder share’ means at least 30% of the portfolio companies have a female founder, publicly documented. <t1>More on the method</t1>",
+    "deepl": "‘Female founders only’ means that the fund or programme will only invest if there is at least one woman on the founding team. ‘Female founder share’ means that at least 30% of the portfolio companies have a female founder, as publicly verified. <t1>More on the methodology</t1>"
+  },
   "{n} Fonds & Programme": {
     "en": "{n} funds & programmes",
     "deepl": "{n} Funds & programmes"
@@ -150,10 +154,6 @@
   "94&nbsp;% rein männlich": {
     "en": "94% male",
     "deepl": "94% male"
-  },
-  "ab Pre-Seed": {
-    "en": "from pre-seed",
-    "deepl": "from pre-seed stage onwards"
   },
   "Ab Pre-Seed": {
     "en": "From pre-seed",
@@ -371,6 +371,10 @@
     "en": "A deep-tech team with at least one active female founder holding a stake of ≥ 10%",
     "deepl": "A deep-tech team with at least one active female founder holding a stake of ≥ 10%"
   },
+  "Der Gründerinnen-Radar listet VC-Fonds, Angel-Netzwerke und Programme, die in Startups mit Gründerinnen investieren: in Deutschland, Europa und weltweit. Jeder Eintrag nennt Phase, Ticketgröße, Branchen und den passenden Kontaktweg. Dazu <t1>Expertinnen</t1> für Verträge, Notariat und Exit.": {
+    "en": "The Female Founders VC Radar lists VC funds, angel networks and programmes that invest in start-ups with female founders: in Germany, Europe and worldwide. Each entry shows the stage, ticket size, sectors and the right way to get in touch. Plus <t1>women experts</t1> for contracts, notarisation and exits.",
+    "deepl": "The Gründerinnen-Radar lists VC funds, angel networks and programmes that invest in start-ups founded by female founders: in Germany, Europe and worldwide. Each entry specifies the stage of the start-up, investment size, sectors and the appropriate contact details. It also features <t1>women experts</t1> in contracts, notarial services and exits."
+  },
   "Der Radar in Zahlen": {
     "en": "The radar in numbers",
     "deepl": "The radar in figures"
@@ -511,10 +515,6 @@
     "en": "Focus",
     "deepl": "Focus"
   },
-  "Fonds & Programme": {
-    "en": "funds & programmes",
-    "deepl": "Funds & Programmes"
-  },
   "Fonds &amp; Ort": {
     "en": "Fund &amp; location",
     "deepl": "Funds &amp; Location"
@@ -527,10 +527,6 @@
     "en": "funds, angel networks and programmes in the radar, every entry publicly documented.",
     "deepl": "Funds, angel networks and programmes on our radar, with each entry publicly documented."
   },
-  "Fonds, Angel-Netzwerke und Programme, jeder Eintrag öffentlich belegt.": {
-    "en": "funds, angel networks and programmes, every entry publicly documented.",
-    "deepl": "Funds, angel networks and programmes - every entry is publicly documented."
-  },
   "Fondsgröße": {
     "en": "Fund size",
     "deepl": "Fund size"
@@ -538,6 +534,10 @@
   "Food-, Agrar-, Energie- und Ressourcen-Tech; 70 % Europa, 30 % weltweit": {
     "en": "Food, agriculture, energy and resources tech; 70% in Europe, 30% worldwide",
     "deepl": "Food, agriculture, energy and resources tech; 70% in Europe, 30% worldwide"
+  },
+  "Fragen &amp; Antworten": {
+    "en": "Questions &amp; answers",
+    "deepl": "Questions &amp; Answers"
   },
   "Führt Seed-Runden in den USA: Fintech, Commerce, Care und Future of Work": {
     "en": "Leads seed rounds in the USA: fintech, commerce, care and the future of work",
@@ -566,6 +566,14 @@
   "Fund V: erstes Closing € 73 Mio. (Januar 2026)": {
     "en": "Fund V: first closing of €73 million (January 2026)",
     "deepl": "Fund V: first closing of €73 million (January 2026)"
+  },
+  "Für Gründerinnen und gemischte Gründungsteams, die Wagniskapital suchen, von der ersten Finanzierung (Pre-Seed) über Seed bis Series&nbsp;A und Wachstum. Der Radar zeigt, welche Investor:innen nachweislich in Teams mit Frauen investieren, und erspart so die Suche über viele einzelne Websites.": {
+    "en": "For female founders and mixed founding teams looking for venture capital, from the first round (pre-seed) through seed to Series&nbsp;A and growth. The radar shows which investors demonstrably back teams with women, and saves searching through many individual websites.",
+    "deepl": "For female founders and mixed-gender founding teams seeking venture capital, from initial funding (pre-seed) through to seed, Series A and growth stages. The radar highlights investors with a proven track record of investing in teams that include women, thereby saving you the trouble of searching through numerous individual websites."
+  },
+  "Für wen ist der Radar?": {
+    "en": "Who is the radar for?",
+    "deepl": "Who is the radar designed for?"
   },
   "Gemeinnützige Organisation aus Berlin (seit 2020). Aktuelle Programme und Fristen auf der Website.": {
     "en": "A non-profit organisation based in Berlin (since 2020). Current programmes and deadlines can be found on the website.",
@@ -598,6 +606,10 @@
   "Gründerinnen-Quote": {
     "en": "Female founder share",
     "deepl": "female founder share"
+  },
+  "Gründerinnen-Radar: VC-Fonds, Business Angels und Programme für Gründerinnen": {
+    "en": "Female Founders VC Radar: VC funds, business angels and programmes for female founders",
+    "deepl": "Gründerinnen-Radar: VC funds, business angels and programmes for female founders"
   },
   "Gründungsinteressierte Frauen an Hochschulen & Forschungseinrichtungen (Vorgründungsphase)": {
     "en": "Women at universities and research institutions interested in starting a business (pre-start-up phase)",
@@ -683,13 +695,17 @@
     "en": "Investment criterion",
     "deepl": "investment criterion"
   },
-  "Investor:innen, die in Gründerinnen investieren oder darauf achten, dass Frauen im Gründungsteam sind. Dazu <t1>Expertinnen</t1> für Verträge, Notariat und Exit.": {
-    "en": "Investors who invest in female founders or ensure that there are women on the founding team. This includes <t1>women experts</t1> in contracts, notarial services and exits.",
-    "deepl": "Investors who invest in female founders or ensure that there are women on the founding team. This includes <t1>women experts</t1> in contracts, notarial services and exits."
-  },
   "Jährlicher Wettbewerb. Bewerbungsfenster bisher etwa Mitte April bis Mitte Juni.": {
     "en": "Annual competition. The application period has so far been from around mid-April to mid-June.",
     "deepl": "Annual competition. The application period has so far been from around mid-April to mid-June."
+  },
+  "Jeder Eintrag erfüllt eine der zwei Kategorien und ist aktiv: mit einer belegten Neuinvestition oder offenen Ausschreibung in den letzten 18 Monaten. Alle Angaben sind öffentlich überprüfbar und werden laufend kontrolliert. Fehlt ein Fonds, lässt er sich <t1>vorschlagen</t1>.": {
+    "en": "Every entry meets one of the two categories and is active: with a documented new investment or an open call in the last 18 months. All details are publicly verifiable and checked on an ongoing basis. If a fund is missing, it can be <t1>suggested</t1>.",
+    "deepl": "Each entry falls into one of the two categories and is active: it has either made a confirmed new investment or launched an open call for proposals within the last 18 months. All details are publicly verifiable and are subject to ongoing monitoring. If a fund is missing, it can be <t1>suggested</t1>."
+  },
+  "Jeder Eintrag nennt den Weg, den der Fonds selbst angibt: E-Mail, Bewerbungsformular oder Kontaktseite, dazu die Ansprechpartner:innen. Der Filter „Mit E-Mail“ zeigt alle Fonds, die direkt per E-Mail erreichbar sind.": {
+    "en": "Every entry gives the route the fund itself states: email, application form or contact page, plus the contact persons. The ‘With email’ filter shows all funds that can be reached directly by email.",
+    "deepl": "Each entry lists the contact details reported by the fund itself: email, application form or contact page, along with the contacts. The ‘By email’ filter shows all funds that can be contacted directly by email."
   },
   "k. A.": {
     "en": "N/A",
@@ -851,10 +867,6 @@
     "en": "Mission: to close the gender funding gap. Submit your pitch via ‘Pitch Us’ on the website.",
     "deepl": "Mission: to close the gender funding gap. Submit your pitch via ‘Pitch Us’ on the website."
   },
-  "mit belegter Quote ab 30 %": {
-    "en": "with a verified share of at least 30%",
-    "deepl": "with a proven quota of 30% or more"
-  },
   "Mit E-Mail": {
     "en": "With email",
     "deepl": "By email"
@@ -878,6 +890,10 @@
   "Name, Stadt, Fachgebiet": {
     "en": "Name, city, practice area",
     "deepl": "Name, town, practice area"
+  },
+  "Nichts. Es gibt keine Anmeldung, keine Cookies und kein Tracking. Die Liste lässt sich auch als CSV-Datei herunterladen.": {
+    "en": "Nothing. No sign-up, no cookies and no tracking. The list can also be downloaded as a CSV file.",
+    "deepl": "Nothing. There’s no need to log in, no cookies and no tracking. The list can also be downloaded as a CSV file."
   },
   "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa.": {
     "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe.",
@@ -947,6 +963,10 @@
     "en": "Source: <t1>EU Commission, Taking action on gender-conscious investment in Europe (2026)</t1>",
     "deepl": "Source: <t1>EU Commission, Taking action on gender-conscious investment in Europe (2026)</t1>"
   },
+  "Quelle: <t1>Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</t1>, Daten 2011 bis 2021": {
+    "en": "Source: <t1>Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</t1>, data from 2011 to 2021",
+    "deepl": "Source: <t1>Invest Europe &amp; EIF, *The VC Factor: Skills Edition* (2026)</t1>, data from 2011 to 2021"
+  },
   "Recht, Notariat<br>&amp; Exit.": {
     "en": "Law, notarial services<br>&amp; exit.",
     "deepl": "Law, notarial<br>&amp; services, Exit."
@@ -1015,6 +1035,10 @@
     "en": "Syndicate / EIS",
     "deepl": "Syndicate / EIS"
   },
+  "Teams aus überwiegend Gründerinnen erhalten im Schnitt rund 700.000&nbsp;€ weniger pro Investment, obwohl Gründerinnen im Schnitt besser ausgebildet sind. Der Radar zeigt, wer trotzdem in sie investiert.": {
+    "en": "Teams with mostly female founders receive around €700,000 less per investment on average, even though female founders are on average better educated. The radar shows who invests in them anyway.",
+    "deepl": "Teams made up predominantly of female founders receive, on average, around €700,000 less per investment, even though female founders are, on average, better educated. The radar shows who is investing in them despite this."
+  },
   "Tech-Startups in Afrika, Ziel: 50 % des Fonds in von Frauen gegründete oder geführte Startups": {
     "en": "Tech start-ups in Africa: the aim is to allocate 50% of the fund to start-ups founded or led by women",
     "deepl": "Tech start-ups in Africa: the aim is to allocate 50% of the fund to start-ups founded or led by women"
@@ -1063,9 +1087,9 @@
     "en": "VC funds plus its own accelerator programmes in many US cities (including NYC, Boston, Chicago and LA). 56 portfolio companies, 130 accelerator companies. Included in the ImpactAssets 50 in 2026.",
     "deepl": "VC funds plus its own accelerator programmes in many US cities (including NYC, Boston, Chicago and LA). 56 portfolio companies, 130 accelerator companies. Included in the ImpactAssets 50 in 2026."
   },
-  "VC-Fonds, Angel-Netzwerke, Programme und Expertinnen für Gründerinnen: Deutschland, Europa und weltweit. Mit Phase, Region, Kriterium und Ansprechpartner:innen.": {
-    "en": "Venture capital funds, angel networks, programmes and women experts for female founders: in Germany, Europe and worldwide. Including stage, region, criteria and contacts.",
-    "deepl": "Venture capital funds, angel networks, programmes and women experts for female founders: in Germany, Europe and worldwide. Including stage, region, criteria and contacts."
+  "VC-Fonds, Business Angels und Programme, die in Gründerinnen investieren: Deutschland, Europa und weltweit. Mit Phase, Ticketgröße, Kriterium und Kontaktweg. Dazu Expertinnen für Verträge, Notariat und Exit.": {
+    "en": "VC funds, business angels and programmes that invest in female founders: Germany, Europe and worldwide. With stage, ticket size, criterion and contact route. Plus women experts for contracts, notarisation and exits.",
+    "deepl": "VC funds, business angels and programmes that invest in female founders: in Germany, Europe and worldwide. Including investment stage, investment size, criteria and contact details. Plus women experts in contracts, notarial services and exits."
   },
   "Verzeichnis": {
     "en": "Directory",
@@ -1106,6 +1130,14 @@
   "Warum es den Radar gibt": {
     "en": "Why the radar exists",
     "deepl": "Why the radar exists"
+  },
+  "Was bedeuten „Nur Gründerinnen“ und „Gründerinnen-Quote“?": {
+    "en": "What do ‘female founders only’ and ‘female founder share’ mean?",
+    "deepl": "What do ‘female founders only’ and ‘female founder share’ mean?"
+  },
+  "Was kostet der Radar?": {
+    "en": "How much does the radar cost?",
+    "deepl": "How much does the radar cost?"
   },
   "Website: {host}": {
     "en": "Website: {host}",
@@ -1150,6 +1182,14 @@
   "Wie geprüft und gepflegt wird": {
     "en": "How entries are checked and maintained",
     "deepl": "How inspections and maintenance are carried out"
+  },
+  "Wie kommt ein Fonds in den Radar?": {
+    "en": "How does a fund get into the radar?",
+    "deepl": "How does a fund come onto the radar?"
+  },
+  "Wie lässt sich ein Fonds ansprechen?": {
+    "en": "How can a fund be contacted?",
+    "deepl": "How can you contact a fund?"
   },
   "Women-led Startups": {
     "en": "Start-ups led by women",

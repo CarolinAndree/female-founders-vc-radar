@@ -181,4 +181,29 @@
   render();
   openFromHash(state.open);
   window.addEventListener('hashchange', () => openFromHash(state.open));
+
+  // „Der Radar in Zahlen“: Die Zahlen zählen hoch, sobald der Bereich ins Bild kommt (einmal, leicht versetzt).
+  // Die richtigen Zahlen stehen schon im HTML (für Suchmaschinen und ohne JavaScript). Bei „Bewegung reduzieren“ passiert nichts.
+  const nums = [...document.querySelectorAll('.stat-num')];
+  if (nums.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const ease = t => 1 - Math.pow(2, -10 * t); // schnell los, langsam ankommen
+    const count = (el, delay) => {
+      const target = +el.textContent;
+      let start = null;
+      el.textContent = '0';
+      const step = now => {
+        if (start === null) start = now + delay;
+        const t = Math.min(Math.max((now - start) / 1600, 0), 1);
+        el.textContent = String(Math.round(ease(t) * target));
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver(entries => {
+      if (!entries.some(e => e.isIntersecting)) return;
+      io.disconnect();
+      nums.forEach((el, i) => count(el, i * 150));
+    }, { threshold: 0.4 });
+    io.observe(nums[0].closest('.stats'));
+  }
 })();
