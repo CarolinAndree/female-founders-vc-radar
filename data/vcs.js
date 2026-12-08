@@ -68,10 +68,10 @@ window.VC_DATA = [
     fundSize: "Fund V: erstes Closing € 73 Mio. (Januar 2026)",
     email: "info@ananda.vc",
     people: [
-      { name: "Florian Erber", role: "General Partner & Founder" },
-      { name: "Johannes Weber", role: "General Partner & Founder" },
-      { name: "Zoe Peden", role: "Partner" },
-      { name: "Bernd Klosterkemper", role: "Partner" }
+      { name: "Florian Erber", role: "General Partner & Founder", linkedin: "https://www.linkedin.com/in/florianerber/" },
+      { name: "Johannes Weber", role: "General Partner & Founder", linkedin: "https://www.linkedin.com/in/jweberananda/" },
+      { name: "Zoe Peden", role: "Partner", linkedin: "https://www.linkedin.com/in/zoepeden/" },
+      { name: "Bernd Klosterkemper", role: "Partner", linkedin: "https://www.linkedin.com/in/berndklosterkemper/" }
     ],
     description: "Impact-VC seit 2010 mit rund € 270 Mio. in fünf Fonds. Investiert europaweit früh in Technologien für Klima, Natur und Gesundheit."
   },
@@ -207,7 +207,7 @@ window.VC_DATA = [
     sectors: ["Klima & Energie", "Gesundheit", "Wirtschaftliche Teilhabe"],
     fundSize: "",
     email: "operations@adaventures.com",
-    people: [{ name: "Check Warner", role: "Co-Founder & Partner" }],
+    people: [{ name: "Check Warner", role: "Co-Founder & Partner", linkedin: "https://www.linkedin.com/in/francescawarner/" }],
     description: "Benannt nach Ada Lovelace. Investiert in europäische Gründer:innen."
   },
   {
@@ -584,7 +584,7 @@ window.VC_DATA = [
     sectors: ["KI"],
     fundSize: "",
     email: "",
-    people: [],
+    people: [{ name: "Marisa Warren", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/marisawarren/" }],
     description: "Investiert in den USA und Australien; LPs co-investieren zu gleichen Konditionen."
   },
   {
