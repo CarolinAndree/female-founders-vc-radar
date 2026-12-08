@@ -578,14 +578,14 @@ window.VC_DATA = [
     contactUrl: "",
     region: "Asien-Pazifik", country: "USA / Australien", city: "",
     type: "VC-Fonds", focus: "Nur Gründerinnen",
-    criterion: "Female-founded AI-Unternehmen",
+    criterion: "KI-native Software, von Gründerinnen geführt, in Australien und den USA",
     stages: ["Pre-Seed", "Seed"],
-    ticket: "",
-    sectors: ["KI"],
+    ticket: "$ 250k bis 1 Mio.",
+    sectors: ["KI", "Software & Plattformen", "Fintech", "Gesundheit", "Medien"],
     fundSize: "",
     email: "",
     people: [{ name: "Marisa Warren", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/marisawarren/" }],
-    description: "Investiert in den USA und Australien; LPs co-investieren zu gleichen Konditionen."
+    description: "Führt oder co-führt Runden, mit Sitz oder Beobachtersitz im Board. Hilft australischen Firmen beim Schritt in die USA und US-Firmen beim Wachstum weltweit. LPs co-investieren zu gleichen Konditionen."
   },
   {
     id: "scale-investors",

@@ -43,6 +43,10 @@
     "en": "<t1>Sources:</t1> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press.",
     "deepl": "<t1>Sources:</t1> Only information that is publicly available is included: on the fund’s website, in press releases or in the trade press."
   },
+  "$ 250k bis 1 Mio.": {
+    "en": "$250k to 1 million",
+    "deepl": "$250k to 1 million"
+  },
   "$ 500k bis 2 Mio.": {
     "en": "$500k to 2 million",
     "deepl": "$500k to 2 million"
@@ -495,10 +499,6 @@
     "en": "Female Founders VC Radar, Home",
     "deepl": "Female Founders VC Radar, Home"
   },
-  "Female-founded AI-Unternehmen": {
-    "en": "AI companies founded by women",
-    "deepl": "AI companies founded by women"
-  },
   "Female-founded Startups, ca. 70 % UK / 30 % restliches Europa": {
     "en": "Start-ups founded by women, approx. 70% in the UK / 30% in the rest of Europe",
     "deepl": "Start-ups founded by women, approx. 70% in the UK / 30% in the rest of Europe"
@@ -538,6 +538,10 @@
   "Fragen &amp; Antworten": {
     "en": "Questions &amp; answers",
     "deepl": "Questions &amp; Answers"
+  },
+  "Führt oder co-führt Runden, mit Sitz oder Beobachtersitz im Board. Hilft australischen Firmen beim Schritt in die USA und US-Firmen beim Wachstum weltweit. LPs co-investieren zu gleichen Konditionen.": {
+    "en": "Leads or co-leads funding rounds, holding a seat or observer seat on the board. Helps Australian companies expand into the USA and US companies grow worldwide. LPs co-invest on equal terms.",
+    "deepl": "Leads or co-leads funding rounds, holding a seat or observer seat on the board. Helps Australian companies expand into the USA and US companies grow worldwide. LPs co-invest on equal terms."
   },
   "Führt Seed-Runden in den USA: Fintech, Commerce, Care und Future of Work": {
     "en": "Leads seed rounds in the USA: fintech, commerce, care and the future of work",
@@ -679,10 +683,6 @@
     "en": "Invests in ‘Female Founders & Funders’, from early-stage to growth.",
     "deepl": "Invests in ‘Female Founders & Funders’, from early-stage to growth."
   },
-  "Investiert in den USA und Australien; LPs co-investieren zu gleichen Konditionen.": {
-    "en": "Invests in the USA and Australia; LPs co-invest on the same terms.",
-    "deepl": "Invests in the USA and Australia; LPs co-invest on the same terms."
-  },
   "investiert nur, wenn mindestens eine Frau zum Gründungsteam gehört": {
     "en": "invests only if at least one woman is part of the founding team",
     "deepl": "invests only if at least one woman is part of the founding team"
@@ -750,6 +750,10 @@
   "Keine Person hinterlegt.": {
     "en": "No contact person listed.",
     "deepl": "No person has been registered."
+  },
+  "KI-native Software, von Gründerinnen geführt, in Australien und den USA": {
+    "en": "AI-native software, led by female founders, in Australia and the USA",
+    "deepl": "AI-native software, led by female founders, in Australia and the USA"
   },
   "Kontakt": {
     "en": "Contact",
