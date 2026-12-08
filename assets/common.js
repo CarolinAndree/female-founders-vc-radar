@@ -80,5 +80,20 @@
     if (typeof window.RC.onClick === 'function') window.RC.onClick(e);
   });
 
+  // Roter Lese-Fortschritt oben (nur wo die Seite den Balken enthält)
+  const bar = $('abProgress');
+  if (bar) {
+    let queued = false;
+    const update = () => {
+      queued = false;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ')';
+    };
+    window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    if ('ResizeObserver' in window) new ResizeObserver(update).observe(document.body); // z. B. nach dem Filtern
+    update();
+  }
+
   window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions, onClick: null };
 })();

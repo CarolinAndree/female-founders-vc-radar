@@ -121,11 +121,11 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── en/                 Englische Seiten, Über heißt dort about.html, Expertinnen experts.html (erzeugt von npm run build, nicht von Hand bearbeiten)
 ├── assets/
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
-│   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel)
+│   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel, roter Lese-Fortschritt)
 │   ├── app.js          Logik Kapital-Radar (Filter, Suche, Sortierung, Export)
 │   ├── expertinnen.js  Logik Expertinnen-Seite
 │   ├── theme.js        Hell/Dunkel nach Systemeinstellung
-│   ├── ueber.js        Über-Seite: Lese-Fortschritt, große Nummer bei „Warum“, Einblenden
+│   ├── ueber.js        Über-Seite: große Nummer bei „Warum“, Einblenden
 │   ├── app.css         Gebautes CSS (Tailwind)
 │   ├── fonts/          DM Sans, JetBrains Mono
 │   └── img/            Porträt, Vorschaubild für Links (og.png)

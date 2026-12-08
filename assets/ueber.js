@@ -1,21 +1,8 @@
-// Über-Seite: Lese-Fortschritt oben, große Nummer bei „Warum“, Texte gleiten beim Scrollen ein.
+// Über-Seite: große Nummer bei „Warum“, Texte gleiten beim Scrollen ein.
 // Nur Darstellung: keine Cookies, kein Speicher, keine Anfragen.
 (function () {
   'use strict';
   const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // Fortschrittsbalken: wie weit die Seite gelesen ist
-  const bar = document.getElementById('abProgress');
-  if (bar) {
-    let queued = false;
-    const update = () => {
-      queued = false;
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ')';
-    };
-    window.addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
-    update();
-  }
 
   // „Warum“: Die große Nummer zeigt den gerade geöffneten Grund
   const num = document.getElementById('warumNum');
