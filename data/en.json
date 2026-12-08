@@ -155,6 +155,10 @@
     "en": "from pre-seed",
     "deepl": "from pre-seed stage onwards"
   },
+  "Ab Pre-Seed": {
+    "en": "From pre-seed",
+    "deepl": "From pre-seed stage onwards"
+  },
   "Accelerator-Programme, Angel-Syndikat und FemTech-Report. Guter Einstieg, um in den Arāya Sie Fund zu kommen.": {
     "en": "Accelerator programmes, angel syndicate and FemTech report. A good way to get involved with the Arāya Sie Fund.",
     "deepl": "Accelerator programmes, angel syndicate and FemTech report. A good way to get involved with the Arāya Sie Fund."
@@ -166,6 +170,10 @@
   "Alle": {
     "en": "All",
     "deepl": "All"
+  },
+  "Alle anzeigen": {
+    "en": "Show all",
+    "deepl": "Show all"
   },
   "Alle Filter zurücksetzen": {
     "en": "Reset all filters",
@@ -211,6 +219,10 @@
     "en": "Female lawyers, notaries and advisers specialising in start-ups, financing and exits. Only those who have given their consent will be included.",
     "deepl": "Female lawyers, notaries and advisers specialising in start-ups, financing and exits. Only those who have given their consent will be included."
   },
+  "Anzeigen": {
+    "en": "Show",
+    "deepl": "Advertisements"
+  },
   "Art": {
     "en": "Type",
     "deepl": "Type"
@@ -246,6 +258,10 @@
   "Aus der Female-Founders-Community entstanden. Pitch über das Formular auf der Website.": {
     "en": "Originating from the Female Founders community. Submit your pitch via the form on the website.",
     "deepl": "Originating from the Female Founders community. Submit your pitch via the form on the website."
+  },
+  "Außerdem": {
+    "en": "Also",
+    "deepl": "Furthermore,"
   },
   "Australiens erster von Frauen geführter VC-Fonds für Gründerinnen.": {
     "en": "Australia’s first women-led venture capital fund for female founders.",
@@ -342,6 +358,10 @@
   "Datenschutz": {
     "en": "Privacy policy",
     "deepl": "Privacy policy"
+  },
+  "Davon": {
+    "en": "Of these",
+    "deepl": "Of which"
   },
   "Deep-Tech-Startups mit Frau in Top-Position (CEO, CTO o. ä.)": {
     "en": "Deep-tech start-ups with a woman in a top position (CEO, CTO or similar)",
@@ -503,6 +523,14 @@
     "en": "Suggest a fund",
     "deepl": "Suggest a fund"
   },
+  "Fonds, Angel-Netzwerke und Programme im Radar, jeder Eintrag öffentlich belegt.": {
+    "en": "funds, angel networks and programmes in the radar, every entry publicly documented.",
+    "deepl": "Funds, angel networks and programmes on our radar, with each entry publicly documented."
+  },
+  "Fonds, Angel-Netzwerke und Programme, jeder Eintrag öffentlich belegt.": {
+    "en": "funds, angel networks and programmes, every entry publicly documented.",
+    "deepl": "Funds, angel networks and programmes - every entry is publicly documented."
+  },
   "Fondsgröße": {
     "en": "Fund size",
     "deepl": "Fund size"
@@ -575,6 +603,10 @@
     "en": "Women at universities and research institutions interested in starting a business (pre-start-up phase)",
     "deepl": "Women at universities and research institutions interested in starting a business (pre-start-up phase)"
   },
+  "haben eine öffentlich belegte Gründerinnen-Quote von mindestens 30 %.": {
+    "en": "have a publicly documented female founder share of at least 30%.",
+    "deepl": "have a publicly documented female founder share of at least 30%."
+  },
   "Hauptnavigation": {
     "en": "Main navigation",
     "deepl": "Main navigation"
@@ -614,6 +646,14 @@
   "Impressum": {
     "en": "Legal notice",
     "deepl": "Legal notice"
+  },
+  "Insgesamt": {
+    "en": "Total",
+    "deepl": "In total"
+  },
+  "investieren nur, wenn mindestens eine Frau im Gründungsteam ist.": {
+    "en": "invest only if there is at least one woman on the founding team.",
+    "deepl": "We only invest if there is at least one woman on the founding team."
   },
   "Investiert ausschließlich in female-founded Companies": {
     "en": "Invests exclusively in companies founded by women",
@@ -819,9 +859,9 @@
     "en": "With email",
     "deepl": "By email"
   },
-  "mit E-Mail-Kontakt": {
-    "en": "with an email address",
-    "deepl": "with an email address"
+  "Mit E-Mail-Kontakt": {
+    "en": "With an email address",
+    "deepl": "By email"
   },
   "Nach Region": {
     "en": "By region",
@@ -842,10 +882,6 @@
   "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa.": {
     "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe.",
     "deepl": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe."
-  },
-  "nur Gründerinnen": {
-    "en": "female founders only",
-    "deepl": "female founders only"
   },
   "Nur Gründerinnen": {
     "en": "Female founders only",

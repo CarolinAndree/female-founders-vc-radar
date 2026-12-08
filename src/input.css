@@ -61,12 +61,17 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .entry.open { @apply max-md:border-ink; }
   .entry-detail { @apply border-b border-ink; }
   .detail-grid { @apply grid cursor-default grid-cols-12 gap-y-8 py-8 text-sm sm:gap-x-8; }
-  /* Der Radar in Zahlen: Kacheln mit 1px-Linien, jede ein Filter */
-  .stats { @apply grid grid-cols-2 gap-px border border-ink bg-ink sm:grid-cols-5; }
-  .stat { @apply flex flex-col items-start gap-3 p-4 text-left hover:bg-ink hover:text-paper max-sm:last:col-span-2 sm:p-5; background: rgb(var(--paper)); }
-  .stat-num { @apply font-mono text-4xl font-semibold leading-none tracking-tight sm:text-5xl; }
-  .stats-regions { @apply mt-5 flex flex-wrap items-baseline gap-x-4 gap-y-2 text-sm; }
-  .stats-region { @apply px-1 underline-offset-4 hover:text-accent hover:underline; }
+  /* Der Radar in Zahlen: drei große Zahlen, nur feine senkrechte Linien dazwischen (auf dem Handy waagerecht), jede ein Filter */
+  .stats { @apply grid grid-cols-1 sm:grid-cols-3; }
+  .stat { @apply flex flex-col items-start border-t border-ink py-6 text-left first:border-t-0 first:pt-0 sm:border-l sm:border-t-0 sm:px-6 sm:py-0 sm:first:border-l-0 sm:first:pl-0 lg:px-8; }
+  .stat-pre { @apply mb-3 sm:mb-4; }
+  .stat-num { @apply text-[72px] font-extrabold leading-[0.8] tracking-[-0.05em] sm:text-[112px] lg:text-[160px]; }
+  .stat-text { @apply mt-4 max-w-[28ch] text-base leading-snug sm:mt-12 lg:mt-16; text-wrap: pretty; }
+  .stat-go { @apply label mt-3 sm:mt-4 underline-offset-4; }
+  .stats-more { @apply mt-10 space-y-3 border-t border-ink pt-5 text-sm; }
+  .stats-more > p { @apply flex flex-wrap items-baseline gap-x-4 gap-y-2; }
+  .stats-more .label { @apply w-28 shrink-0; }
+  .stats-chip { @apply px-1 underline-offset-4 hover:text-accent hover:underline; }
   /* Markierung für die Fokus-Kategorie */
   .mark { @apply inline-block h-2.5 w-2.5 shrink-0; }
   .mark-nur { @apply bg-accent; }
@@ -87,8 +92,10 @@ select.field option { background: rgb(var(--paper)); color: rgb(var(--ink)); }
 .is-active { background: rgb(var(--ink)); color: rgb(var(--paper)); }
 .is-active .label { color: rgb(var(--paper) / .7); }
 .is-active .text-accent { color: rgb(var(--paper)); }
-.stat.is-active, .stat:hover { background: rgb(var(--ink)); }
-.stat:hover .label { color: rgb(var(--paper) / .7); }
+/* Große Zahlen: kein Invertieren, die Zahl wird rot */
+.stat.is-active { background: none; color: rgb(var(--ink)); }
+.stat:hover .stat-num, .stat.is-active .stat-num { color: rgb(var(--accent)); }
+.stat:hover .stat-go, .stat.is-active .stat-go { color: rgb(var(--ink)); text-decoration: underline; }
 
 /* Handy: Tabelle wird zur Kartenliste (Kopfzeile aus, Zeilen als Blöcke) */
 @media (max-width: 767.98px) {

@@ -64,25 +64,30 @@ const url = (file, lang) => {
 const alt = file => ['de', 'en'].map(l => '<link rel="alternate" hreflang="' + l + '" href="' + url(file, l) + '">').join('') +
   '<link rel="alternate" hreflang="x-default" href="' + url(file, 'de') + '">';
 
-// „Der Radar in Zahlen“ auf der Startseite. Jede Kachel ist ein Filter (assets/app.js, Aktion „stat“ bzw. „setRegion“).
-// Die Zahlen müssen genau das ergeben, was der jeweilige Filter anzeigt.
+// „Der Radar in Zahlen“ auf der Startseite: drei große Zahlen, darunter eine schmale Zeile mit weiteren Filtern.
+// Jede Zahl ist ein Filter (assets/app.js, Aktion „stat“ bzw. „setRegion“) und muss genau das ergeben, was der Filter anzeigt.
+// Die Sätze enthalten bewusst keine Zahlen, damit sie nach jedem Neuzählen stimmen.
 function stats() {
   const n = f => vcs.filter(f).length;
-  const tiles = [
-    ['all', vcs.length, T('Fonds & Programme')],
-    ['exclusive', n(d => d.focus === 'Nur Gründerinnen'), T('nur Gründerinnen')],
-    ['quota', n(d => d.focus === 'Gründerinnen-Quote'), T('mit belegter Quote ab 30 %')],
-    ['preseed', n(d => d.stages.includes('Pre-Seed')), T('ab Pre-Seed')],
-    ['email', n(d => d.email), T('mit E-Mail-Kontakt')]
+  const big = [
+    ['all', T('Insgesamt'), vcs.length, T('Fonds, Angel-Netzwerke und Programme im Radar, jeder Eintrag öffentlich belegt.'), T('Alle anzeigen')],
+    ['exclusive', T('Davon'), n(d => d.focus === 'Nur Gründerinnen'), T('investieren nur, wenn mindestens eine Frau im Gründungsteam ist.'), T('Anzeigen')],
+    ['quota', T('Davon'), n(d => d.focus === 'Gründerinnen-Quote'), T('haben eine öffentlich belegte Gründerinnen-Quote von mindestens 30 %.'), T('Anzeigen')]
+  ];
+  const more = [
+    ['stat', 'preseed', T('Ab Pre-Seed'), n(d => d.stages.includes('Pre-Seed'))],
+    ['stat', 'email', T('Mit E-Mail-Kontakt'), n(d => d.email)]
   ];
   const regions = [['Deutschland', T('Deutschland')], ['Europa', T('Europa (ohne DE)')], ['Nordamerika', T('Nordamerika')],
     ['Afrika', T('Afrika')], ['Asien-Pazifik', T('Asien-Pazifik')], ['Weltweit', T('Weltweit')]]
-    .map(([r, label]) => [r, label, n(d => d.region === r)]).filter(x => x[2] > 0);
-  return '<div class="stats">' + tiles.map(([k, num, label]) =>
-    '<button type="button" class="stat" data-action="stat" data-arg="' + k + '"><span class="stat-num">' + num + '</span>' +
-    '<span class="label">' + RV.esc(label) + '</span></button>').join('') + '</div>' +
-    '<p class="stats-regions"><span class="label">' + RV.esc(T('Nach Region')) + '</span> ' + regions.map(([r, label, c]) =>
-      '<button type="button" class="stats-region" data-action="setRegion" data-arg="' + r + '">' + RV.esc(label) + ' <span class="font-mono">' + c + '</span></button>').join(' ') + '</p>';
+    .map(([r, label]) => ['setRegion', r, label, n(d => d.region === r)]).filter(x => x[3] > 0);
+  const chips = list => list.map(([action, arg, label, c]) =>
+    '<button type="button" class="stats-chip" data-action="' + action + '" data-arg="' + arg + '">' + RV.esc(label) + ' <span class="font-mono">' + c + '</span></button>').join(' ');
+  return '<div class="stats">' + big.map(([k, pre, num, text, go]) =>
+    '<button type="button" class="stat" data-action="stat" data-arg="' + k + '"><span class="label stat-pre">' + RV.esc(pre) + '</span><span class="stat-num">' + num + '</span>' +
+    '<span class="stat-text">' + RV.esc(text) + '</span><span class="stat-go">' + RV.esc(go) + ' <span aria-hidden="true">→</span></span></button>').join('') + '</div>' +
+    '<div class="stats-more"><p><span class="label">' + RV.esc(T('Außerdem')) + '</span> ' + chips(more) + '</p>' +
+    '<p><span class="label">' + RV.esc(T('Nach Region')) + '</span> ' + chips(regions) + '</p></div>';
 }
 
 // Inhalte der prerender-Bereiche, in der gerade eingestellten Sprache (RV.setLang)
