@@ -6,7 +6,7 @@
 
 [Live ansehen](https://gruenderinnen-radar.de/)
 
-![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-34-111111)
+![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-35-111111)
 ![Cookies](https://img.shields.io/badge/Cookies-keine-111111)
 ![Tracking](https://img.shields.io/badge/Tracking-keins-111111)
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-e2231a)
@@ -150,7 +150,7 @@ npm run build
 1. **Neue Texte übersetzen** (`scripts/translate.js`, siehe [Englische Fassung](#englische-fassung)). Ohne neue Texte passiert hier nichts.
 2. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag. Außerdem warnt die Prüfung (ohne abzubrechen), wenn `index.html` komprimiert größer als 60 KB wird.
 3. **CSS bauen** (Tailwind) nach `assets/app.css`.
-4. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html`, zählt die Kennzahlen für „Der Radar in Zahlen“ auf der Startseite (jede Kachel ist zugleich ein Filter) und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html` und das Änderungsdatum in `sitemap.xml`, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+4. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html`, zählt die Kennzahlen für „Der Radar in Zahlen“ auf der Startseite (jede Kachel ist zugleich ein Filter) und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html` das Änderungsdatum in `sitemap.xml` und die Anzahl im Badge oben in dieser README, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
 5. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).

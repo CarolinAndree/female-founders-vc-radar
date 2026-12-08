@@ -185,6 +185,11 @@ const sitemapFile = path.join(root, 'sitemap.xml');
 fs.writeFileSync(sitemapFile, fs.readFileSync(sitemapFile, 'utf8').replace(/<lastmod>[^<]*<\/lastmod>/g, '<lastmod>' + lastmod + '</lastmod>'));
 console.log('Sitemap-Datum: ' + lastmod);
 
+// Anzahl im GitHub-Badge der README aus den Daten
+const readmeFile = path.join(root, 'README.md');
+fs.writeFileSync(readmeFile, fs.readFileSync(readmeFile, 'utf8').replace(/(badge\/Fonds_%26_Programme-)\d+/, '$1' + vcs.length));
+console.log('README-Badge: ' + vcs.length);
+
 // Versionsnummer ?v= = Fingerabdruck des Dateiinhalts: ändert sich nur, wenn sich die Datei ändert.
 // So laden Browser nach einer Änderung die neue Fassung statt einer zwischengespeicherten.
 // Muss nach dem CSS-Build laufen (siehe package.json), damit app.css schon fertig ist.
