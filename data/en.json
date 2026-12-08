@@ -55,13 +55,13 @@
     "en": "$60 million (2024)",
     "deepl": "$60 million (2024)"
   },
+  "£ 15 Mio. Zielgröße, £ 7,5 Mio. First Close (2026)": {
+    "en": "£15 million target, £7.5 million first close (2026)",
+    "deepl": "£15 million target, £7.5 million first close (2026)"
+  },
   "£ 250k bis 1 Mio.": {
     "en": "£250k to 1 million",
     "deepl": "£250k to 1 million"
-  },
-  "£ 7,5 Mio. First Close (2026)": {
-    "en": "£7.5 million first close (2026)",
-    "deepl": "£7.5 million first close (2026)"
   },
   "€ 0,5 bis 3 Mio. Erstinvestment, bis zu € 8 Mio. insgesamt": {
     "en": "€0.5 to 3 million initial investment, up to €8 million in total",
@@ -583,9 +583,9 @@
     "en": "A non-profit organisation based in Berlin (since 2020). Current programmes and deadlines can be found on the website.",
     "deepl": "A non-profit organisation based in Berlin (since 2020). Current programmes and deadlines can be found on the website."
   },
-  "Gemeinsamer Fonds von Arāya Ventures und Sie Ventures (Accelerator für Gründerinnen, >250 Gründerinnen unterstützt). Bis zu 40 Investments in 4 Jahren.": {
-    "en": "A joint fund by Arāya Ventures and Sie Ventures (an accelerator for female founders, having supported over 250 female founders). Up to 40 investments over 4 years.",
-    "deepl": "A joint fund by Arāya Ventures and Sie Ventures (an accelerator for female founders, having supported over 250 female founders). Up to 40 investments over 4 years."
+  "Gemeinsamer Fonds von Arāya Ventures und Sie Ventures (Accelerator für Gründerinnen, >250 Gründerinnen unterstützt). S/EIS-Fonds: Anleger:innen in Großbritannien bekommen Steuervorteile. Bis zu 40 Investments in 4 Jahren.": {
+    "en": "Joint fund of Arāya Ventures and Sie Ventures (an accelerator for female founders that has supported more than 250 female founders). S/EIS fund: investors in the UK receive tax relief. Up to 40 investments over 4 years.",
+    "deepl": "Joint fund by Arāya Ventures and Sie Ventures (an accelerator for female founders, having supported over 250 female founders). S/EIS fund: Investors in the United Kingdom benefit from tax incentives. Up to 40 investments over 4 years."
   },
   "Gemischt": {
     "en": "Mixed",

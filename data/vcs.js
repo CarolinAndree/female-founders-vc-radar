@@ -161,21 +161,21 @@ window.VC_DATA = [
   {
     id: "araya-sie",
     name: "Arāya Sie Fund",
-    website: "https://www.sie.ventures/",
-    contactUrl: "",
+    website: "https://www.sie.ventures/araya-sie-fund",
+    contactUrl: "https://www.sie.ventures/pitch-for-investment",
     region: "Europa", country: "Großbritannien", city: "London",
     type: "VC-Fonds", focus: "Nur Gründerinnen",
     criterion: "Female-founded Startups, ca. 70 % UK / 30 % restliches Europa",
     stages: ["Pre-Seed", "Seed"],
     ticket: "",
     sectors: ["KI", "Deep Tech", "Fintech", "Gesundheit", "Klima & Energie"],
-    fundSize: "£ 7,5 Mio. First Close (2026)",
+    fundSize: "£ 15 Mio. Zielgröße, £ 7,5 Mio. First Close (2026)",
     email: "",
     people: [
-      { name: "Rupa Popat", role: "Founder, Arāya Ventures" },
-      { name: "Triin Linamagi", role: "Founder, Sie Ventures" }
+      { name: "Rupa Popat", role: "Founder & Managing Partner, Arāya Ventures" },
+      { name: "Triin Linamagi", role: "Managing Partner, Arāya Sie; Founder & CEO, Sie Ventures" }
     ],
-    description: "Gemeinsamer Fonds von Arāya Ventures und Sie Ventures (Accelerator für Gründerinnen, >250 Gründerinnen unterstützt). Bis zu 40 Investments in 4 Jahren."
+    description: "Gemeinsamer Fonds von Arāya Ventures und Sie Ventures (Accelerator für Gründerinnen, >250 Gründerinnen unterstützt). S/EIS-Fonds: Anleger:innen in Großbritannien bekommen Steuervorteile. Bis zu 40 Investments in 4 Jahren."
   },
   {
     id: "sie-ventures",
