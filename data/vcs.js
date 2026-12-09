@@ -264,6 +264,26 @@ window.VC_DATA = [
     description: "Mission: den Gender Funding Gap schließen. Pitch über „Pitch Us“ auf der Website."
   },
   {
+    id: "sistafund",
+    name: "SISTAFUND",
+    website: "https://sistafund.com/",
+    contactUrl: "",
+    region: "Europa", country: "Frankreich", city: "Paris",
+    type: "VC-Fonds", focus: "Nur Gründerinnen",
+    criterion: "Gründerinnen und gemischte Gründungsteams in Europa, laut Fonds mindestens 30 % Mitgründerinnen in jeder Portfolio-Firma",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "€ 1 Mio. bis 3 Mio.",
+    sectors: ["Deep Tech", "KI", "Klima & Energie", "Gesundheit", "Software & Plattformen"],
+    fundSize: "€ 70 Mio.",
+    email: "contact@sistafund.com",
+    people: [
+      { name: "Tatiana Jama", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/tatianajama/" },
+      { name: "Marie Geneste", role: "Partner" },
+      { name: "Natacha Brami", role: "Principal" }
+    ],
+    description: "Pan-europäischer Fonds aus Paris, gegründet von der Unternehmerin Tatiana Jama, entstanden aus der Initiative Sista gegen die Finanzierungslücke bei Gründerinnen. Investiert in Raumfahrt, KI, Energie, Gesundheit und Industrie. Alle 16 Portfolio-Firmen haben mindestens eine Gründerin (eigene Zählung, Stand Dezember 2026), darunter The Exploration Company."
+  },
+  {
     id: "impact-shakers",
     name: "Impact Shakers Ventures",
     website: "https://www.impactshakers.com/",

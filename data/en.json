@@ -115,6 +115,10 @@
     "en": "€0.5 to 3 million initial investment, up to €8 million in total",
     "deepl": "€0.5 to 3 million initial investment, up to €8 million in total"
   },
+  "€ 1 Mio. bis 3 Mio.": {
+    "en": "€1 million to €3 million",
+    "deepl": "€1 million to €3 million"
+  },
   "€ 100 Mio. (2022)": {
     "en": "€100 million (2022)",
     "deepl": "€100 million (2022)"
@@ -138,6 +142,10 @@
   "€ 50k bis 5 Mio.": {
     "en": "€50k to 5 million",
     "deepl": "€50k to 5 million"
+  },
+  "€ 70 Mio.": {
+    "en": "€70 million",
+    "deepl": "€70 million"
   },
   "€ 75.000 Zuschuss (equity-free)": {
     "en": "€75,000 grant (equity-free)",
@@ -671,6 +679,10 @@
     "en": "Female founders receive less funding, not because their companies are any worse.",
     "deepl": "Female founders receive less funding, not because their companies are any worse."
   },
+  "Gründerinnen und gemischte Gründungsteams in Europa, laut Fonds mindestens 30 % Mitgründerinnen in jeder Portfolio-Firma": {
+    "en": "Female founders and mixed-gender founding teams in Europe; according to the fund, at least 30% of co-founders in each portfolio company are women",
+    "deepl": "Female founders and mixed-gender founding teams in Europe; according to the fund, at least 30% of co-founders in each portfolio company are women"
+  },
   "Gründerinnen-Quote": {
     "en": "Female founder share",
     "deepl": "female founder share"
@@ -1022,6 +1034,10 @@
   "Ort": {
     "en": "Location",
     "deepl": "Place"
+  },
+  "Pan-europäischer Fonds aus Paris, gegründet von der Unternehmerin Tatiana Jama, entstanden aus der Initiative Sista gegen die Finanzierungslücke bei Gründerinnen. Investiert in Raumfahrt, KI, Energie, Gesundheit und Industrie. Alle 16 Portfolio-Firmen haben mindestens eine Gründerin (eigene Zählung, Stand Dezember 2026), darunter The Exploration Company.": {
+    "en": "A pan-European fund based in Paris, founded by entrepreneur Tatiana Jama, which emerged from the Sista initiative to tackle the funding gap faced by female founders. It invests in space, AI, energy, healthcare and industry. All 16 portfolio companies have at least one female founder (our own count, as of December 2026), including The Exploration Company.",
+    "deepl": "A pan-European fund based in Paris, founded by entrepreneur Tatiana Jama, which emerged from the Sista initiative to tackle the funding gap faced by female founders. It invests in space, AI, energy, healthcare and industry. All 16 portfolio companies have at least one female founder (our own count, as of December 2026), including The Exploration Company."
   },
   "Pflege": {
     "en": "Upkeep",
