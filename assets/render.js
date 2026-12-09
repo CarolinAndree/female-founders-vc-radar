@@ -60,7 +60,7 @@
   const row = (id, open, name, sub, cells, detail) =>
     '<tr id="' + esc(id) + '" data-toggle="' + esc(id) + '" class="entry' + (open ? ' open' : '') + '">' +
       '<td class="cell cell-name"><button type="button" class="toggle-btn" aria-expanded="' + open + '" aria-controls="d-' + esc(id) + '">' + esc(name) + '</button>' +
-        '<div class="mt-1 text-xs text-ink/55">' + sub + '</div></td>' +
+        '<div class="mt-1 text-xs text-ink/65">' + sub + '</div></td>' +
       cells.map(c => '<td class="cell ' + c.as + (c.cls ? ' ' + c.cls : '') + '">' + c.html + '</td>').join('') +
       '<td class="cell-toggle"><span class="toggle-sign" aria-hidden="true"></span></td></tr>' +
     '<tr id="d-' + esc(id) + '" class="entry-detail"' + (open ? '' : ' hidden') + '><td colspan="' + (cells.length + 2) + '">' + detail() + '</td></tr>';
@@ -130,7 +130,7 @@
   const vcRow = (d, open) => row(d.id, open, d.name, esc(place(d) || T(d.region)) + ' · ' + esc(T(d.type)), [
     { as: 'cell-meta', html: focusTag(d) },
     { as: 'cell-meta', html: stageText(d) },
-    { as: 'cell-wide', html: esc(T(d.ticket)) || '<span class="text-ink/35">' + esc(T('nicht veröffentlicht')) + '</span>', cls: 'max-w-[200px] text-xs' },
+    { as: 'cell-wide', html: esc(T(d.ticket)) || '<span class="text-ink/65">' + esc(T('nicht veröffentlicht')) + '</span>', cls: 'max-w-[200px] text-xs' },
     { as: 'cell-contact', html: vcContact(d) }
   ], () => vcDetails(d));
 

@@ -194,7 +194,7 @@ console.log('README-Badge: ' + vcs.length);
 // So laden Browser nach einer Änderung die neue Fassung statt einer zwischengespeicherten.
 // Muss nach dem CSS-Build laufen (siehe package.json), damit app.css schon fertig ist.
 const hashOf = file => crypto.createHash('sha256').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 10);
-for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html', ...I.PAGES.map(f => 'en/' + I.enName(f))]) {
+for (const file of ['index.html', 'expertinnen.html', 'ueber.html', 'impressum.html', 'datenschutz.html', '404.html', ...I.PAGES.map(f => 'en/' + I.enName(f))]) {
   const p = path.join(root, file);
   const html = fs.readFileSync(p, 'utf8');
   const next = html.replace(/="([\w./-]+)\?v=[\w]*"/g, (m, asset) => '="' + asset + '?v=' + hashOf(asset.replace(/^\//, '')) + '"');

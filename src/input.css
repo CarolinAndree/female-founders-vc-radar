@@ -35,7 +35,7 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
 
 @layer components {
   /* Monospace-Label: klein, Versalien, gesperrt */
-  .label { @apply font-mono text-[11px] uppercase tracking-[0.12em] text-ink/55; }
+  .label { @apply font-mono text-[11px] uppercase tracking-[0.12em] text-ink/65; }
   .ico { @apply inline-block h-[0.8em] w-[0.8em] shrink-0 align-[-0.05em]; }
   /* Rechteckiger Textknopf mit 1px-Rahmen */
   .btn { @apply inline-flex items-center gap-1.5 whitespace-nowrap border border-ink px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] hover:bg-ink hover:text-paper; }
@@ -77,7 +77,7 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .faq-label { @apply col-span-12 lg:sticky lg:top-8 lg:col-span-3 lg:self-start; }
   .faq-body { @apply col-span-12 lg:col-span-9; }
   .faq-intro { @apply max-w-3xl text-2xl font-medium leading-snug tracking-tight sm:text-3xl; text-wrap: pretty; }
-  .faq-source { @apply mt-4 text-xs text-ink/55; }
+  .faq-source { @apply mt-4 text-xs text-ink/65; }
   .faq { @apply mt-10 border-y border-ink sm:mt-14; }
   .faq-item { @apply border-t border-ink first:border-t-0; }
   .faq-sum { @apply flex cursor-pointer list-none items-baseline justify-between gap-6 py-5 hover:text-accent; }
@@ -179,7 +179,7 @@ html.dark .ab-dark { --ink: 14 14 14; --paper: 236 235 230; --accent: 226 35 26;
 /* Impressum & Datenschutz */
 .box { border-top: 1px solid rgb(var(--ink)); padding: 1.25rem 0 2rem; display: grid; gap: .5rem 2rem; }
 @media (min-width: 768px) { .box { grid-template-columns: 14rem 1fr; } }
-.box h2 { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: rgb(var(--ink) / .55); padding-top: .2rem; }
+.box h2 { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: rgb(var(--ink) / .65); padding-top: .2rem; }
 .box > :not(h2) { grid-column: 2; }
 @media (max-width: 767px) { .box > :not(h2) { grid-column: 1; } }
 .box p + p, .box ul + p, .box p + ul { margin-top: .6rem; }

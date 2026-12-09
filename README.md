@@ -90,6 +90,8 @@ Regeln für Einträge:
 - **Branchen:** nur aus der festen Liste `SECTORS` oben in `data/vcs.js`, wichtigste zuerst.
 - **Neue feste Werte** (Branche, Land, Stadt, Rolle) brauchen eine englische Entsprechung in [`data/glossary.js`](data/glossary.js). `npm run check` meldet, was fehlt.
 
+Geplant: **Aktivität pro Eintrag belegen.** Die 18-Monate-Regel ist bisher nicht in den Daten festgehalten. Vorgesehen sind zwei neue Felder je Eintrag: Datum des letzten Belegs (Neuinvestition oder offene Ausschreibung) und der Link dazu. `npm run check` soll dann warnen, sobald ein Beleg älter als 18 Monate ist, damit der Eintrag geprüft und gegebenenfalls entfernt wird. Dafür müssen alle Einträge einmal nachrecherchiert werden.
+
 ## Englische Fassung
 
 Unter [`/en/`](https://gruenderinnen-radar.de/en/) gibt es Startseite, Expertinnen und Über auf Englisch (britisch). Impressum und Datenschutz gibt es nur auf Deutsch.
@@ -112,6 +114,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── ueber.html          Über den Radar (Warum, Kategorien, Methode, Kontakt)
 ├── impressum.html      Impressum
 ├── datenschutz.html    Datenschutzerklärung
+├── 404.html            Seite für unbekannte Adressen (zeigt GitHub Pages automatisch)
 ├── robots.txt          Hinweis für Suchmaschinen
 ├── sitemap.xml         Seitenliste für Google & Bing (Datum setzt der Build aus LAST_UPDATED)
 ├── data/vcs.js         Alle Fonds & Programme (hier pflegen)
