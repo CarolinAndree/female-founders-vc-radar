@@ -34,7 +34,10 @@ window.VC_DATA = [
     sectors: ["Branchenoffen"],
     fundSize: "Fund II: € 33,3 Mio. (EIF als Anker-LP)",
     email: "partners@auxxo.de",
-    people: [{ name: "Bettine Schmitz", role: "Co-Founder & General Partner" }],
+    people: [
+      { name: "Bettine Schmitz", role: "Co-Founder & General Partner", linkedin: "https://www.linkedin.com/in/bettineschmitz/" },
+      { name: "Dr. Gesa Miczaika", role: "General Partner", linkedin: "https://www.linkedin.com/in/dr-gesa-miczaika-56b5891/" }
+    ],
     description: "Erster gender-fokussierter VC Deutschlands (2019). Investiert in female-(co-)founded Startups in ganz Europa, sektor-agnostisch."
   },
   {
@@ -153,8 +156,8 @@ window.VC_DATA = [
     email: "hello@unconventional.vc",
     people: [
       { name: "Thea Messel", role: "General Partner", linkedin: "https://dk.linkedin.com/in/theamessel" },
-      { name: "Nora Bavey", role: "General Partner" },
-      { name: "Alexis Horowitz-Burdick", role: "General Partner" }
+      { name: "Nora Bavey", role: "General Partner", linkedin: "https://www.linkedin.com/in/nora-bavey-71714228/" },
+      { name: "Alexis Horowitz-Burdick", role: "General Partner", linkedin: "https://www.linkedin.com/in/alexis-horowitz-burdick-26a3b44/" }
     ],
     description: "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa, offen für alle Branchen, bevorzugt Klima, Gesundheit und FemTech, Bildung und finanzielle Teilhabe."
   },
@@ -193,8 +196,8 @@ window.VC_DATA = [
     fundSize: "£ 15 Mio. Zielgröße, £ 7,5 Mio. First Close (2026)",
     email: "",
     people: [
-      { name: "Rupa Popat", role: "Founder & Managing Partner, Arāya Ventures" },
-      { name: "Triin Linamagi", role: "Managing Partner, Arāya Sie; Founder & CEO, Sie Ventures" }
+      { name: "Rupa Popat", role: "Founder & Managing Partner, Arāya Ventures", linkedin: "https://www.linkedin.com/in/rupapopat/" },
+      { name: "Triin Linamagi", role: "Managing Partner, Arāya Sie; Founder & CEO, Sie Ventures", linkedin: "https://www.linkedin.com/in/triinlinamagi/" }
     ],
     description: "Gemeinsamer Fonds von Arāya Ventures und Sie Ventures (Accelerator für Gründerinnen, >250 Gründerinnen unterstützt). S/EIS-Fonds: Anleger:innen in Großbritannien bekommen Steuervorteile. Bis zu 40 Investments in 4 Jahren."
   },
@@ -211,7 +214,7 @@ window.VC_DATA = [
     sectors: ["Branchenoffen", "FemTech & Frauengesundheit"],
     fundSize: "",
     email: "",
-    people: [{ name: "Triin Linamagi", role: "Founder" }],
+    people: [{ name: "Triin Linamagi", role: "Founder", linkedin: "https://www.linkedin.com/in/triinlinamagi/" }],
     description: "Accelerator-Programme, Angel-Syndikat und FemTech-Report. Guter Einstieg, um in den Arāya Sie Fund zu kommen."
   },
   {
