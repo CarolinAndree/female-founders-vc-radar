@@ -603,6 +603,10 @@
     "en": "Women still do the bulk of care work. If starting a family and setting up a business coincide, it becomes more difficult to launch a capital-intensive start-up.",
     "deepl": "Women still do the bulk of care work. If starting a family and setting up a business coincide, it becomes more difficult to launch a capital-intensive start-up."
   },
+  "Frühphasen-Fonds aus Amsterdam, gegründet von Janneke Niessen und Eva de Mol. Investiert in Teams, die mit KI und Technologie echte Probleme lösen, etwa in Klima und Arbeitswelt. Pitch über das Kontaktformular auf der Website.": {
+    "en": "An early-stage fund based in Amsterdam, founded by Janneke Niessen and Eva de Mol. It invests in teams that use AI and technology to solve real-world problems, such as those relating to the climate and the world of work. Submit a pitch via the contact form on the website.",
+    "deepl": "An early-stage fund based in Amsterdam, founded by Janneke Niessen and Eva de Mol. It invests in teams that use AI and technology to solve real-world problems, such as those relating to the climate and the world of work. Submit a pitch via the contact form on the website."
+  },
   "Frühphasen-Startups von Gründer:innen außerhalb der klassischen VC-Netzwerke, in Europa": {
     "en": "Early-stage start-ups whose founders are outside the traditional VC networks, in Europe",
     "deepl": "Early-stage start-ups founded by founders outside the traditional VC networks, in Europe"
@@ -622,6 +626,10 @@
   "Fund II: € 33,3 Mio. (EIF als Anker-LP)": {
     "en": "Fund II: €33.3 million (EIF as anchor LP)",
     "deepl": "Fund II: €33.3 million (EIF as lead investor)"
+  },
+  "Fund II: Ziel € 50 Mio.": {
+    "en": "Fund II: Target €50 million",
+    "deepl": "Fund II: Target €50 million"
   },
   "Fund II: Ziel € 80 Mio., zweites Closing im April 2026": {
     "en": "Fund II: Target €80 million, second closing in April 2026",
@@ -955,6 +963,10 @@
     "en": "At least 43% of the portfolio companies have at least one female founder (7 out of 16, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 43% of the portfolio companies have at least one female founder (7 out of 16, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
+  "Mindestens 45 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 31, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 45% of the portfolio companies have at least one female founder (14 out of 31, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 45% of the portfolio companies have at least one female founder (14 out of 31, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
   "Mindestens 70 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 20, Portfolio-Seite plus 5 neuere Investments, Stand Dezember 2026)": {
     "en": "At least 70% of the portfolio companies have at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)",
     "deepl": "At least 70% of the portfolio companies are with at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)"
@@ -1058,6 +1070,10 @@
   "Pitch über „Pitch Us“ auf der Website (E-Mail ist für LPs gedacht).": {
     "en": "Submit a pitch via ‘Pitch Us’ on the website (the email address is for LPs).",
     "deepl": "Submit a pitch via ‘Pitch Us’ on the website (the email address is for LPs)."
+  },
+  "Pre-Seed und Seed in Applied AI, Deep Tech, Physical AI und Firmen mit positivem Nutzen für Menschen und Umwelt": {
+    "en": "Pre-seed and seed funding in applied AI, deep tech, physical AI and companies that have a positive impact on people and the environment",
+    "deepl": "Pre-seed and seed funding in applied AI, deep tech, physical AI and companies that have a positive impact on people and the environment"
   },
   "Programm": {
     "en": "Programme",

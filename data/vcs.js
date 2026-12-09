@@ -284,6 +284,26 @@ window.VC_DATA = [
     description: "Pan-europäischer Fonds aus Paris, gegründet von der Unternehmerin Tatiana Jama, entstanden aus der Initiative Sista gegen die Finanzierungslücke bei Gründerinnen. Investiert in Raumfahrt, KI, Energie, Gesundheit und Industrie. Alle 16 Portfolio-Firmen haben mindestens eine Gründerin (eigene Zählung, Stand Dezember 2026), darunter The Exploration Company."
   },
   {
+    id: "capitalt",
+    name: "CapitalT",
+    website: "https://www.capitaltvc.com/",
+    contactUrl: "https://www.capitaltvc.com/contact",
+    region: "Europa", country: "Niederlande", city: "Amsterdam",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Pre-Seed und Seed in Applied AI, Deep Tech, Physical AI und Firmen mit positivem Nutzen für Menschen und Umwelt",
+    quota: "Mindestens 45 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 31, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "",
+    sectors: ["KI", "Deep Tech", "Klima & Energie", "Software & Plattformen"],
+    fundSize: "Fund II: Ziel € 50 Mio.",
+    email: "",
+    people: [
+      { name: "Janneke Niessen", role: "Co-Founder" },
+      { name: "Eva de Mol", role: "Founding Partner" }
+    ],
+    description: "Frühphasen-Fonds aus Amsterdam, gegründet von Janneke Niessen und Eva de Mol. Investiert in Teams, die mit KI und Technologie echte Probleme lösen, etwa in Klima und Arbeitswelt. Pitch über das Kontaktformular auf der Website."
+  },
+  {
     id: "impact-shakers",
     name: "Impact Shakers Ventures",
     website: "https://www.impactshakers.com/",
