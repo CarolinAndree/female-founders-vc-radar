@@ -17,7 +17,7 @@
 // Feste Branchenliste. Die englischen Namen kommen später aus dem Glossar.
 window.SECTORS = ["Branchenoffen", "Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Fintech", "Wirtschaftliche Teilhabe", "KI", "Deep Tech", "Software & Plattformen", "Consumer & Commerce", "Food & Landwirtschaft", "Industrie & Materialien", "Logistik & Lieferketten", "Biotechnologie", "Natur & Biodiversität", "Bildung", "Arbeit, Care & Familie", "Medien"];
 
-window.LAST_UPDATED = "2026-12-08";
+window.LAST_UPDATED = "2026-12-09";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -157,6 +157,27 @@ window.VC_DATA = [
       { name: "Alexis Horowitz-Burdick", role: "General Partner" }
     ],
     description: "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa, offen für alle Branchen, bevorzugt Klima, Gesundheit und FemTech, Bildung und finanzielle Teilhabe."
+  },
+  {
+    id: "backingminds",
+    name: "BackingMinds",
+    website: "https://www.backingminds.com/",
+    contactUrl: "https://www.backingminds.com/pitchus",
+    region: "Europa", country: "Schweden", city: "Stockholm",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Frühphasen-Startups von Gründer:innen außerhalb der klassischen VC-Netzwerke, in Europa",
+    quota: "Mindestens 36 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 19, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). BackingMinds selbst nennt rund 43 % Frauen unter allen unterstützten Gründer:innen (eigene Website, 2026).",
+    stages: ["Seed"],
+    ticket: "",
+    sectors: ["Klima & Energie", "KI", "Industrie & Materialien", "Bildung", "Gesundheit"],
+    fundSize: "€ 100 Mio. verwaltetes Vermögen; Fonds III über € 50 Mio. First Close (2026)",
+    email: "hey@backingminds.com",
+    people: [
+      { name: "Susanne Najafi", role: "Founding Partner" },
+      { name: "Sara Wimmercranz", role: "Founding Partner" },
+      { name: "Lisen Oliw", role: "Investment Partner" }
+    ],
+    description: "2016 von Sara Wimmercranz und Susanne Najafi gegründet, nach eigener Aussage Europas erster von Frauen gegründeter VC-Fonds. Investiert früh in Gründer:innen, die in klassischen Netzwerken übersehen werden, mit Fokus auf Klima und Resilienz, KI und digitale Souveränität sowie menschliches Potenzial wie Arbeit, Bildung und Gesundheit."
   },
   {
     id: "araya-sie",
