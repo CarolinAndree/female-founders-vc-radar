@@ -307,17 +307,21 @@ window.VC_DATA = [
     id: "impact-shakers",
     name: "Impact Shakers Ventures",
     website: "https://www.impactshakers.com/",
-    contactUrl: "",
+    contactUrl: "https://impactshakers.org/accelerators/02cfbbf4-f349-4f73-a95b-75151e0717f7/programs/c3c17a29-f4fc-4c04-90ff-287023578d93",
     region: "Europa", country: "Belgien", city: "Brüssel",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
-    criterion: "Impact-Startups mit diversen Gründungsteams",
+    criterion: "Impact-Startups mit diversen Gründungsteams in Europa inkl. UK, in Climate Tech, Inclusion Tech und Impact Infrastructure; 8 Startups pro Jahr",
     quota: "Mindestens 36 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 22, eigene Zählung, Stand Dezember 2026)",
-    stages: ["Pre-Seed", "Seed"],
-    ticket: "ca. € 250k (Angabe der Gründer:innen), Follow-on möglich",
+    stages: ["Pre-Seed"],
+    ticket: "€ 250k in Kapital und Unterstützung, Follow-on bis € 1,5 Mio.",
     sectors: ["Klima & Energie", "Wirtschaftliche Teilhabe"],
     fundSize: "€ 20 Mio.",
     email: "hello@impactshakers.com",
-    people: [],
+    people: [
+      { name: "Yonca Braeckman", role: "Founder & CEO", linkedin: "https://www.linkedin.com/in/yonca-braeckman/" },
+      { name: "Alina Klarner", role: "Founding Partner", linkedin: "https://www.linkedin.com/in/alinaklarner/" },
+      { name: "Diana Pati", role: "Co-Founder & COO", linkedin: "https://www.linkedin.com/in/dianapati/" }
+    ],
     description: "Ökosystem aus Programmen, Angel-Netzwerk und Fonds. Über „Get on the Radar“ auf der Website bewerben."
   },
 

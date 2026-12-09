@@ -131,6 +131,10 @@
     "en": "€20 million",
     "deepl": "€20 million"
   },
+  "€ 250k in Kapital und Unterstützung, Follow-on bis € 1,5 Mio.": {
+    "en": "€250k in capital and support, with follow-on funding of up to €1.5 million",
+    "deepl": "€250k in capital and support, with follow-on funding of up to €1.5 million"
+  },
   "€ 28 Mio. (überzeichnet, 2025)": {
     "en": "€28 million (oversubscribed, 2025)",
     "deepl": "€28 million (oversubscribed, 2025)"
@@ -370,10 +374,6 @@
   "Business Angels, die einzeln oder gemeinsam investieren": {
     "en": "Business angels who invest individually or collectively",
     "deepl": "Business angels who invest individually or collectively"
-  },
-  "ca. € 250k (Angabe der Gründer:innen), Follow-on möglich": {
-    "en": "approx. €250k (as stated by the founders), follow-on funding possible",
-    "deepl": "approx. €250k (as stated by the founders), follow-on funding possible"
   },
   "ca. 88&nbsp;%": {
     "en": "approx. 88%",
@@ -727,9 +727,9 @@
     "en": "Under construction",
     "deepl": "Under construction"
   },
-  "Impact-Startups mit diversen Gründungsteams": {
-    "en": "Impact start-ups with diverse founding teams",
-    "deepl": "Impact start-ups with diverse founding teams"
+  "Impact-Startups mit diversen Gründungsteams in Europa inkl. UK, in Climate Tech, Inclusion Tech und Impact Infrastructure; 8 Startups pro Jahr": {
+    "en": "Impact start-ups with diverse founding teams across Europe, including the UK, in the fields of climate tech, inclusion tech and impact infrastructure; 8 start-ups per year",
+    "deepl": "Impact start-ups with diverse founding teams across Europe, including the UK, in the fields of climate tech, inclusion tech and impact infrastructure; 8 start-ups per year"
   },
   "Impact-Startups mit Frontier-Technologie in Europa, die ganze Systeme verändern": {
     "en": "Impact start-ups in Europe using frontier technology that are transforming entire systems",
