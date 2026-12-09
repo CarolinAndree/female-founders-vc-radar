@@ -73,7 +73,7 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .stats-more .label { @apply w-28 shrink-0; }
   .stats-chip { @apply px-1 underline-offset-4 hover:text-accent hover:underline; }
   /* Fragen & Antworten auf der Startseite: zum Aufklappen, getrennt durch feine Linien */
-  .faq-section { @apply grid grid-cols-12 gap-x-8 gap-y-6 border-t border-ink py-14 sm:py-20; }
+  .faq-section { @apply grid grid-cols-12 gap-x-8 gap-y-6 py-14 sm:py-20; }
   .faq-label { @apply col-span-12 lg:sticky lg:top-8 lg:col-span-3 lg:self-start; }
   .faq-body { @apply col-span-12 lg:col-span-9; }
   .faq-intro { @apply max-w-3xl text-2xl font-medium leading-snug tracking-tight sm:text-3xl; text-wrap: pretty; }
@@ -150,12 +150,14 @@ select.field option { background: rgb(var(--paper)); color: rgb(var(--ink)); }
 /* Über-Seite: dunkle Abschnitte tauschen Papier und Tinte (im Dunkelmodus umgekehrt), alles darin passt sich an */
 .ab-dark { --ink: 247 246 242; --paper: 17 17 17; --accent: 255 69 58; }
 html.dark .ab-dark { --ink: 14 14 14; --paper: 236 235 230; --accent: 226 35 26; }
+/* Startseite: invertierte Bänder wie auf der Über-Seite, Hintergrund über die volle Fensterbreite ohne Querscrollen */
+.band { background: rgb(var(--paper)); color: rgb(var(--ink)); box-shadow: 0 0 0 100vmax rgb(var(--paper)); clip-path: inset(0 -100vmax); }
 .ab-sum::-webkit-details-marker { display: none; }
 .ab-ico::before { content: "+"; }
 .ab-item[open] .ab-ico::before { content: "\2212"; }
 .ab-sum:hover .ab-q { color: rgb(var(--accent)); }
-/* Lese-Fortschritt oben */
-.ab-progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 50; pointer-events: none; }
+/* Lese-Fortschritt oben. Ausgeschrieben statt „inset“ (kennen ältere iPhones nicht) und auf eigener Ebene, damit Safari den Balken beim Scrollen nicht mitzieht */
+.ab-progress { position: fixed; top: 0; left: 0; right: 0; width: 100%; height: 3px; z-index: 50; pointer-events: none; transform: translateZ(0); -webkit-transform: translateZ(0); }
 .ab-progress span { display: block; height: 100%; background: rgb(var(--accent)); transform: scaleX(0); transform-origin: left; }
 /* Einblenden beim Scrollen (nur mit JavaScript und ohne „Bewegung reduzieren“) */
 @media (prefers-reduced-motion: no-preference) {

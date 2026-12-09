@@ -95,5 +95,15 @@
     update();
   }
 
+  // Einblenden beim Scrollen (.reveal), auf Startseite und Über-Seite. Bei „Bewegung reduzieren“ sofort sichtbar.
+  const reveals = document.querySelectorAll('.reveal');
+  if (reveals.length) {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) reveals.forEach(el => el.classList.add('is-in'));
+    else { const rio = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); rio.unobserve(e.target); }
+      }), { rootMargin: '0px 0px -10% 0px' });
+      reveals.forEach(el => rio.observe(el)); }
+  }
+
   window.RC = { $, fillSelect, chipsHtml, nextSort, markSort, toggleEntry, openFromHash, actions, onClick: null };
 })();
