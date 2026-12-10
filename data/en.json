@@ -195,6 +195,10 @@
     "en": "06 By",
     "deepl": "06 From"
   },
+  "100 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 6, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026). In der Presse ist von 7 Beteiligungen die Rede, auf der Website stehen Stand heute 6; gezählt sind die 6 auf der Website. Trotz 100 % nicht als „Nur Gründerinnen“ eingeordnet, weil das Kriterium des Fonds der Frauenanteil an den Eigentümern ist und nicht die Gründung durch eine Frau.": {
+    "en": "100% of the portfolio companies have at least one female founder (6 out of 6, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The press refers to 7 investments, whilst the website as of now lists 6; the 6 listed on the website have been counted. Despite the 100% figure, the fund is not classified as ‘Female founders only’, as its criterion is the proportion of women amongst the owners, not whether the company was founded by a woman.",
+    "deepl": "100% of the portfolio companies have at least one female founder (6 out of 6, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The press refers to 7 investments, whilst the website as of now lists 6; the 6 listed on the website have been counted. Despite the 100% figure, these are not classified as ‘female founders only’, as the fund’s criterion is the proportion of women amongst the owners, not whether the company was founded by a woman."
+  },
   "160 Grants bis 2028": {
     "en": "160 grants by 2028",
     "deepl": "160 grants by 2028"
@@ -599,6 +603,10 @@
     "en": "Fund &amp; location",
     "deepl": "Funds &amp; Location"
   },
+  "Fonds von Feminvest, dem Netzwerk für Investorinnen und Unternehmerinnen aus Stockholm, gegründet von Michaela Berglund. Beteiligungen sind DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly und Understatement. Pitch über das Formular auf der Website.": {
+    "en": "A fund run by Feminvest, the Stockholm-based network for female investors and entrepreneurs, founded by Michaela Berglund. Portfolio companies include DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly and Understatement. Submit a pitch via the form on the website.",
+    "deepl": "A fund run by Feminvest, the Stockholm-based network for female investors and entrepreneurs, founded by Michaela Berglund. Portfolio companies include DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly and Understatement. Submit a pitch via the form on the website."
+  },
   "Fonds vorschlagen": {
     "en": "Suggest a fund",
     "deepl": "Suggest a fund"
@@ -906,6 +914,10 @@
   "Kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die in Gründerinnen investieren: nur mit mindestens einer Gründerin im Team oder mit öffentlich belegter Gründerinnen-Quote von mindestens 30 %. Mit Region, Phase, Kriterium und Kontaktweg, jeder Eintrag öffentlich belegt.": {
     "en": "A curated list of VC funds, angel networks and programmes that invest in female-led start-ups: only those with at least one female founder on the team or with a publicly verified female founder share of at least 30%. Includes region, stage, criterion and contact details; every entry is publicly verified.",
     "deepl": "A curated list of VC funds, angel networks and programmes that invest in female-led start-ups: only those with at least one female founder on the team or with a publicly verified female founder share of at least 30%. Includes region, stage, criterion and contact details; every entry is publicly verified."
+  },
+  "Kvinnoägda bolag, also Firmen, die mehrheitlich Frauen gehören. Nordische Firmen aus Tech und Handel mit globalem Potenzial, von Pre-Seed bis Series A.": {
+    "en": "Women-owned companies, i.e. companies in which women hold a majority stake. Nordic tech and retail companies with global potential, from pre-seed to Series A.",
+    "deepl": "Women-owned companies, i.e. companies in which women hold a majority stake. Nordic tech and retail companies with global potential, from pre-seed to Series A."
   },
   "Land": {
     "en": "Country",
@@ -1230,6 +1242,10 @@
   "Seiten": {
     "en": "Pages",
     "deepl": "Pages"
+  },
+  "SEK 2 bis 6 Mio.": {
+    "en": "SEK 2 to 6 million",
+    "deepl": "SEK 2 to 6 million"
   },
   "Skalierbare Tech mit ökologischem oder sozialem Impact; Mehrheit der Anteile bei Gründer:innen, die Frauen, People of Color oder LGBTQ+ sind": {
     "en": "Scalable tech with an environmental or social impact; a majority of shares held by founders who are women, people of colour or LGBTQ+",

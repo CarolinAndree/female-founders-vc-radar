@@ -307,6 +307,26 @@ window.VC_DATA = [
     description: "Pan-europäischer Fonds aus Paris, gegründet von der Unternehmerin Tatiana Jama, entstanden aus der Initiative Sista gegen die Finanzierungslücke bei Gründerinnen. Investiert in Raumfahrt, KI, Energie, Gesundheit und Industrie. Alle 16 Portfolio-Firmen haben mindestens eine Gründerin (eigene Zählung, Stand Dezember 2026), darunter The Exploration Company."
   },
   {
+    id: "feminvest-ventures",
+    name: "Feminvest Ventures",
+    website: "https://www.feminvest.se/ventures/",
+    contactUrl: "https://app.youform.com/forms/wx4np47d",
+    region: "Europa", country: "Schweden", city: "Stockholm",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Kvinnoägda bolag, also Firmen, die mehrheitlich Frauen gehören. Nordische Firmen aus Tech und Handel mit globalem Potenzial, von Pre-Seed bis Series A.",
+    quota: "100 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 6, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026). In der Presse ist von 7 Beteiligungen die Rede, auf der Website stehen Stand heute 6; gezählt sind die 6 auf der Website. Trotz 100 % nicht als „Nur Gründerinnen“ eingeordnet, weil das Kriterium des Fonds der Frauenanteil an den Eigentümern ist und nicht die Gründung durch eine Frau.",
+    stages: ["Pre-Seed", "Seed", "Series A"],
+    ticket: "SEK 2 bis 6 Mio.",
+    sectors: ["Software & Plattformen", "Consumer & Commerce", "Klima & Energie", "Bildung", "Fintech"],
+    fundSize: "",
+    email: "michaela@feminvest.se",
+    people: [
+      { name: "Michaela Berglund", role: "Founder & General Partner", linkedin: "https://www.linkedin.com/in/michaelaberglund/" },
+      { name: "Mareauline Bernitz", role: "General Partner", linkedin: "https://www.linkedin.com/in/mareauline-b-16630994/" }
+    ],
+    description: "Fonds von Feminvest, dem Netzwerk für Investorinnen und Unternehmerinnen aus Stockholm, gegründet von Michaela Berglund. Beteiligungen sind DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly und Understatement. Pitch über das Formular auf der Website."
+  },
+  {
     id: "crowberry",
     name: "Crowberry Capital",
     website: "https://www.crowberrycapital.com/",
