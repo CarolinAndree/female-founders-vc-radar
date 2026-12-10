@@ -177,9 +177,10 @@
   const expertCount = (n, total) => (n === 1 ? T('Expertin|Anzahl') : T('Expertinnen|Anzahl')) + ofTotal(n, total);
   // Standard-Reihenfolge der Liste: alphabetisch nach Name (deutsche Sortierung)
   const byName = list => list.slice().sort((a, b) => a.name.localeCompare(b.name, 'de'));
-  // Datum: deutsch 7.12.2026, englisch 7 December 2026
-  const dateText = date => LANG === 'de' ? new Date(date).toLocaleDateString('de-DE')
-    : new Date(date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  // Datum: deutsch 7.12.2026, englisch 7 December 2026. In Weltzeit lesen, sonst zeigen Browser
+  // westlich von Greenwich (z. B. in den USA) den Vortag an.
+  const dateText = date => LANG === 'de' ? new Date(date).toLocaleDateString('de-DE', { timeZone: 'UTC' })
+    : new Date(date).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const updatedText = date => T('Stand {date}', { date: dateText(date) });
 
   const api = { T, setLang, lang, esc, safeUrl, host, extLink, ICON, FOCUS_MARK, vcRow, vcCount, byName, expertRow, expertCount, updatedText, dateText };

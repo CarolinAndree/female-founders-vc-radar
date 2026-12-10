@@ -17,7 +17,7 @@
 // Feste Branchenliste. Die englischen Namen kommen später aus dem Glossar.
 window.SECTORS = ["Branchenoffen", "Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Fintech", "Wirtschaftliche Teilhabe", "KI", "Deep Tech", "Software & Plattformen", "Consumer & Commerce", "Food & Landwirtschaft", "Industrie & Materialien", "Logistik & Lieferketten", "Biotechnologie", "Natur & Biodiversität", "Bildung", "Arbeit, Care & Familie", "Medien"];
 
-window.LAST_UPDATED = "2026-12-09";
+window.LAST_UPDATED = "2026-12-10";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -265,6 +265,26 @@ window.VC_DATA = [
     email: "",
     people: [],
     description: "Mission: den Gender Funding Gap schließen. Pitch über „Pitch Us“ auf der Website."
+  },
+  {
+    id: "joanna-invests",
+    name: "Joanna Invests",
+    website: "https://www.joannainvests.com/",
+    contactUrl: "https://www.joannainvests.com/female-founders",
+    region: "Europa", country: "Niederlande", city: "",
+    type: "Angel-Netzwerk", focus: "Gründerinnen-Quote",
+    criterion: "Impact-Startups in Europa mit „Female CEO and/or female founded“, also Chefin und/oder Gründerin",
+    quota: "Mindestens 78 % der Portfolio-Firmen mit mindestens einer Gründerin (11 von 14, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). Nicht als „Nur Gründerinnen“ eingeordnet, weil laut Website auch eine Chefin ohne Gründerin genügt.",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "€ 50k bis 200k",
+    sectors: ["Branchenoffen"],
+    fundSize: "",
+    email: "joanna@joannainvests.com",
+    people: [
+      { name: "Claire Tange", role: "Founder & General Partner", linkedin: "https://www.linkedin.com/in/clairetange/" },
+      { name: "Annemarie Kruijer", role: "Co-founder", linkedin: "https://www.linkedin.com/in/annemariekruijer/" }
+    ],
+    description: "Niederländische Community von über 550 Investorinnen, die gemeinsam in Gründerinnen investieren, einzeln oder über ein Paket. Pitch per E-Mail an die Adresse auf der Website."
   },
   {
     id: "sistafund",

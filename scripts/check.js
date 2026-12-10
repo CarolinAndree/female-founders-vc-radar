@@ -23,7 +23,10 @@ const EMAIL = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
 const LONG_DASH = /[–—]/;
 
 const filled = v => typeof v === 'string' && v.trim() !== '';
-const isDate = v => /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(new Date(v)) && new Date(v) <= new Date();
+// Heutiges Datum in Ortszeit als JJJJ-MM-TT. new Date('2026-12-10') wäre Mitternacht Weltzeit,
+// also in Deutschland 1 Uhr (Sommer 2 Uhr): Kurz nach Mitternacht galt das heutige Datum sonst als Zukunft.
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const isDate = v => /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(new Date(v)) && v <= today();
 
 function httpsUrl(v) {
   try { return new URL(v).protocol === 'https:'; } catch { return false; }

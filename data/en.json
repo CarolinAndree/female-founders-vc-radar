@@ -143,6 +143,10 @@
     "en": "€500k to 2.5 million",
     "deepl": "€500k to 2.5 million"
   },
+  "€ 50k bis 200k": {
+    "en": "€50k to 200k",
+    "deepl": "€50k to 200k"
+  },
   "€ 50k bis 5 Mio.": {
     "en": "€50k to 5 million",
     "deepl": "€50k to 5 million"
@@ -727,6 +731,10 @@
     "en": "Under construction",
     "deepl": "Under construction"
   },
+  "Impact-Startups in Europa mit „Female CEO and/or female founded“, also Chefin und/oder Gründerin": {
+    "en": "Impact start-ups in Europe with a ‘female CEO and/or female founder’, i.e. a female CEO and/or a female founder",
+    "deepl": "Impact start-ups in Europe with a ‘female CEO and/or female founder’, i.e. a female CEO and/or a female founder"
+  },
   "Impact-Startups mit diversen Gründungsteams in Europa inkl. UK, in Climate Tech, Inclusion Tech und Impact Infrastructure; 8 Startups pro Jahr": {
     "en": "Impact start-ups with diverse founding teams across Europe, including the UK, in the fields of climate tech, inclusion tech and impact infrastructure; 8 start-ups per year",
     "deepl": "Impact start-ups with diverse founding teams across Europe, including the UK, in the fields of climate tech, inclusion tech and impact infrastructure; 8 start-ups per year"
@@ -971,6 +979,10 @@
     "en": "At least 70% of the portfolio companies have at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)",
     "deepl": "At least 70% of the portfolio companies are with at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)"
   },
+  "Mindestens 78 % der Portfolio-Firmen mit mindestens einer Gründerin (11 von 14, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). Nicht als „Nur Gründerinnen“ eingeordnet, weil laut Website auch eine Chefin ohne Gründerin genügt.": {
+    "en": "At least 78% of the portfolio companies have at least one female founder (11 out of 14, based on our own count of publicly named female founders on the portfolio page, as of December 2026). Not classified as ‘female founders only’ because, according to the website, a female CEO without a female founder is sufficient.",
+    "deepl": "At least 78% of the portfolio companies have at least one female founder (11 out of 14, based on our own count of publicly named female founders on the portfolio page, as of December 2026). Not classified as ‘female founders only’ because, according to the website, a female CEO without a female founder is sufficient."
+  },
   "Mindestens 81 % der Portfolio-Firmen mit mindestens einer Gründerin (50 von 61, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 81% of the portfolio companies have at least one female founder (50 out of 61, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 81% of the portfolio companies have at least one female founder (50 out of 61, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
@@ -1014,6 +1026,10 @@
   "Nichts. Es gibt keine Anmeldung, keine Cookies und kein Tracking. Die Liste lässt sich auch als CSV-Datei herunterladen.": {
     "en": "Nothing. No sign-up, no cookies and no tracking. The list can also be downloaded as a CSV file.",
     "deepl": "Nothing. There’s no need to log in, no cookies and no tracking. The list can also be downloaded as a CSV file."
+  },
+  "Niederländische Community von über 550 Investorinnen, die gemeinsam in Gründerinnen investieren, einzeln oder über ein Paket. Pitch per E-Mail an die Adresse auf der Website.": {
+    "en": "A Dutch community of over 550 female investors who invest collectively in female founders, either individually or via a package. Send your pitch by email to the address on the website.",
+    "deepl": "A Dutch community of over 550 female investors who invest collectively in female founders, either individually or via a package. Send your pitch by email to the address on the website."
   },
   "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa, offen für alle Branchen, bevorzugt Klima, Gesundheit und FemTech, Bildung und finanzielle Teilhabe.": {
     "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe; open to all sectors, with a preference for climate, health and FemTech, education and financial inclusion.",
