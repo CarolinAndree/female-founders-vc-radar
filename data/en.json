@@ -131,6 +131,10 @@
     "en": "€20 million",
     "deepl": "€20 million"
   },
+  "€ 200k bis 2 Mio. (Erstinvestment)": {
+    "en": "€200k to 2 million (initial investment)",
+    "deepl": "€200k to 2 million (initial investment)"
+  },
   "€ 250k in Kapital und Unterstützung, Follow-on bis € 1,5 Mio.": {
     "en": "€250k in capital and support, with follow-on funding of up to €1.5 million",
     "deepl": "€250k in capital and support, with follow-on funding of up to €1.5 million"
@@ -419,6 +423,10 @@
     "en": "Of these",
     "deepl": "Of which"
   },
+  "Deep Tech in Pre-Seed und Seed, mit Fokus auf Südeuropa und gezielt im übrigen Europa. Schwerpunkte sind angewandte Wissenschaft, digitale Transformation sowie Klima- und Meerestechnik.": {
+    "en": "Deep tech at the pre-seed and seed stages, with a focus on Southern Europe and, selectively, the rest of Europe. Key areas include applied science, digital transformation, and climate and marine technology.",
+    "deepl": "Deep tech at the pre-seed and seed stages, with a focus on Southern Europe and, to a limited extent, the rest of Europe. Key areas include applied science, digital transformation, and climate and marine technology."
+  },
   "Deep-Tech-Startups mit Frau in Top-Position (CEO, CTO o. ä.)": {
     "en": "Deep-tech start-ups with a woman in a top position (CEO, CTO or similar)",
     "deepl": "Deep-tech start-ups with a woman in a top position (CEO, CTO or similar)"
@@ -515,6 +523,10 @@
     "en": "Germany’s first gender-focused venture capital firm (2019). Invests in start-ups founded or co-founded by women across Europe, regardless of sector.",
     "deepl": "Germany’s first gender-focused venture capital firm (2019). Invests in start-ups founded or co-founded by women across Europe, regardless of sector."
   },
+  "Erstinvestment bis € 2,5 Mio.": {
+    "en": "Initial investment of up to €2.5 million",
+    "deepl": "Initial investment of up to €2.5 million"
+  },
   "Es zählt, wer gründet, nicht das Thema.": {
     "en": "What counts is who founds the company, not the topic.",
     "deepl": "What matters is who sets it up, not the subject."
@@ -571,6 +583,10 @@
     "en": "Remove filter {label}",
     "deepl": "Remove filter {label}"
   },
+  "Finnischer VC-Fonds für Foodtech, etwa Präzisionsfermentation, neue Proteine und Pflanzenzüchtung. Pitch per E-Mail mit kurzer Vorstellung, geplanter Rundengröße und Pitch-Deck als PDF.": {
+    "en": "Finnish VC fund specialising in food tech, such as precision fermentation, novel proteins and plant breeding. Submit your pitch by email, including a brief introduction, the planned round size and a pitch deck in PDF format.",
+    "deepl": "Finnish VC fund specialising in food tech, such as precision fermentation, novel proteins and plant breeding. Submit your pitch by email, including a brief introduction, the planned round size and a pitch deck in PDF format."
+  },
   "First-Check-Investor für technische Gründungsteams in Biologie, Food und Industrie. Pitch über das Formular auf der Website.": {
     "en": "First-check investor for technical founding teams in biology, food and industry. Submit your pitch via the form on the website.",
     "deepl": "First-Check investor for technical founding teams in biology, food and industry. Submit your pitch via the form on the website."
@@ -611,6 +627,10 @@
     "en": "An early-stage fund based in Amsterdam, founded by Janneke Niessen and Eva de Mol. It invests in teams that use AI and technology to solve real-world problems, such as those relating to the climate and the world of work. Submit a pitch via the contact form on the website.",
     "deepl": "An early-stage fund based in Amsterdam, founded by Janneke Niessen and Eva de Mol. It invests in teams that use AI and technology to solve real-world problems, such as those relating to the climate and the world of work. Submit a pitch via the contact form on the website."
   },
+  "Frühphasen-Startups mit Deep Tech für Ernährung und Landwirtschaft, mit Sitz in Nordeuropa, vor allem in den nordischen und baltischen Ländern": {
+    "en": "Early-stage start-ups specialising in deep tech for food and agriculture, based in Northern Europe, particularly in the Nordic and Baltic countries",
+    "deepl": "Early-stage start-ups specialising in deep tech for food and agriculture, based in Northern Europe, particularly in the Nordic and Baltic countries"
+  },
   "Frühphasen-Startups von Gründer:innen außerhalb der klassischen VC-Netzwerke, in Europa": {
     "en": "Early-stage start-ups whose founders are outside the traditional VC networks, in Europe",
     "deepl": "Early-stage start-ups founded by founders outside the traditional VC networks, in Europe"
@@ -630,6 +650,10 @@
   "Fund II: € 33,3 Mio. (EIF als Anker-LP)": {
     "en": "Fund II: €33.3 million (EIF as anchor LP)",
     "deepl": "Fund II: €33.3 million (EIF as lead investor)"
+  },
+  "Fund II: € 90 Mio.": {
+    "en": "Fund II: €90 million",
+    "deepl": "Fund II: €90 million"
   },
   "Fund II: Ziel € 50 Mio.": {
     "en": "Fund II: Target €50 million",
@@ -931,6 +955,10 @@
     "en": "At least one female founder holding ≥ 20% of the founder’s shares",
     "deepl": "At least one female founder holding ≥ 20% of the founder’s shares"
   },
+  "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (18 von 60, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 30% of the portfolio companies have at least one female founder (18 out of 60, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 30% of the portfolio companies have at least one female founder (18 out of 60, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
   "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 20, eigene Zählung, Stand Dezember 2026). Janngo selbst nennt über 50 % „women-led“, also von Frauen geführt, nicht unbedingt gegründet (eigene Website, Dezember 2026).": {
     "en": "At least 30% of the portfolio companies have at least one female founder (6 out of 20, based on our own count, as of December 2026). Janngo itself reports that over 50% are ‘women-led’, i.e. led by women, though not necessarily founded by them (own website, December 2026).",
     "deepl": "At least 30% of the portfolio companies have at least one female founder (6 out of 20, based on our own count, as of December 2026). Janngo itself reports that over 50% are ‘women-led’, i.e. led by women, though not necessarily founded by them (own website, December 2026)."
@@ -938,6 +966,10 @@
   "mindestens 30&nbsp;% der Unternehmen im Portfolio haben eine Gründerin, öffentlich belegt": {
     "en": "At least 30% of the companies in the portfolio have a female founder, as publicly documented",
     "deepl": "At least 30% of the companies in the portfolio have a female founder, as publicly documented"
+  },
+  "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (11 von 35, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 31% of the portfolio companies have at least one female founder (11 out of 35, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 31% of the portfolio companies have at least one female founder (11 out of 35, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
   "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 37, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). Nucleus selbst nennt 51 % mit Mitgründerin (eigene Website, Dezember 2026).": {
     "en": "At least 32% of the portfolio companies have at least one female founder (12 out of 37, based on our own count of publicly named female founders on the portfolio page, as of December 2026). Nucleus itself reports a figure of 51% with a co-founder (own website, December 2026).",
@@ -966,6 +998,10 @@
   "Mindestens 36 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 22, eigene Zählung, Stand Dezember 2026)": {
     "en": "At least 36% of portfolio companies have at least one female founder (8 out of 22, based on our own count, as of December 2026)",
     "deepl": "At least 36% of portfolio companies are with at least one female founder (8 out of 22, based on our own count, as of December 2026)"
+  },
+  "Mindestens 38 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 21, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 38% of the portfolio companies have at least one female founder (8 out of 21, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 38% of the portfolio companies have at least one female founder (8 out of 21, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
   "Mindestens 43 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 16, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 43% of the portfolio companies have at least one female founder (7 out of 16, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
@@ -1035,6 +1071,10 @@
     "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe; open to all sectors, with a preference for climate, health and FemTech, education and financial inclusion.",
     "deepl": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe; open to all sectors, with a preference for climate, health and FemTech, education and financial inclusion."
   },
+  "Nordischer VC-Fonds, 2017 von drei Frauen in Island gegründet. Über 25 Beteiligungen, darunter Avo, Tiimo, Saidot und Kara Connect. Pitch über das Formular auf der Website.": {
+    "en": "A Nordic VC fund, founded in 2017 by three women in Iceland. Over 25 portfolio companies, including Avo, Tiimo, Saidot and Kara Connect. Submit a pitch via the form on the website.",
+    "deepl": "A Nordic VC fund, founded in 2017 by three women in Iceland. Over 25 portfolio companies, including Avo, Tiimo, Saidot and Kara Connect. Submit a pitch via the form on the website."
+  },
   "Nur Gründerinnen": {
     "en": "Female founders only",
     "deepl": "female founders only"
@@ -1086,6 +1126,10 @@
   "Pitch über „Pitch Us“ auf der Website (E-Mail ist für LPs gedacht).": {
     "en": "Submit a pitch via ‘Pitch Us’ on the website (the email address is for LPs).",
     "deepl": "Submit a pitch via ‘Pitch Us’ on the website (the email address is for LPs)."
+  },
+  "Portugiesischer Frühphasen-Fonds für Deep Tech, der seit 2013 investiert. Über 60 Beteiligungen, darunter Unbabel, iLoF, Zymvol und MicroHarvest. Pitch per E-Mail.": {
+    "en": "A Portuguese early-stage fund specialising in deep tech, which has been investing since 2013. Over 60 portfolio companies, including Unbabel, iLoF, Zymvol and MicroHarvest. Pitch via email.",
+    "deepl": "A Portuguese early-stage fund specialising in deep tech, which has been investing since 2013. Over 60 portfolio companies, including Unbabel, iLoF, Zymvol and MicroHarvest. Pitch via email."
   },
   "Pre-Seed und Seed in Applied AI, Deep Tech, Physical AI und Firmen mit positivem Nutzen für Menschen und Umwelt": {
     "en": "Pre-seed and seed funding in applied AI, deep tech, physical AI and companies that have a positive impact on people and the environment",
@@ -1170,6 +1214,10 @@
   "Schwerpunkt": {
     "en": "Focus",
     "deepl": "focus"
+  },
+  "Seed und frühe Phase bei Tech-Startups in den nordischen Ländern, mit Büros in Reykjavík, Kopenhagen und Stockholm. Laut Website sieht der Fonds in der Gender-Lücke eine ungenutzte Investment-Chance.": {
+    "en": "Seed and early-stage investment in tech start-ups in the Nordic countries, with offices in Reykjavík, Copenhagen and Stockholm. According to its website, the fund sees the gender gap as an untapped investment opportunity.",
+    "deepl": "Seed and early-stage investment in tech start-ups in the Nordic countries, with offices in Reykjavík, Copenhagen and Stockholm. According to its website, the fund sees the gender gap as an untapped investment opportunity."
   },
   "Seed-Fonds aus Los Angeles, über 100 Investments, darunter Babylist, ThirdLove und Trust & Will.": {
     "en": "A seed fund based in Los Angeles, with over 100 investments, including Babylist, ThirdLove and Trust & Will.",

@@ -307,6 +307,73 @@ window.VC_DATA = [
     description: "Pan-europäischer Fonds aus Paris, gegründet von der Unternehmerin Tatiana Jama, entstanden aus der Initiative Sista gegen die Finanzierungslücke bei Gründerinnen. Investiert in Raumfahrt, KI, Energie, Gesundheit und Industrie. Alle 16 Portfolio-Firmen haben mindestens eine Gründerin (eigene Zählung, Stand Dezember 2026), darunter The Exploration Company."
   },
   {
+    id: "crowberry",
+    name: "Crowberry Capital",
+    website: "https://www.crowberrycapital.com/",
+    contactUrl: "https://0vqk73a931g.typeform.com/to/LVos2rMG",
+    region: "Europa", country: "Island", city: "Reykjavík",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Seed und frühe Phase bei Tech-Startups in den nordischen Ländern, mit Büros in Reykjavík, Kopenhagen und Stockholm. Laut Website sieht der Fonds in der Gender-Lücke eine ungenutzte Investment-Chance.",
+    quota: "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (11 von 35, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Seed", "Series A"],
+    ticket: "€ 200k bis 2 Mio. (Erstinvestment)",
+    sectors: ["Software & Plattformen", "KI", "Gesundheit", "Fintech", "Klima & Energie"],
+    fundSize: "Fund II: € 90 Mio.",
+    email: "",
+    people: [
+      { name: "Hekla Arnardóttir", role: "Founding Partner", linkedin: "https://www.linkedin.com/in/heklaa/" },
+      { name: "Helga Valfells", role: "Founding Partner", linkedin: "https://www.linkedin.com/in/helga-valfells-ba85046/" },
+      { name: "Jenny Ruth Hrafnsdóttir", role: "Founding Partner", linkedin: "https://www.linkedin.com/in/jenny-ruth-hrafnsdottir-20966a33/" }
+    ],
+    description: "Nordischer VC-Fonds, 2017 von drei Frauen in Island gegründet. Über 25 Beteiligungen, darunter Avo, Tiimo, Saidot und Kara Connect. Pitch über das Formular auf der Website."
+  },
+  {
+    id: "nordic-foodtech-vc",
+    name: "Nordic Foodtech VC",
+    website: "https://nft.vc/",
+    contactUrl: "",
+    region: "Europa", country: "Finnland", city: "Helsinki",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Frühphasen-Startups mit Deep Tech für Ernährung und Landwirtschaft, mit Sitz in Nordeuropa, vor allem in den nordischen und baltischen Ländern",
+    quota: "Mindestens 38 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 21, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "",
+    sectors: ["Food & Landwirtschaft", "Deep Tech", "Biotechnologie", "Klima & Energie"],
+    fundSize: "",
+    email: "dealflow@nft.vc",
+    people: [
+      { name: "Louise Heiberg", role: "Partner", linkedin: "https://www.linkedin.com/in/louise-r%C3%B8rb%C3%A6k-heiberg-4b460214/" },
+      { name: "Pekka Siivonen-Uotila", role: "Partner", linkedin: "https://www.linkedin.com/in/pekka-siivonen-uotila-2b38a92/" },
+      { name: "Lauri Reuter", role: "Partner" },
+      { name: "Jari Tuovinen", role: "Partner" },
+      { name: "Mika Kukkurainen", role: "Partner" }
+    ],
+    description: "Finnischer VC-Fonds für Foodtech, etwa Präzisionsfermentation, neue Proteine und Pflanzenzüchtung. Pitch per E-Mail mit kurzer Vorstellung, geplanter Rundengröße und Pitch-Deck als PDF."
+  },
+  {
+    id: "faber",
+    name: "Faber",
+    website: "https://www.faber.vc/",
+    contactUrl: "",
+    region: "Europa", country: "Portugal", city: "Lissabon",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Deep Tech in Pre-Seed und Seed, mit Fokus auf Südeuropa und gezielt im übrigen Europa. Schwerpunkte sind angewandte Wissenschaft, digitale Transformation sowie Klima- und Meerestechnik.",
+    quota: "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (18 von 60, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "Erstinvestment bis € 2,5 Mio.",
+    sectors: ["Deep Tech", "KI", "Klima & Energie", "Natur & Biodiversität", "Biotechnologie"],
+    fundSize: "",
+    email: "pitch@faber.vc",
+    people: [
+      { name: "Alexandre Barbosa", role: "Managing Partner", linkedin: "https://www.linkedin.com/in/alexandrebarbosa/" },
+      { name: "Sofia Santos", role: "Partner", linkedin: "https://www.linkedin.com/in/sofiaoliveirasantos/" },
+      { name: "Rita Sousa", role: "Partner", linkedin: "https://www.linkedin.com/in/ritagsousa/" },
+      { name: "Niklas Koerner", role: "Partner", linkedin: "https://www.linkedin.com/in/niklas-koerner-22145720/" },
+      { name: "Carlos Esteban", role: "Partner", linkedin: "https://www.linkedin.com/in/carlosestebanphd/" }
+    ],
+    description: "Portugiesischer Frühphasen-Fonds für Deep Tech, der seit 2013 investiert. Über 60 Beteiligungen, darunter Unbabel, iLoF, Zymvol und MicroHarvest. Pitch per E-Mail."
+  },
+  {
     id: "capitalt",
     name: "CapitalT",
     website: "https://www.capitaltvc.com/",
