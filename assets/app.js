@@ -158,8 +158,28 @@
     exportCSV, resetFilters, stat,
     toggleAdvanced: () => { state.advanced = !state.advanced; render(); },
     setRegion: r => { state.region = state.region === r ? 'ALL' : r; $('fCountry').value = 'ALL'; render(); },
-    toggleFlag: f => { if (f in state.flags) { state.flags[f] = !state.flags[f]; render(); } }
+    toggleFlag: f => { if (f in state.flags) { state.flags[f] = !state.flags[f]; render(); } },
+    toListTop: () => {
+      const t = $('dirTitle');
+      t.scrollIntoView({ block: 'start' });
+      t.setAttribute('tabindex', '-1'); // Fokus auf die Überschrift, nicht ins Suchfeld (sonst öffnet sich am Handy die Tastatur)
+      t.focus({ preventScroll: true });
+    }
   });
+
+  // Pfeil zum Anfang der Liste: sichtbar, solange die Liste im Bild ist und die Filter darüber nicht mehr
+  {
+    const btn = $('toListTop'), filters = $('dirTitle').closest('section'), list = document.querySelector('.entries');
+    let queued = false;
+    const update = () => {
+      queued = false;
+      btn.hidden = !(filters.getBoundingClientRect().bottom < 0 && list.getBoundingClientRect().bottom > window.innerHeight * 0.5);
+    };
+    const onScroll = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    update();
+  }
 
   // Seitenspezifische Klicks: Chip entfernen, sortieren, Zeile aufklappen
   window.RC.onClick = e => {

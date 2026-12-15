@@ -159,6 +159,27 @@ html.dark .ab-dark { --ink: 14 14 14; --paper: 236 235 230; --accent: 226 35 26;
 /* Lese-Fortschritt oben. Ausgeschrieben statt „inset“ (kennen ältere iPhones nicht) und auf eigener Ebene, damit Safari den Balken beim Scrollen nicht mitzieht */
 .ab-progress { position: fixed; top: 0; left: 0; right: 0; width: 100%; height: 3px; z-index: 50; pointer-events: none; transform: translateZ(0); -webkit-transform: translateZ(0); }
 .ab-progress span { display: block; height: 100%; background: rgb(var(--accent)); transform: scaleX(0); transform-origin: left; }
+
+/* Pfeil zum Anfang der Liste (Startseite): eckig, 1px Rahmen, wie die übrigen Knöpfe */
+.to-top:not([hidden]) { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); z-index: 30; display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid rgb(var(--ink)); background: rgb(var(--paper)); color: rgb(var(--ink)); }
+.to-top:hover { background: rgb(var(--ink)); color: rgb(var(--paper)); }
+#dirTitle { scroll-margin-top: 1.25rem; } /* Luft unter der Kopfleiste, wenn der Pfeil zur Liste springt */
+@media (min-width: 640px) { .to-top:not([hidden]) { right: 2rem; bottom: 2rem; } }
+@media print { .to-top { display: none !important; } }
+
+/* Handy: Kopfleiste klebt oben, verschwindet beim Runterwischen und kommt beim Hochwischen zurück (assets/common.js).
+   Der rote Fortschrittsbalken sitzt dann an ihrer Unterkante. Ohne JavaScript bleibt die Leiste einfach oben fest. */
+@media (max-width: 639.98px) {
+  .site-head { position: sticky; top: 0; z-index: 40; background: rgb(var(--paper)); }
+  .site-head > div { padding-top: .5rem; padding-bottom: .5rem; }
+  .site-head.is-hidden { transform: translateY(-100%); }
+  .ab-progress { top: var(--bar-top, 0px); }
+  html { scroll-padding-top: var(--head-h, 0px); }
+}
+@media (max-width: 639.98px) and (prefers-reduced-motion: no-preference) {
+  .site-head { transition: transform .25s cubic-bezier(.2,.7,.2,1); }
+  .ab-progress { transition: top .25s cubic-bezier(.2,.7,.2,1); }
+}
 /* Einblenden beim Scrollen (nur mit JavaScript und ohne „Bewegung reduzieren“) */
 @media (prefers-reduced-motion: no-preference) {
   html.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }

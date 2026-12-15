@@ -95,6 +95,37 @@
     update();
   }
 
+  // Handy: Kopfleiste beim Runterwischen ausblenden, beim Hochwischen wieder zeigen (CSS: .site-head, nur unter 640 px)
+  const head = document.querySelector('.site-head');
+  if (head) {
+    const mobile = window.matchMedia('(max-width: 639.98px)');
+    const root = document.documentElement.style;
+    let lastY = Math.max(window.scrollY, 0), hidden = false, ticking = false;
+    const setHidden = h => {
+      hidden = h;
+      head.classList.toggle('is-hidden', h);
+      root.setProperty('--bar-top', h || !mobile.matches ? '0px' : head.offsetHeight + 'px');
+    };
+    const measure = () => {
+      root.setProperty('--head-h', mobile.matches ? head.offsetHeight + 'px' : '0px');
+      if (!mobile.matches) setHidden(false); else setHidden(hidden);
+    };
+    const onScroll = () => {
+      ticking = false;
+      if (!mobile.matches) return;
+      const y = Math.max(window.scrollY, 0), dy = y - lastY; // Math.max: Gummiband-Effekt in Safari ignorieren
+      if (Math.abs(dy) < 6) return; // kleines Zittern ignorieren
+      if (y <= head.offsetHeight) setHidden(false);
+      else if (dy > 0 && !head.contains(document.activeElement)) setHidden(true);
+      else if (dy < 0) setHidden(false);
+      lastY = y;
+    };
+    window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    window.addEventListener('resize', measure, { passive: true });
+    head.addEventListener('focusin', () => setHidden(false)); // Tastatur: Leiste zeigen, sobald der Fokus hineinspringt
+    measure();
+  }
+
   // Einblenden beim Scrollen (.reveal), auf Startseite und Über-Seite. Bei „Bewegung reduzieren“ sofort sichtbar.
   const reveals = document.querySelectorAll('.reveal');
   if (reveals.length) {
