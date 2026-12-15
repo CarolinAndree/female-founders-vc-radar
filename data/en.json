@@ -115,6 +115,10 @@
     "en": "£250k to 1 million",
     "deepl": "£250k to 1 million"
   },
+  "£ 75k bis 200k": {
+    "en": "£75k to 200k",
+    "deepl": "£75k to 200k"
+  },
   "€ 0,5 bis 3 Mio. Erstinvestment, bis zu € 8 Mio. insgesamt": {
     "en": "€0.5 to 3 million initial investment, up to €8 million in total",
     "deepl": "€0.5 to 3 million initial investment, up to €8 million in total"
@@ -386,6 +390,10 @@
   "Britische Impact-Startups von Seed bis Series A, die für die EIS-Förderung infrage kommen. Sucht laut Website gezielt diverse Gründungsteams.": {
     "en": "UK impact start-ups from seed to Series A that qualify for EIS. According to its website, the fund specifically seeks diverse founding teams.",
     "deepl": "British impact start-ups from seed to Series A that are eligible for EIS funding. According to the website, it is specifically seeking diverse founding teams."
+  },
+  "Britische Startups in Pre-Seed und Seed, die Arbeit für Menschen in schlecht bezahlten und unsicheren Jobs verbessern: Lohn, Aufstieg, Mitsprache und Gesundheit": {
+    "en": "British pre-seed and seed-stage start-ups that improve working conditions for people in low-paid and insecure jobs: pay, career progression, a say in the workplace and health",
+    "deepl": "British pre-seed and seed-stage start-ups that improve working conditions for people in low-paid and insecure jobs: pay, career progression, a say in the workplace and health"
   },
   "Bundesprogramm mit Coaching, Mentoring und Netzwerk, kein Eigenkapital. Bewerbung über die eigene Hochschule, meist Januar bis März.": {
     "en": "A federal programme offering coaching, mentoring and networking opportunities; no equity required. Applications are made via your own university, usually between January and March.",
@@ -1035,6 +1043,10 @@
     "en": "At least 47% of the portfolio companies have at least one female founder (19 out of 40, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The fund itself reports a figure of 42% with at least one female founder (Impact Report 2024).",
     "deepl": "At least 47% of the portfolio companies have at least one female founder (19 out of 40, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The fund itself reports a figure of 42% with at least one female founder (Impact Report 2024)."
   },
+  "Mindestens 54 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 11, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 54% of the portfolio companies have at least one female founder (6 out of 11, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 54% of the portfolio companies have at least one female founder (6 out of 11, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
   "Mindestens 70 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 20, Portfolio-Seite plus 5 neuere Investments, Stand Dezember 2026)": {
     "en": "At least 70% of the portfolio companies have at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)",
     "deepl": "At least 70% of the portfolio companies are with at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)"
@@ -1255,6 +1267,10 @@
     "en": "Scalable tech with an environmental or social impact; a majority of shares held by founders who are women, people of colour or LGBTQ+",
     "deepl": "Scalable tech with an environmental or social impact; a majority of shares held by founders who are women, people of colour or LGBTQ+"
   },
+  "Social-Impact-Fonds aus dem Umfeld der Resolution Foundation, investiert als Lead oder Co-Investor. Beteiligungen sind unter anderem Earlybird, Organise, TaskHer, Valla und wac. Gespräch direkt über die Website buchbar, ohne Empfehlung.": {
+    "en": "A social impact fund associated with the Resolution Foundation, investing as a lead or co-investor. Portfolio companies include Earlybird, Organise, TaskHer, Valla and wac. Meetings can be booked directly via the website, without a referral.",
+    "deepl": "A social impact fund associated with the Resolution Foundation, investing as a lead or co-investor. Portfolio companies include Earlybird, Organise, TaskHer, Valla and wac. Meetings can be booked directly via the website, without a referral."
+  },
   "Stand {date}": {
     "en": "As of {date}",
     "deepl": "{date} as of"
@@ -1450,6 +1466,10 @@
   "Ziel $ 30 Mio., erstes Closing erreicht (Anker: MEDA)": {
     "en": "Target: $30 million; first closing achieved (anchor: MEDA)",
     "deepl": "Target: $30 million; first closing achieved (lead investor: MEDA)"
+  },
+  "Ziel: £ 9 Mio.": {
+    "en": "Target: £9 million",
+    "deepl": "Target: £9 million"
   },
   "Zum Anfang der Liste": {
     "en": "Back to the top of the list",

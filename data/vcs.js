@@ -252,6 +252,23 @@ window.VC_DATA = [
     description: "EIS-Fonds aus dem Umfeld von The Conduit, seit 2021 aktiv, mit 8 bis 10 Investments pro Jahr. EIS-Fonds: Anleger:innen in Großbritannien bekommen Steuervorteile. Beteiligungen sind unter anderem Koru Kids, Perci Health, Better Nature und Unravel Health. Pitch über das Formular auf der Website."
   },
   {
+    id: "workertech-fund",
+    name: "WorkerTech Fund (Resolution Ventures)",
+    website: "https://www.resolutionventures.org/",
+    contactUrl: "https://www.resolutionventures.org/talk-to-us",
+    region: "Europa", country: "Großbritannien", city: "London",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Britische Startups in Pre-Seed und Seed, die Arbeit für Menschen in schlecht bezahlten und unsicheren Jobs verbessern: Lohn, Aufstieg, Mitsprache und Gesundheit",
+    quota: "Mindestens 54 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 11, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "£ 75k bis 200k",
+    sectors: ["Arbeit, Care & Familie", "Wirtschaftliche Teilhabe", "Bildung", "Software & Plattformen"],
+    fundSize: "Ziel: £ 9 Mio.",
+    email: "",
+    people: [{ name: "Louise Marston", role: "Director of Ventures", linkedin: "https://www.linkedin.com/in/louisemarston/" }],
+    description: "Social-Impact-Fonds aus dem Umfeld der Resolution Foundation, investiert als Lead oder Co-Investor. Beteiligungen sind unter anderem Earlybird, Organise, TaskHer, Valla und wac. Gespräch direkt über die Website buchbar, ohne Empfehlung."
+  },
+  {
     id: "wa4steam",
     name: "WA4STEAM: Women Angels for STEAM",
     website: "https://wa4steam.com/",
