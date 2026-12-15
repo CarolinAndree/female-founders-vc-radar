@@ -43,33 +43,37 @@
     "en": "<t1>02</t1> Different questions in the pitch",
     "deepl": "<t1>02</t1> Other questions during the pitch"
   },
+  "<t1>02</t1> Fehlende Vorbilder": {
+    "en": "<t1>02</t1> A lack of role models",
+    "deepl": "<t1>02</t1> A lack of role models"
+  },
+  "<t1>02</t1> Fokus": {
+    "en": "<t1>02</t1> Focus",
+    "deepl": "<t1>02</t1> Focus"
+  },
   "<t1>02</t1> Wirkung": {
     "en": "<t1>02</t1> Impact",
     "deepl": "<t1>02</t1> Effect"
+  },
+  "<t1>03</t1> Care-Arbeit": {
+    "en": "<t1>03</t1> Care work",
+    "deepl": "<t1>03</t1> Care work"
   },
   "<t1>03</t1> Fehlende Vorbilder": {
     "en": "<t1>03</t1> Missing role models",
     "deepl": "<t1>03</t1> A lack of role models"
   },
-  "<t1>03</t1> Fokus": {
-    "en": "<t1>03</t1> Focus",
-    "deepl": "<t1>03</t1> Focus"
+  "<t1>03</t1> Methode": {
+    "en": "<t1>03</t1> Method",
+    "deepl": "<t1>03</t1> Method"
   },
-  "<t1>04</t1> Care-Arbeit": {
-    "en": "<t1>04</t1> Care work",
-    "deepl": "<t1>04</t1> Care work"
+  "<t1>04</t1> Korrekturen": {
+    "en": "<t1>04</t1> Corrections",
+    "deepl": "<t1>04</t1> Corrections"
   },
-  "<t1>04</t1> Methode": {
-    "en": "<t1>04</t1> Method",
-    "deepl": "<t1>04</t1> Method"
-  },
-  "<t1>05</t1> Korrekturen": {
-    "en": "<t1>05</t1> Corrections",
-    "deepl": "<t1>05</t1> Corrections"
-  },
-  "<t1>06</t1> Herausgeberin": {
-    "en": "<t1>06</t1> Editor",
-    "deepl": "<t1>06</t1> Editor"
+  "<t1>05</t1> Herausgeberin": {
+    "en": "<t1>05</t1> Editor",
+    "deepl": "<t1>05</t1> Editor"
   },
   "$ 100k bis 250k": {
     "en": "$100k to 250k",
@@ -171,25 +175,25 @@
     "en": "01 Why",
     "deepl": "01 Why"
   },
+  "02 Fokus": {
+    "en": "02 Focus",
+    "deepl": "02 Focus"
+  },
   "02 Wirkung": {
     "en": "02 Impact",
     "deepl": "02 Effect"
   },
-  "03 Fokus": {
-    "en": "03 Focus",
-    "deepl": "03 Focus"
+  "03 Methode": {
+    "en": "03 Method",
+    "deepl": "03 Method"
   },
-  "04 Methode": {
-    "en": "04 Method",
-    "deepl": "04 Method"
+  "04 Korrekturen": {
+    "en": "04 Corrections",
+    "deepl": "04 Corrections"
   },
-  "05 Korrekturen": {
-    "en": "05 Corrections",
-    "deepl": "05 Corrections"
-  },
-  "06 Herausgeberin": {
-    "en": "06 Editor",
-    "deepl": "06 Editor"
+  "05 Herausgeberin": {
+    "en": "05 Editor",
+    "deepl": "05 Editor"
   },
   "06 Von": {
     "en": "06 By",
@@ -410,10 +414,6 @@
   "Consumer-Tech und B2B-Software mit mindestens einer Frau im Gründungsteam": {
     "en": "Consumer tech and B2B software with at least one woman on the founding team",
     "deepl": "Consumer tech and B2B software with at least one woman on the founding team"
-  },
-  "Dabei bekamen die Startups von Gründerinnen im Schnitt weniger als die Hälfte an Kapital: 935.000&nbsp;$ statt 2,1&nbsp;Mio.&nbsp;$. Ausgewertet wurden fünf Jahre Investitions- und Umsatzdaten von Startups aus dem MassChallenge-Accelerator.": {
-    "en": "Start-ups founded by female founders, however, received on average less than half the capital: $935,000 instead of $2.1 million. The analysis was based on five years’ worth of investment and turnover data from start-ups in the MassChallenge accelerator programme.",
-    "deepl": "Start-ups founded by female founders, however, received on average less than half the capital: $935,000 instead of $2.1 million. The analysis was based on five years’ worth of investment and turnover data from start-ups in the MassChallenge accelerator programme."
   },
   "Das Verzeichnis wird gerade aufgebaut. Weitere Expertinnen kommen nach und nach dazu, jede nur mit ihrer ausdrücklichen Einwilligung.": {
     "en": "The directory is currently being compiled. Further women experts are being added gradually, each only with their express consent.",
@@ -839,10 +839,6 @@
     "en": "Investment criterion",
     "deepl": "investment criterion"
   },
-  "Investor:innen fragen Gründer eher nach Chancen und Wachstum, Gründerinnen eher nach Risiken und Absicherung. Wer vor allem über Risiken spricht, bekommt am Ende weniger Geld.": {
-    "en": "Investors tend to ask male founders about opportunities and growth, whilst they tend to ask female founders about risks and safeguards. Those who focus primarily on risks end up receiving less funding.",
-    "deepl": "Investors tend to ask male founders about opportunities and growth, whilst they tend to ask female founders about risks and safeguards. Those who focus primarily on risks end up receiving less funding."
-  },
   "Jährlicher Wettbewerb. Bewerbungsfenster bisher etwa Mitte April bis Mitte Juni.": {
     "en": "Annual competition. The application period has so far been from around mid-April to mid-June.",
     "deepl": "Annual competition. The application period has so far been from around mid-April to mid-June."
@@ -1183,10 +1179,6 @@
     "en": "Source code",
     "deepl": "Source code"
   },
-  "Quelle: <t1>BCG &amp; MassChallenge, Why Women-Owned Startups Are a Better Bet (2018)</t1>": {
-    "en": "Source: <t1>BCG &amp; MassChallenge, Why Women-Owned Start-ups Are a Better Bet (2018)</t1>",
-    "deepl": "Source: <t1>BCG &amp; MassChallenge, Why Women-Owned Start-ups Are a Better Bet (2018)</t1>"
-  },
   "Quelle: <t1>EU-Kommission, Taking action on gender-conscious investment in Europe (2026)</t1>": {
     "en": "Source: <t1>EU Commission, Taking action on gender-conscious investment in Europe (2026)</t1>",
     "deepl": "Source: <t1>EU Commission, Taking action on gender-conscious investment in Europe (2026)</t1>"
@@ -1198,10 +1190,6 @@
   "Quelle: <t1>Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</t1>, Daten 2011 bis 2021": {
     "en": "Source: <t1>Invest Europe &amp; EIF, The VC Factor: Skills Edition (2026)</t1>, data from 2011 to 2021",
     "deepl": "Source: <t1>Invest Europe &amp; EIF, *The VC Factor: Skills Edition* (2026)</t1>, data from 2011 to 2021"
-  },
-  "Quelle: <t1>Kanze u. a., Academy of Management Journal 2018</t1>": {
-    "en": "Source: <t1>Kanze et al., Academy of Management Journal 2018</t1>",
-    "deepl": "Source: <t1>Kanze et al., Academy of Management Journal 2018</t1>"
   },
   "Quellen": {
     "en": "Sources",

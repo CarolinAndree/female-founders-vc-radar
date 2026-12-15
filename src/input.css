@@ -28,7 +28,7 @@
 :root { --paper: 247 246 242; --ink: 17 17 17; --accent: 226 35 26; color-scheme: light; }
 html.dark { --paper: 14 14 14; --ink: 236 235 230; --accent: 255 69 58; color-scheme: dark; }
 
-body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--paper)); color: rgb(var(--ink)); }
+body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--paper)); color: rgb(var(--ink)); min-height: 100vh; } /* Rückfall für Browser ohne dvh; die Klasse .min-h-dvh (100dvh) hat Vorrang */
 ::selection { background: rgb(var(--accent)); color: #fff; }
 /* Sichtbarer Fokus für Tastatur-Nutzer:innen: eckiger Rahmen in Signalrot */
 :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; }
