@@ -379,6 +379,10 @@
     "en": "Sectors",
     "deepl": "sectors"
   },
+  "Britische Impact-Startups von Seed bis Series A, die für die EIS-Förderung infrage kommen. Sucht laut Website gezielt diverse Gründungsteams.": {
+    "en": "UK impact start-ups from seed to Series A that qualify for EIS. According to its website, the fund specifically seeks diverse founding teams.",
+    "deepl": "British impact start-ups from seed to Series A that are eligible for EIS funding. According to the website, it is specifically seeking diverse founding teams."
+  },
   "Bundesprogramm mit Coaching, Mentoring und Netzwerk, kein Eigenkapital. Bewerbung über die eigene Hochschule, meist Januar bis März.": {
     "en": "A federal programme offering coaching, mentoring and networking opportunities; no equity required. Applications are made via your own university, usually between January and March.",
     "deepl": "A federal programme offering coaching, mentoring and networking opportunities; no equity required. Applications are made via your own university, usually between January and March."
@@ -514,6 +518,10 @@
   "Einträge gefunden": {
     "en": "entries found",
     "deepl": "Entries found"
+  },
+  "EIS-Fonds aus dem Umfeld von The Conduit, seit 2021 aktiv, mit 8 bis 10 Investments pro Jahr. EIS-Fonds: Anleger:innen in Großbritannien bekommen Steuervorteile. Beteiligungen sind unter anderem Koru Kids, Perci Health, Better Nature und Unravel Health. Pitch über das Formular auf der Website.": {
+    "en": "An EIS fund linked to The Conduit, active since 2021, making 8 to 10 investments per year. EIS fund: investors in the United Kingdom get tax relief. Portfolio companies include Koru Kids, Perci Health, Better Nature and Unravel Health. Submit a pitch via the form on the website.",
+    "deepl": "EIS funds associated with The Conduit, active since 2021, making 8 to 10 investments per year. EIS funds: Investors in the United Kingdom benefit from tax advantages. Portfolio companies include Koru Kids, Perci Health, Better Nature and Unravel Health. Submit a pitch via the form on the website."
   },
   "equity-free Programme (z. B. Compass Investor-Readiness)": {
     "en": "equity-free programmes (e.g. Compass Investor-Readiness)",
@@ -983,6 +991,10 @@
     "en": "At least 31% of the portfolio companies have at least one female founder (11 out of 35, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 31% of the portfolio companies have at least one female founder (11 out of 35, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
+  "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 38, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 31% of the portfolio companies have at least one female founder (12 out of 38, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 31% of the portfolio companies have at least one female founder (12 out of 38, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
   "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 37, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). Nucleus selbst nennt 51 % mit Mitgründerin (eigene Website, Dezember 2026).": {
     "en": "At least 32% of the portfolio companies have at least one female founder (12 out of 37, based on our own count of publicly named female founders on the portfolio page, as of December 2026). Nucleus itself reports a figure of 51% with a co-founder (own website, December 2026).",
     "deepl": "At least 32% of the portfolio companies have at least one female founder (12 out of 37, based on our own count of publicly named female founders on the portfolio page, as of December 2026). Nucleus itself reports a figure of 51% with a co-founder (own website, December 2026)."
@@ -1022,6 +1034,10 @@
   "Mindestens 45 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 31, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 45% of the portfolio companies have at least one female founder (14 out of 31, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 45% of the portfolio companies have at least one female founder (14 out of 31, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
+  "Mindestens 47 % der Portfolio-Firmen mit mindestens einer Gründerin (19 von 40, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026). Der Fonds selbst nennt 42 % mit mindestens einer Gründerin (Impact Report 2024).": {
+    "en": "At least 47% of the portfolio companies have at least one female founder (19 out of 40, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The fund itself reports a figure of 42% with at least one female founder (Impact Report 2024).",
+    "deepl": "At least 47% of the portfolio companies have at least one female founder (19 out of 40, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The fund itself reports a figure of 42% with at least one female founder (Impact Report 2024)."
   },
   "Mindestens 70 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 20, Portfolio-Seite plus 5 neuere Investments, Stand Dezember 2026)": {
     "en": "At least 70% of the portfolio companies have at least one female founder (14 out of 20, as per the portfolio page plus 5 recent investments, as of December 2026)",
@@ -1279,6 +1295,10 @@
     "en": "Tech start-ups in Africa: the aim is to allocate 50% of the fund to start-ups founded or led by women",
     "deepl": "Tech start-ups in Africa: the aim is to allocate 50% of the fund to start-ups founded or led by women"
   },
+  "Tech-Startups in Südostasien in Pre-Series A und Series A": {
+    "en": "Tech start-ups in South-East Asia at the Pre-Series A and Series A stages",
+    "deepl": "Tech start-ups in South-East Asia at the Pre-Series A and Series A stages"
+  },
   "Technische Teams in programmierbarer Biologie, Food Tech und Industrie; Europa und USA": {
     "en": "Technical teams in programmable biology, food technology and industry; Europe and the USA",
     "deepl": "Technical teams in programmable biology, food technology and industry; Europe and the USA"
@@ -1330,6 +1350,10 @@
   "VC-Fonds": {
     "en": "VC funds",
     "deepl": "VC funds"
+  },
+  "VC-Fonds aus Singapur, der seit 2014 in Tech-Startups in Südostasien investiert. Beteiligungen sind unter anderem ELSA, Bot MD, Tigerhall, Glints und Ninja Van. Pitch über das Formular „Request for funding“.": {
+    "en": "A Singapore-based VC fund that has been investing in tech start-ups in South-East Asia since 2014. Its portfolio companies include ELSA, Bot MD, Tigerhall, Glints and Ninja Van. Submit a pitch via the ‘Request for funding’ form.",
+    "deepl": "A Singapore-based VC fund that has been investing in tech start-ups in South-East Asia since 2014. Its portfolio companies include ELSA, Bot MD, Tigerhall, Glints and Ninja Van. Submit a pitch via the ‘Request for funding’ form."
   },
   "VC-Fonds plus eigene Accelerator-Programme in vielen US-Städten (u. a. NYC, Boston, Chicago, LA). 56 Portfolio-Firmen, 130 Accelerator-Firmen. 2026 in die ImpactAssets 50 aufgenommen.": {
     "en": "VC funds plus its own accelerator programmes in many US cities (including NYC, Boston, Chicago and LA). 56 portfolio companies, 130 accelerator companies. Included in the ImpactAssets 50 in 2026.",

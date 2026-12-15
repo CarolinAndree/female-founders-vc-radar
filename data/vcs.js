@@ -235,6 +235,23 @@ window.VC_DATA = [
     description: "Benannt nach Ada Lovelace. Investiert in europäische Gründer:innen."
   },
   {
+    id: "conduit-impact-fund",
+    name: "Conduit EIS Impact Fund",
+    website: "https://www.theconduitconnect.com/fund",
+    contactUrl: "https://www.theconduitconnect.com/for-founders",
+    region: "Europa", country: "Großbritannien", city: "London",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Britische Impact-Startups von Seed bis Series A, die für die EIS-Förderung infrage kommen. Sucht laut Website gezielt diverse Gründungsteams.",
+    quota: "Mindestens 47 % der Portfolio-Firmen mit mindestens einer Gründerin (19 von 40, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026). Der Fonds selbst nennt 42 % mit mindestens einer Gründerin (Impact Report 2024).",
+    stages: ["Seed", "Series A"],
+    ticket: "",
+    sectors: ["Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Bildung", "Arbeit, Care & Familie", "Software & Plattformen"],
+    fundSize: "",
+    email: "",
+    people: [{ name: "Eva-Maria Dimitriadis", role: "Managing Partner" }],
+    description: "EIS-Fonds aus dem Umfeld von The Conduit, seit 2021 aktiv, mit 8 bis 10 Investments pro Jahr. EIS-Fonds: Anleger:innen in Großbritannien bekommen Steuervorteile. Beteiligungen sind unter anderem Koru Kids, Perci Health, Better Nature und Unravel Health. Pitch über das Formular auf der Website."
+  },
+  {
     id: "wa4steam",
     name: "WA4STEAM: Women Angels for STEAM",
     website: "https://wa4steam.com/",
@@ -777,6 +794,23 @@ window.VC_DATA = [
     email: "info@scaleinvestors.com.au",
     people: [],
     description: "Australiens erster von Frauen geführter VC-Fonds für Gründerinnen."
+  },
+  {
+    id: "monks-hill",
+    name: "Monk's Hill Ventures",
+    website: "https://monkshill.com/",
+    contactUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdbdKw3uP6d0hTlA8PyFEf5pyqLgt6JEjqpkzE7UNHLm8YAOw/viewform",
+    region: "Asien-Pazifik", country: "Singapur", city: "",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Tech-Startups in Südostasien in Pre-Series A und Series A",
+    quota: "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 38, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Seed", "Series A"],
+    ticket: "",
+    sectors: ["Fintech", "Gesundheit", "Software & Plattformen", "Bildung", "Logistik & Lieferketten", "Klima & Energie"],
+    fundSize: "",
+    email: "",
+    people: [{ name: "Kuo-Yi Lim", role: "Managing Partner" }],
+    description: "VC-Fonds aus Singapur, der seit 2014 in Tech-Startups in Südostasien investiert. Beteiligungen sind unter anderem ELSA, Bot MD, Tigerhall, Glints und Ninja Van. Pitch über das Formular „Request for funding“."
   },
 
   // ───────────────────────── AFRIKA ─────────────────────────

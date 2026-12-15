@@ -63,6 +63,7 @@ window.GLOSSARY = {
       'Dänemark': 'Denmark',
       'Frankreich': 'France',
       'Schweden': 'Sweden',
+      'Singapur': 'Singapore',
       'EU': 'EU',
       'Großbritannien': 'United Kingdom',
       'Kanada': 'Canada',
