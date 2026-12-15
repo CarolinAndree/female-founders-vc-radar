@@ -17,7 +17,7 @@
 // Feste Branchenliste. Die englischen Namen kommen später aus dem Glossar.
 window.SECTORS = ["Branchenoffen", "Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Fintech", "Wirtschaftliche Teilhabe", "KI", "Deep Tech", "Software & Plattformen", "Consumer & Commerce", "Food & Landwirtschaft", "Industrie & Materialien", "Logistik & Lieferketten", "Biotechnologie", "Natur & Biodiversität", "Bildung", "Arbeit, Care & Familie", "Medien"];
 
-window.LAST_UPDATED = "2026-12-10";
+window.LAST_UPDATED = "2026-12-15";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -25,7 +25,7 @@ window.VC_DATA = [
     id: "auxxo",
     name: "Auxxo Female Catalyst Fund",
     website: "https://auxxo.de/",
-    contactUrl: "https://auxxo.de/contact",
+    contactUrl: "https://auxxo.de/get-funded/",
     region: "Deutschland", country: "Deutschland", city: "Berlin",
     type: "VC-Fonds", focus: "Nur Gründerinnen",
     criterion: "Mind. eine Gründerin mit ≥ 20 % der Gründeranteile",
@@ -125,7 +125,7 @@ window.VC_DATA = [
     id: "fund-f",
     name: "Fund F",
     website: "https://www.fund-f.com/",
-    contactUrl: "",
+    contactUrl: "https://form.fillout.com/t/1Xb2T8uBPCus",
     region: "Europa", country: "Österreich", city: "Wien",
     type: "VC-Fonds", focus: "Nur Gründerinnen",
     criterion: "Nur Teams mit mind. einer Co-Gründerin",
@@ -459,14 +459,14 @@ window.VC_DATA = [
     contactUrl: "https://womentecheurope.eu/active-calls/",
     region: "Europa", country: "EU", city: "",
     type: "Programm", focus: "Nur Gründerinnen",
-    criterion: "Deep-Tech-Startups mit Frau in Top-Position (CEO, CTO o. ä.)",
+    criterion: "Deep-Tech-Startups in der Frühphase: mind. eine (Mit-)Gründerin in der Geschäftsleitung (CEO, CTO o. ä.), Frauen halten zusammen mind. 25 % der Anteile",
     stages: ["Pre-Seed", "Seed"],
     ticket: "€ 75.000 Zuschuss (equity-free)",
     sectors: ["Deep Tech"],
     fundSize: "160 Grants bis 2028",
     email: "",
     people: [],
-    description: "Programm des European Innovation Council inkl. Mentoring & Coaching. Wöchentliche Cut-offs (dienstags 17 Uhr) bis voraussichtlich Sommer 2027. Fristen auf der offiziellen Seite prüfen."
+    description: "Programm des European Innovation Council inkl. Mentoring & Coaching. Zwei Stufen: erst Vorabcheck (wöchentlich, dienstags 17 Uhr Brüsseler Zeit), nur danach Einladung zum Vollantrag. Nächste Fristen Vollantrag: 14. Januar, 1. April und 8. Juli 2027, jeweils 17 Uhr Brüsseler Zeit. Fristen auf der offiziellen Seite prüfen."
   },
   {
     id: "founderland",
@@ -627,7 +627,7 @@ window.VC_DATA = [
     id: "how-women-invest",
     name: "How Women Invest",
     website: "https://www.howwomeninvest.com/",
-    contactUrl: "",
+    contactUrl: "https://www.howwomeninvest.com/pitch-us",
     region: "Nordamerika", country: "USA", city: "San Francisco",
     type: "VC-Fonds", focus: "Nur Gründerinnen",
     criterion: "High-Potential Female Founders",
@@ -635,7 +635,7 @@ window.VC_DATA = [
     ticket: "$ 100k bis 500k",
     sectors: ["Branchenoffen"],
     fundSize: "",
-    email: "investorrelations@howwomeninvest.com",
+    email: "",
     people: [],
     description: "Pitch über „Pitch Us“ auf der Website (E-Mail ist für LPs gedacht)."
   },
@@ -643,7 +643,7 @@ window.VC_DATA = [
     id: "golden-seeds",
     name: "Golden Seeds",
     website: "https://www.goldenseeds.com/",
-    contactUrl: "",
+    contactUrl: "https://www.goldenseeds.com/how-to-apply-for-funding",
     region: "Nordamerika", country: "USA", city: "New York",
     type: "Angel-Netzwerk", focus: "Nur Gründerinnen",
     criterion: "Women-led Startups",
@@ -653,13 +653,13 @@ window.VC_DATA = [
     fundSize: "",
     email: "",
     people: [],
-    description: "Großes Angel-Netzwerk in 28 US-Bundesstaaten und international."
+    description: "Großes Angel-Netzwerk in 28 US-Bundesstaaten und international. Bewerbungsgebühr 50 US-Dollar, nicht erstattbar."
   },
   {
     id: "astia",
     name: "Astia",
     website: "https://www.astia.org/",
-    contactUrl: "https://astia.my.site.com/connect/s/raiseapplication",
+    contactUrl: "https://www.astia.org/apply",
     region: "Nordamerika", country: "USA", city: "San Francisco",
     type: "Angel-Netzwerk", focus: "Nur Gründerinnen",
     criterion: "Pflicht: mind. eine Frau in Führungsposition mit Unternehmensanteilen",

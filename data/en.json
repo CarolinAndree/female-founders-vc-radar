@@ -431,9 +431,9 @@
     "en": "Deep tech at the pre-seed and seed stages, with a focus on Southern Europe and, selectively, the rest of Europe. Key areas include applied science, digital transformation, and climate and marine technology.",
     "deepl": "Deep tech at the pre-seed and seed stages, with a focus on Southern Europe and, to a limited extent, the rest of Europe. Key areas include applied science, digital transformation, and climate and marine technology."
   },
-  "Deep-Tech-Startups mit Frau in Top-Position (CEO, CTO o. ä.)": {
-    "en": "Deep-tech start-ups with a woman in a top position (CEO, CTO or similar)",
-    "deepl": "Deep-tech start-ups with a woman in a top position (CEO, CTO or similar)"
+  "Deep-Tech-Startups in der Frühphase: mind. eine (Mit-)Gründerin in der Geschäftsleitung (CEO, CTO o. ä.), Frauen halten zusammen mind. 25 % der Anteile": {
+    "en": "Early-stage deep-tech start-ups: at least one woman founder or co-founder in top management (CEO, CTO or similar), women collectively hold at least 25% of shares",
+    "deepl": "Early-stage deep-tech start-ups: at least one (co-)female founder on the executive board (CEO, CTO or similar); women must collectively hold at least 25% of the shares"
   },
   "Deep-Tech-Team mit mind. einer aktiven Gründerin mit ≥ 10 % Anteil": {
     "en": "A deep-tech team with at least one active female founder holding a stake of ≥ 10%",
@@ -711,9 +711,9 @@
     "en": "Grants of $30,000 to $100,000 + a fellowship",
     "deepl": "Grants of $30,000 to $100,000 + a fellowship"
   },
-  "Großes Angel-Netzwerk in 28 US-Bundesstaaten und international.": {
-    "en": "Extensive angel network spanning 28 US states and internationally.",
-    "deepl": "Extensive angel network spanning 28 US states and internationally."
+  "Großes Angel-Netzwerk in 28 US-Bundesstaaten und international. Bewerbungsgebühr 50 US-Dollar, nicht erstattbar.": {
+    "en": "Extensive angel network spanning 28 US states and internationally. Application fee: US$50, non-refundable.",
+    "deepl": "Extensive angel networks spanning 28 US states and internationally. Application fee: US$50, non-refundable."
   },
   "größter US-Fonds für Frauen in Tech (laut eigener Angabe)": {
     "en": "largest US fund for women in tech (according to its own figures)",
@@ -1151,9 +1151,9 @@
     "en": "Programme",
     "deepl": "programme"
   },
-  "Programm des European Innovation Council inkl. Mentoring & Coaching. Wöchentliche Cut-offs (dienstags 17 Uhr) bis voraussichtlich Sommer 2027. Fristen auf der offiziellen Seite prüfen.": {
-    "en": "European Innovation Council programme, including mentoring and coaching. Weekly cut-off dates (Tuesdays at 5.00 pm) until, provisionally, summer 2027. Please check the official website for deadlines.",
-    "deepl": "European Innovation Council programme, including mentoring and coaching. Weekly cut-off dates (Tuesdays at 5.00 pm) until, provisionally, summer 2027. Please check the official website for deadlines."
+  "Programm des European Innovation Council inkl. Mentoring & Coaching. Zwei Stufen: erst Vorabcheck (wöchentlich, dienstags 17 Uhr Brüsseler Zeit), nur danach Einladung zum Vollantrag. Nächste Fristen Vollantrag: 14. Januar, 1. April und 8. Juli 2027, jeweils 17 Uhr Brüsseler Zeit. Fristen auf der offiziellen Seite prüfen.": {
+    "en": "European Innovation Council programme, including mentoring and coaching. Two stages: first an eligibility check (weekly, Tuesdays at 5 pm Brussels time), then a full proposal by invitation only. Next full proposal deadlines: 14 January, 1 April and 8 July 2027, 5 pm Brussels time. Please check the official website for deadlines.",
+    "deepl": "European Innovation Council programme, including mentoring and coaching. Two stages: first, a preliminary check (weekly, on Tuesdays at 5.00 pm Brussels time); only then will you be invited to submit a full application. Upcoming deadlines for full applications: 14 January, 1 April and 8 July 2027, at 5.00 pm Brussels time on each date. Please check the official website for deadlines."
   },
   "Programme, Syndikat und Pitch für female-founded Startups": {
     "en": "Programmes, syndicate and pitch for female-founded start-ups",
