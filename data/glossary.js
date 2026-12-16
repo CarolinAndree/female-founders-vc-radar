@@ -81,6 +81,7 @@ window.GLOSSARY = {
     },
     city: {
       'Berlin': 'Berlin',
+      'Essen': 'Essen',
       'München': 'Munich',
       'Wien': 'Vienna',
       'Kopenhagen': 'Copenhagen',

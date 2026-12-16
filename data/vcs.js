@@ -119,6 +119,26 @@ window.VC_DATA = [
     ],
     description: "First-Check-Investor für technische Gründungsteams in Biologie, Food und Industrie. Pitch über das Formular auf der Website."
   },
+  {
+    id: "leanox",
+    name: "Leanox Impact Capital",
+    website: "https://www.leanox.eu/",
+    contactUrl: "https://docs.google.com/forms/d/e/1FAIpQLScydiNn_xP06hoUih0IDyttUt-hPEBLhiP7I-d44SKRSgsI1A/viewform",
+    region: "Deutschland", country: "Deutschland", city: "Essen",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Europäische Impact-Startups, die im Kern ein ökologisches oder soziales Problem lösen, vor allem aus Klima, Gesundheit sowie Food & Landwirtschaft. Laut Website will der Fonds zur Hälfte in Gründerinnen investieren.",
+    quota: "Mindestens 60 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 10, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed", "Series A"],
+    ticket: "€ 100k bis 1 Mio.",
+    sectors: ["Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Food & Landwirtschaft"],
+    fundSize: "",
+    email: "hello@leanox.eu",
+    people: [
+      { name: "Paulina Jänsch", role: "Founding Partner & Managing Director" },
+      { name: "Thore Vogel", role: "Founding Partner" }
+    ],
+    description: "Impact-VC aus Essen, getragen von Family Offices und geführt von Unternehmer:innen. Beteiligungen sind unter anderem Dr. Vivien Karl, theblood, WeDoSolar und Väcka. Pitch über das Formular auf der Website."
+  },
 
   // ───────────────────────── EUROPA ─────────────────────────
   {
@@ -259,7 +279,7 @@ window.VC_DATA = [
     region: "Europa", country: "Großbritannien", city: "London",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Britische Startups in Pre-Seed und Seed, die Arbeit für Menschen in schlecht bezahlten und unsicheren Jobs verbessern: Lohn, Aufstieg, Mitsprache und Gesundheit",
-    quota: "Mindestens 54 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 11, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 54 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 11, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "£ 75k bis 200k",
     sectors: ["Arbeit, Care & Familie", "Wirtschaftliche Teilhabe", "Bildung", "Software & Plattformen"],
@@ -368,7 +388,7 @@ window.VC_DATA = [
     region: "Europa", country: "Island", city: "Reykjavík",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Seed und frühe Phase bei Tech-Startups in den nordischen Ländern, mit Büros in Reykjavík, Kopenhagen und Stockholm. Laut Website sieht der Fonds in der Gender-Lücke eine ungenutzte Investment-Chance.",
-    quota: "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (11 von 35, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (11 von 35, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Seed", "Series A"],
     ticket: "€ 200k bis 2 Mio. (Erstinvestment)",
     sectors: ["Software & Plattformen", "KI", "Gesundheit", "Fintech", "Klima & Energie"],
@@ -389,7 +409,7 @@ window.VC_DATA = [
     region: "Europa", country: "Finnland", city: "Helsinki",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Frühphasen-Startups mit Deep Tech für Ernährung und Landwirtschaft, mit Sitz in Nordeuropa, vor allem in den nordischen und baltischen Ländern",
-    quota: "Mindestens 38 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 21, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 38 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 21, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "",
     sectors: ["Food & Landwirtschaft", "Deep Tech", "Biotechnologie", "Klima & Energie"],
@@ -412,7 +432,7 @@ window.VC_DATA = [
     region: "Europa", country: "Portugal", city: "Lissabon",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Deep Tech in Pre-Seed und Seed, mit Fokus auf Südeuropa und gezielt im übrigen Europa. Schwerpunkte sind angewandte Wissenschaft, digitale Transformation sowie Klima- und Meerestechnik.",
-    quota: "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (18 von 60, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (18 von 60, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Pre-Seed", "Seed"],
     ticket: "Erstinvestment bis € 2,5 Mio.",
     sectors: ["Deep Tech", "KI", "Klima & Energie", "Natur & Biodiversität", "Biotechnologie"],
@@ -820,7 +840,7 @@ window.VC_DATA = [
     region: "Asien-Pazifik", country: "Singapur", city: "",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "Tech-Startups in Südostasien in Pre-Series A und Series A",
-    quota: "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 38, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026)",
+    quota: "Mindestens 31 % der Portfolio-Firmen mit mindestens einer Gründerin (12 von 38, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
     stages: ["Seed", "Series A"],
     ticket: "",
     sectors: ["Fintech", "Gesundheit", "Software & Plattformen", "Bildung", "Logistik & Lieferketten", "Klima & Energie"],
