@@ -265,7 +265,7 @@ window.VC_DATA = [
     region: "Europa", country: "Großbritannien", city: "London",
     type: "VC-Fonds", focus: "Gründerinnen-Quote",
     criterion: "„Inclusive VC“, sucht gezielt übersehene Gründer:innen",
-    quota: "Mindestens 33 % der Portfolio-Firmen mit einer Frau als CEO (19 von 56, eigene Zählung, Stand Dezember 2026). Ada selbst nennt 48 % mit Gründerin (Ankündigung Fonds II, 2024).",
+    quota: "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (17 von 56, eigene Zählung, Stand Dezember 2026). Ada selbst nennt 48 % mit Gründerin (Ankündigung Fonds II, 2024).",
     stages: ["Pre-Seed"],
     ticket: "£ 250k bis 1 Mio.",
     sectors: ["Klima & Energie", "Gesundheit", "Wirtschaftliche Teilhabe"],

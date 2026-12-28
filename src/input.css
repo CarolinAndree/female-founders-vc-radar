@@ -86,6 +86,8 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .ab-label { @apply font-mono text-[11px] uppercase tracking-[0.12em] text-ink/65; }
   .ab-title { @apply mt-6 text-[56px] font-extrabold leading-[0.85] tracking-[-0.05em] sm:text-[112px] lg:text-[176px]; }
   .ab-lead { @apply text-2xl font-medium leading-tight tracking-tight sm:text-4xl; text-wrap: pretty; }
+  .ab-stand { @apply mt-8 text-sm text-ink/70; font-variant-numeric: tabular-nums; }
+  .ab-strich { @apply mx-2 text-ink/40; }
   .ab-text { @apply max-w-2xl leading-relaxed text-ink/75; }
   .ab-src { @apply mt-3 max-w-2xl text-xs text-ink/65; }
   .ab-link { @apply underline underline-offset-4 hover:text-accent; }

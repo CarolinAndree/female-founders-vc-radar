@@ -827,6 +827,10 @@
     "en": "Switch between light and dark mode",
     "deepl": "Switch between light and dark mode"
   },
+  "Herausgeberin Carolin Andree": {
+    "en": "Editor Carolin Andree",
+    "deepl": "Editor: Carolin Andree"
+  },
   "Hi, ich bin Carolin. Ich habe selbst ein Startup in einem diversen Team mitaufgebaut und erfolgreich verkauft. Heute berate ich Startups in der Pre-Seed- und Seed-Phase. Diesen Radar habe ich gebaut, damit Gründerinnen schneller die Investor:innen finden, die wirklich in sie investieren. Du kennst einen Fonds, der fehlt, oder bist selbst Expertin? Dann schreib mir gern auf LinkedIn.": {
     "en": "Hi, I’m Carolin. I’ve helped build and successfully sold a start-up as part of a diverse team. Today, I advise start-ups in the pre-seed and seed stages. I’ve created this radar to help female founders find investors who are genuinely willing to invest in them more quickly. Do you know of a fund that’s missing, or are you a woman expert yourself? If so, please feel free to message me on LinkedIn.",
     "deepl": "Hi, I’m Carolin. I’ve helped build and successfully sold a start-up as part of a diverse team. Today, I advise start-ups in the pre-seed and seed stages. I’ve created this radar to help female founders find investors who are genuinely willing to invest in them more quickly. Do you know of a fund that’s missing, or are you a woman expert yourself? If so, please feel free to message me on LinkedIn."
@@ -1055,6 +1059,10 @@
     "en": "At least 30% of the portfolio companies have at least one female founder (14 out of 46, based on our own count, as of December 2026)",
     "deepl": "At least 30% of the portfolio companies have at least one female founder (14 out of 46, based on our own count, as of December 2026)"
   },
+  "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (17 von 56, eigene Zählung, Stand Dezember 2026). Ada selbst nennt 48 % mit Gründerin (Ankündigung Fonds II, 2024).": {
+    "en": "At least 30% of the portfolio companies have at least one female founder (17 out of 56, based on our own count, as of December 2026). Ada itself reports a figure of 48% with a female founder (Fund II announcement, 2024).",
+    "deepl": "At least 30% of the portfolio companies have at least one female founder (17 out of 56, based on our own count, as of December 2026). Ada itself reports a figure of 48% with a female founder (Fund II announcement, 2024)."
+  },
   "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (18 von 60, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 30% of the portfolio companies have at least one female founder (18 out of 60, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 30% of the portfolio companies have at least one female founder (18 out of 60, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
@@ -1082,10 +1090,6 @@
   "Mindestens 32 % der Portfolio-Firmen mit mindestens einer Gründerin (9 von 28, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 32% of the portfolio companies have at least one female founder (9 out of 28, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 32% of the portfolio companies have at least one female founder (9 out of 28, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
-  },
-  "Mindestens 33 % der Portfolio-Firmen mit einer Frau als CEO (19 von 56, eigene Zählung, Stand Dezember 2026). Ada selbst nennt 48 % mit Gründerin (Ankündigung Fonds II, 2024).": {
-    "en": "At least 33% of the portfolio companies have a female CEO (19 out of 56, according to our own count, as of December 2026). Ada itself reports a figure of 48% with a female founder (Fund II announcement, 2024).",
-    "deepl": "At least 33% of the portfolio companies have a female CEO (19 out of 56, according to our own count, as of December 2026). Ada itself reports a figure of 48% with a female founder (Fund II announcement, 2024)."
   },
   "Mindestens 34 % der Portfolio-Firmen mit mindestens einer Gründerin (28 von 81, eigene Zählung: Firmen laut Portfolio-Seite, Gründerinnen laut Websites der Firmen und Presse, Stand Dezember 2026). Bei den Investments seit 2024 sind es 12 von 45.": {
     "en": "At least 34% of the portfolio companies have at least one female founder (28 out of 81, based on our own count: companies as listed on the portfolio page; female founders as reported on the companies’ websites and in the press, as of December 2026). Of the investments made since 2024, the figure is 12 out of 45.",
@@ -1242,6 +1246,10 @@
   "Pan-europäischer Fonds aus Paris, gegründet von der Unternehmerin Tatiana Jama, entstanden aus der Initiative Sista gegen die Finanzierungslücke bei Gründerinnen. Investiert in Raumfahrt, KI, Energie, Gesundheit und Industrie. Alle 16 Portfolio-Firmen haben mindestens eine Gründerin (eigene Zählung, Stand Dezember 2026), darunter The Exploration Company.": {
     "en": "A pan-European fund based in Paris, founded by entrepreneur Tatiana Jama, which emerged from the Sista initiative to tackle the funding gap faced by female founders. It invests in space, AI, energy, healthcare and industry. All 16 portfolio companies have at least one female founder (our own count, as of December 2026), including The Exploration Company.",
     "deepl": "A pan-European fund based in Paris, founded by entrepreneur Tatiana Jama, which emerged from the Sista initiative to tackle the funding gap faced by female founders. It invests in space, AI, energy, healthcare and industry. All 16 portfolio companies have at least one female founder (our own count, as of December 2026), including The Exploration Company."
+  },
+  "Passende Investor:innen finden": {
+    "en": "Find suitable investors",
+    "deepl": "Find suitable investors"
   },
   "Pflege": {
     "en": "Upkeep",
@@ -1551,9 +1559,9 @@
     "en": "Anyone setting up, financing or selling a business needs women lawyers, notaries and advisers. There are few of them. Only those who have given their consent are accepted.",
     "deepl": "Anyone setting up, financing or selling a business needs female solicitors, notaries and advisers. There are few of them. Only those who have given their consent are accepted."
   },
-  "Wer in Gründerinnen investiert, an einem Ort: kuratiert, öffentlich belegt und laufend gepflegt.": {
-    "en": "A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated.",
-    "deepl": "A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated."
+  "Wer in Gründerinnen investiert, an einem Ort: kuratiert, öffentlich belegt und laufend gepflegt": {
+    "en": "A one-stop shop for those investing in female founders: curated, publicly documented and regularly updated",
+    "deepl": "A one-stop shop for those investing in female founders: curated, publicly documented and continuously updated"
   },
   "Wer kaum Gründerinnen kennt, plant seltener selbst eine Gründung. Viele Frauen entscheiden sich deshalb später dafür, oft erst nach den ersten Berufsjahren.": {
     "en": "People who know very few female founders are less likely to plan to start a business themselves. Many women therefore decide to do so later on, often only after their first few years in the workforce.",
