@@ -112,6 +112,37 @@ for (const d of vcs) {
   });
 }
 
+// ─── Weltkarte ───
+// Jeder Fonds steht auf der Karte der Startseite oder ausdrücklich in der Liste „ohnePunkt“ (data/orte.js).
+{
+  const K = loadData('data/orte.js').KARTE;
+  const datei = 'data/orte.js';
+  const benutzt = new Set();
+  for (const d of vcs) {
+    const w = 'Weltkarte, Fonds ' + d.id;
+    const fehlt = K.orteVon(d).filter(o => !Object.hasOwn(K.orte, o));
+    if (K.ohnePunkt.includes(d.id)) {
+      if (!fehlt.length) fail(w, 'steht in „ohnePunkt“, hat aber einen Ort mit Koordinaten. Aus „ohnePunkt“ entfernen');
+      continue;
+    }
+    K.orteVon(d).forEach(o => benutzt.add(o));
+    for (const o of fehlt) {
+      if (filled(d.city)) fail(w, '„' + o + '“ fehlt auf der Karte. Koordinaten in ' + datei + ' unter „orte“ eintragen');
+      else fail(w, 'hat keine Stadt. Stadt ergänzen oder, wenn es keinen festen Ort gibt, die id in ' + datei + ' unter „ohnePunkt“ eintragen');
+    }
+  }
+  for (const [name, [laenge, breite, ausschnitt, seite]] of Object.entries(K.orte)) {
+    const w = 'Weltkarte, Ort ' + name;
+    if (!benutzt.has(name)) fail(w, 'wird von keinem Fonds mehr benutzt, aus ' + datei + ' entfernen');
+    if (!['r', 'l', 'o', 'u'].includes(seite)) fail(w, 'Seite der Beschriftung muss r, l, o oder u sein');
+    const a = ausschnitt !== 'welt' && K.ausschnitte[ausschnitt];
+    if (!a) { fail(w, 'unbekannter Ausschnitt „' + ausschnitt + '“'); continue; }
+    const hoehe = K.y(breite);
+    if (!(laenge >= a[0] && laenge <= a[1] && hoehe >= a[2] && hoehe <= a[3])) fail(w, 'liegt außerhalb des Ausschnitts „' + ausschnitt + '“. Längen- und Breitengrad vertauscht?');
+  }
+  for (const id of K.ohnePunkt) if (!vcs.some(d => d.id === id)) fail('Weltkarte, ohnePunkt', '„' + id + '“ gibt es nicht mehr, aus ' + datei + ' entfernen');
+}
+
 // ─── Expertinnen ───
 const ex = loadData('data/experts.js');
 const experts = ex.EXPERT_DATA;

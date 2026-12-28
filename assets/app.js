@@ -107,15 +107,12 @@
   // Kachel an/aus, passend zu den Zahlen aus scripts/prerender.js
   const QUOTA = 'Gründerinnen-Quote';
   function statActive(k) {
-    return { exclusive: state.flags.exclusive, email: state.flags.email,
-      quota: $('fFocus').value === QUOTA, preseed: $('fStage').value === 'Pre-Seed' }[k] || false;
+    return { exclusive: state.flags.exclusive, quota: $('fFocus').value === QUOTA }[k] || false;
   }
   function stat(k) {
     if (k === 'all') return resetFilters(), $('dirTitle').scrollIntoView();
     if (k === 'exclusive') { state.flags.exclusive = !state.flags.exclusive; if (state.flags.exclusive) $('fFocus').value = 'ALL'; }
     if (k === 'quota') { $('fFocus').value = $('fFocus').value === QUOTA ? 'ALL' : QUOTA; state.flags.exclusive = false; }
-    if (k === 'preseed') $('fStage').value = $('fStage').value === 'Pre-Seed' ? 'ALL' : 'Pre-Seed';
-    if (k === 'email') state.flags.email = !state.flags.email;
     render();
     if (statActive(k)) $('dirTitle').scrollIntoView();
   }
@@ -203,7 +200,12 @@
 
   render();
   openFromHash(state.open);
-  window.addEventListener('hashchange', () => openFromHash(state.open));
+  // Klick im Namensband oder auf der Karte: Ist der Eintrag gerade weggefiltert, erst die Filter zurücksetzen
+  window.addEventListener('hashchange', () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (DATA.some(d => d.id === id) && !document.querySelector('tr[data-toggle="' + CSS.escape(id) + '"]')) resetFilters();
+    openFromHash(state.open);
+  });
 
   // „Der Radar in Zahlen“: Die Zahlen zählen hoch, sobald der Bereich ins Bild kommt (einmal, leicht versetzt).
   // Die richtigen Zahlen stehen schon im HTML (für Suchmaschinen und ohne JavaScript). Bei „Bewegung reduzieren“ passiert nichts.

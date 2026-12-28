@@ -6,7 +6,7 @@
 
 [Live ansehen](https://gruenderinnen-radar.de/)
 
-![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-47-111111)
+![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-51-111111)
 ![Cookies](https://img.shields.io/badge/Cookies-keine-111111)
 ![Tracking](https://img.shields.io/badge/Tracking-keins-111111)
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-e2231a)
@@ -89,6 +89,7 @@ Regeln für Einträge:
 - **Art:** `VC-Fonds` · `Angel-Netzwerk` · `Programm`
 - **Branchen:** nur aus der festen Liste `SECTORS` oben in `data/vcs.js`, wichtigste zuerst.
 - **Neue feste Werte** (Branche, Land, Stadt, Rolle) brauchen eine englische Entsprechung in [`data/glossary.js`](data/glossary.js). `npm run check` meldet, was fehlt.
+- **Weltkarte:** Ein Fonds in einer Stadt, die schon auf der Karte ist, erscheint dort automatisch. Eine neue Stadt braucht Koordinaten in [`data/orte.js`](data/orte.js). Hat ein Fonds keinen festen Ort (z. B. „USA“ oder „Weltweit“), kommt seine `id` dort in die Liste `ohnePunkt`. `npm run check` bricht ab, solange ein Fonds weder auf der Karte noch in dieser Liste steht.
 
 Geplant: **Aktivität pro Eintrag belegen.** Die 18-Monate-Regel ist bisher nicht in den Daten festgehalten. Vorgesehen sind zwei neue Felder je Eintrag: Datum des letzten Belegs (Neuinvestition oder offene Ausschreibung) und der Link dazu. `npm run check` soll dann warnen, sobald ein Beleg älter als 18 Monate ist, damit der Eintrag geprüft und gegebenenfalls entfernt wird. Dafür müssen alle Einträge einmal nachrecherchiert werden.
 
@@ -118,6 +119,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 ├── robots.txt          Hinweis für Suchmaschinen
 ├── sitemap.xml         Seitenliste für Google & Bing (Datum setzt der Build aus LAST_UPDATED)
 ├── data/vcs.js         Alle Fonds & Programme (hier pflegen)
+├── data/orte.js        Koordinaten für die Weltkarte und Einträge ohne festen Ort
 ├── data/experts.js     Expertinnen (nur mit Einwilligung)
 ├── data/glossary.js    Glossar Deutsch → Englisch (feste Begriffe, für die englische Fassung)
 ├── data/en.json        Englische Übersetzungen (erzeugt von npm run build, von Hand verbesserbar)
@@ -126,6 +128,8 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── render.js       Zeichnet Einträge aus den Daten (Browser und Build)
 │   ├── common.js       Seiten-Helfer (Filter-Chips, Sortierung, Kopieren, Hell/Dunkel, roter Lese-Fortschritt, Einblenden beim Scrollen)
 │   ├── app.js          Logik Kapital-Radar (Filter, Suche, Sortierung, Export)
+│   ├── karte.js        Startseite: Namensband und Weltkarte
+│   ├── welt.js         Landpunkte der Weltkarte (Natural Earth, gemeinfrei)
 │   ├── expertinnen.js  Logik Expertinnen-Seite
 │   ├── theme.js        Hell/Dunkel nach Systemeinstellung
 │   ├── ueber.js        Über-Seite: große Nummer bei „Warum“
@@ -151,9 +155,9 @@ npm run build
 `npm run build` macht fünf Dinge:
 
 1. **Neue Texte übersetzen** (`scripts/translate.js`, siehe [Englische Fassung](#englische-fassung)). Ohne neue Texte passiert hier nichts.
-2. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag. Außerdem warnt die Prüfung (ohne abzubrechen), wenn `index.html` komprimiert größer als 60 KB wird.
+2. **Daten prüfen** (`scripts/check.js`, auch einzeln mit `npm run check`): eindeutige IDs, gültige https-Links und E-Mails, keine doppelten Fonds, Pflichtfelder, erlaubte Werte, jeder Fonds auf der Weltkarte oder bewusst ohne Punkt, keine langen Gedankenstriche, keine Dealroom-Links. Bei einem Fehler bricht der Build ab und nennt den Eintrag. Außerdem warnt die Prüfung (ohne abzubrechen), wenn `index.html` komprimiert größer als 60 KB wird.
 3. **CSS bauen** (Tailwind) nach `assets/app.css`.
-4. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html`, zählt die Kennzahlen für „Der Radar in Zahlen“ auf der Startseite (jede Kachel ist zugleich ein Filter) und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html` das Änderungsdatum in `sitemap.xml` und die Anzahl im Badge oben in dieser README, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
+4. **Vorrendern** (`scripts/prerender.js`): schreibt alle Einträge als fertiges HTML in `index.html` und `expertinnen.html`, zählt die Kennzahlen für „Der Radar in Zahlen“ auf der Startseite (jede Zahl ist zugleich ein Filter), die Namen für das Namensband und das Stand-Datum in alle drei Hauptseiten (auch in den Footer), dazu die strukturierten Daten für Suchmaschinen (JSON-LD, nur Fonds, keine Expertinnen) in `index.html` und `ueber.html` das Änderungsdatum in `sitemap.xml` und die Anzahl im Badge oben in dieser README, jeweils zwischen die Markierungen `<!-- prerender:… -->`. So sehen Suchmaschinen, KI-Crawler und Link-Vorschauen die Liste auch ohne JavaScript. Den Bereich zwischen den Markierungen nicht von Hand bearbeiten.
 5. **Versionsnummern setzen**: Jede eingebundene Datei bekommt `?v=` mit einem Fingerabdruck ihres Inhalts. Ändert sich eine Datei, ändert sich die Nummer, und Browser laden die neue Fassung statt einer zwischengespeicherten. Nichts von Hand ändern.
 
 Browser und Build nutzen dieselben Bausteine aus `assets/render.js`. Im Browser übernimmt danach JavaScript (Filter, Suche, Sortierung, Aufklappen, Export).

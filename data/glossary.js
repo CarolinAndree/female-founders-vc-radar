@@ -85,6 +85,8 @@ window.GLOSSARY = {
       'München': 'Munich',
       'Wien': 'Vienna',
       'Kopenhagen': 'Copenhagen',
+      'Malmö': 'Malmö',
+      'Kongens Lyngby': 'Kongens Lyngby',
       'Paris': 'Paris',
       'Stockholm': 'Stockholm',
       'London': 'London',

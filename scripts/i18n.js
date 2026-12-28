@@ -24,7 +24,7 @@ const PAGES = ['index.html', 'expertinnen.html', 'ueber.html'];
 // Dateiname der englischen Seite unter /en/ (wo er vom deutschen abweicht)
 const EN_NAME = { 'ueber.html': 'about.html', 'expertinnen.html': 'experts.html' };
 const enName = file => EN_NAME[file] || file;
-const JS_FILES = ['assets/render.js', 'assets/common.js', 'assets/app.js', 'assets/expertinnen.js', 'scripts/prerender.js'];
+const JS_FILES = ['assets/render.js', 'assets/common.js', 'assets/app.js', 'assets/karte.js', 'assets/expertinnen.js', 'scripts/prerender.js'];
 const EN_FILE = path.join(root, 'data/en.json');
 
 function loadData(file) {

@@ -103,6 +103,10 @@
     "en": "$500k to 750k",
     "deepl": "$500k to 750k"
   },
+  "$ 6 Mio. zusätzlich (2026)": {
+    "en": "An additional $6 million (2026)",
+    "deepl": "An additional $6 million (2026)"
+  },
   "$ 60 Mio. (2024)": {
     "en": "$60 million (2024)",
     "deepl": "$60 million (2024)"
@@ -119,6 +123,10 @@
     "en": "£75k to 200k",
     "deepl": "£75k to 200k"
   },
+  "€ 0,5 bis 2 Mio.": {
+    "en": "€0.5 to 2 million",
+    "deepl": "€0.5 to 2 million"
+  },
   "€ 0,5 bis 3 Mio. Erstinvestment, bis zu € 8 Mio. insgesamt": {
     "en": "€0.5 to 3 million initial investment, up to €8 million in total",
     "deepl": "€0.5 to 3 million initial investment, up to €8 million in total"
@@ -130,6 +138,10 @@
   "€ 100 Mio. (2022)": {
     "en": "€100 million (2022)",
     "deepl": "€100 million (2022)"
+  },
+  "€ 100 Mio. (2025)": {
+    "en": "€100 million (2025)",
+    "deepl": "€100 million (2025)"
   },
   "€ 100 Mio. verwaltetes Vermögen; Fonds III über € 50 Mio. First Close (2026)": {
     "en": "€100 million in assets under management; Fund III with a first close of over €50 million (2026)",
@@ -155,6 +167,10 @@
     "en": "€28 million (oversubscribed, 2025)",
     "deepl": "€28 million (oversubscribed, 2025)"
   },
+  "€ 3 bis 5 Mio.": {
+    "en": "€3 to 5 million",
+    "deepl": "€3 to 5 million"
+  },
   "€ 500k bis 2,5 Mio.": {
     "en": "€500k to 2.5 million",
     "deepl": "€500k to 2.5 million"
@@ -166,6 +182,10 @@
   "€ 50k bis 5 Mio.": {
     "en": "€50k to 5 million",
     "deepl": "€50k to 5 million"
+  },
+  "€ 60 Mio. (2025)": {
+    "en": "€60 million (2025)",
+    "deepl": "€60 million (2025)"
   },
   "€ 70 Mio.": {
     "en": "€70 million",
@@ -251,17 +271,21 @@
     "en": "Accelerator, funding programme or grant, usually without equity participation",
     "deepl": "Accelerator, funding programme or grant, usually without equity participation"
   },
+  "Afrika": {
+    "en": "Africa",
+    "deepl": "Africa"
+  },
   "Alle": {
     "en": "All",
     "deepl": "All"
   },
-  "Alle anzeigen": {
-    "en": "Show all",
-    "deepl": "Show all"
-  },
   "Alle Filter zurücksetzen": {
     "en": "Reset all filters",
     "deepl": "Reset all filters"
+  },
+  "Alle Fonds und Programme": {
+    "en": "All funds and programmes",
+    "deepl": "All funds and programmes"
   },
   "Alle Länder": {
     "en": "All countries",
@@ -310,6 +334,10 @@
   "Art": {
     "en": "Type",
     "deepl": "Type"
+  },
+  "Asien-Pazifik": {
+    "en": "Asia-Pacific",
+    "deepl": "Asia-Pacific"
   },
   "Auch in London präsent, interessant für europäische Gründerinnen.": {
     "en": "Also present in London; of interest to female founders across Europe.",
@@ -379,6 +407,10 @@
     "en": "Up to $20 million in initial investment",
     "deepl": "Up to $20 million in initial investment"
   },
+  "bis zu $ 200k": {
+    "en": "up to $200k",
+    "deepl": "up to $200k"
+  },
   "bis zu € 1 Mio., Lead oder Co-Lead": {
     "en": "up to €1 million, lead or co-lead",
     "deepl": "up to €1 million, lead or co-lead"
@@ -419,9 +451,17 @@
     "en": "Carolin Andree · Editor",
     "deepl": "Carolin Andree · Editor"
   },
+  "Climate-Tech-VC aus Malmö. Beteiligungen sind unter anderem Green-Got, Nala und Paebbl. Pitch über das Formular auf der Website.": {
+    "en": "Climate tech VC based in Malmö. Portfolio companies include Green-Got, Nala and Paebbl. Submit a pitch via the form on the website.",
+    "deepl": "Climate tech VC based in Malmö. Portfolio companies include Green-Got, Nala and Paebbl. Submit a pitch via the form on the website."
+  },
   "Consumer-Apps und KI-Infrastruktur, meist Lead bei Seed und Series A": {
     "en": "Consumer apps and AI infrastructure, usually leading seed and Series A rounds",
     "deepl": "Consumer apps and AI infrastructure, usually leading seed and Series A rounds"
+  },
+  "Consumer-Health-Startups mit wissenschaftlich fundierten Produkten und klaren ersten Markterfolgen. Schwerpunkt Series A und B, auch frühere und spätere Phasen möglich.": {
+    "en": "Consumer health start-ups with scientifically backed products and clear early traction. Focus on Series A and B; earlier and later stages are also possible.",
+    "deepl": "Consumer health start-ups with scientifically validated products and clear initial market success. Focus on Series A and B funding rounds, though earlier and later stages are also possible."
   },
   "Consumer-Tech und B2B-Software mit mindestens einer Frau im Gründungsteam": {
     "en": "Consumer tech and B2B software with at least one woman on the founding team",
@@ -446,6 +486,14 @@
   "Deep Tech in Pre-Seed und Seed, mit Fokus auf Südeuropa und gezielt im übrigen Europa. Schwerpunkte sind angewandte Wissenschaft, digitale Transformation sowie Klima- und Meerestechnik.": {
     "en": "Deep tech at the pre-seed and seed stages, with a focus on Southern Europe and, selectively, the rest of Europe. Key areas include applied science, digital transformation, and climate and marine technology.",
     "deepl": "Deep tech at the pre-seed and seed stages, with a focus on Southern Europe and, to a limited extent, the rest of Europe. Key areas include applied science, digital transformation, and climate and marine technology."
+  },
+  "Deep-Tech-Fonds auf dem Campus der Technischen Universität Dänemark. Beteiligungen sind unter anderem Cellugy, Measurelet und SisuSemi. Pitch über das Formular auf der Website.": {
+    "en": "Deep-tech fund based on the campus of the Technical University of Denmark. Portfolio companies include Cellugy, Measurelet and SisuSemi. Submit a pitch via the form on the website.",
+    "deepl": "Deep-tech fund based on the campus of the Technical University of Denmark. Portfolio companies include Cellugy, Measurelet and SisuSemi. Submit a pitch via the form on the website."
+  },
+  "Deep-Tech-Startups aus Wissenschaft und Technik in den nordischen Ländern, zum Beispiel in Energie, Materialien, Biotechnologie, Halbleitern und Raumfahrt": {
+    "en": "Deep-tech start-ups from the fields of science and technology in the Nordic countries, for example in energy, materials, biotechnology, semiconductors and space technology",
+    "deepl": "Deep-tech start-ups from the fields of science and technology in the Nordic countries, for example in energy, materials, biotechnology, semiconductors and space technology"
   },
   "Deep-Tech-Startups in der Frühphase: mind. eine (Mit-)Gründerin in der Geschäftsleitung (CEO, CTO o. ä.), Frauen halten zusammen mind. 25 % der Anteile": {
     "en": "Early-stage deep-tech start-ups: at least one woman founder or co-founder in top management (CEO, CTO or similar), women collectively hold at least 25% of shares",
@@ -687,6 +735,10 @@
     "en": "Fund II: €90 million",
     "deepl": "Fund II: €90 million"
   },
+  "Fund II: € 93 Mio. (2023)": {
+    "en": "Fund II: €93 million (2023)",
+    "deepl": "Fund II: €93 million (2023)"
+  },
   "Fund II: Ziel € 50 Mio.": {
     "en": "Fund II: Target €50 million",
     "deepl": "Fund II: Target €50 million"
@@ -763,7 +815,7 @@
     "en": "Women at universities and research institutions interested in starting a business (pre-start-up phase)",
     "deepl": "Women at universities and research institutions interested in starting a business (pre-start-up phase)"
   },
-  "haben eine öffentlich belegte Gründerinnen-Quote von mindestens 30 %.": {
+  "haben eine öffentlich belegte Gründerinnen-Quote von mindestens 30 %.": {
     "en": "have a publicly documented female founder share of at least 30%.",
     "deepl": "have a publicly documented female founder share of at least 30%."
   },
@@ -859,6 +911,10 @@
     "en": "Investment criterion",
     "deepl": "investment criterion"
   },
+  "Investmentprogramm von Flourish Ventures für Startups in ganz Afrika. Investiert selbst und begleitet die Firmen 18 Monate lang mit Mentoring und Coaching. Bewerbung das ganze Jahr über das Formular auf der Website.": {
+    "en": "Flourish Ventures’ investment programme for start-ups across Africa. It invests its own money and supports the companies for 18 months with mentoring and coaching. Apply all year round via the form on the website.",
+    "deepl": "Flourish Ventures’ investment programme for start-ups across Africa. The firm makes direct investments and supports the companies for 18 months through mentoring and coaching. Applications are accepted throughout the year via the form on the website."
+  },
   "Jährlicher Wettbewerb. Bewerbungsfenster bisher etwa Mitte April bis Mitte Juni.": {
     "en": "Annual competition. The application period has so far been from around mid-April to mid-June.",
     "deepl": "Annual competition. The application period has so far been from around mid-April to mid-June."
@@ -902,6 +958,10 @@
   "Kapitalarm von WomHub, einem panafrikanischen Netzwerk für Gründerinnen in MINT. Sitz auf Mauritius, investiert in ganz Afrika.": {
     "en": "A venture capital fund from WomHub, a pan-African network for female founders in STEM. Based in Mauritius, it invests across Africa.",
     "deepl": "A venture capital fund from WomHub, a pan-African network for female founders in STEM. Based in Mauritius, it invests across Africa."
+  },
+  "Kartenausschnitt": {
+    "en": "Map view",
+    "deepl": "Map extract"
   },
   "Keine passenden Einträge.": {
     "en": "No matching entries.",
@@ -991,6 +1051,10 @@
     "en": "At least one female founder holding ≥ 20% of the founder’s shares",
     "deepl": "At least one female founder holding ≥ 20% of the founder’s shares"
   },
+  "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 46, eigene Zählung, Stand Dezember 2026)": {
+    "en": "At least 30% of the portfolio companies have at least one female founder (14 out of 46, based on our own count, as of December 2026)",
+    "deepl": "At least 30% of the portfolio companies have at least one female founder (14 out of 46, based on our own count, as of December 2026)"
+  },
   "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (18 von 60, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 30% of the portfolio companies have at least one female founder (18 out of 60, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 30% of the portfolio companies have at least one female founder (18 out of 60, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
@@ -1039,13 +1103,25 @@
     "en": "At least 36% of portfolio companies have at least one female founder (8 out of 22, based on our own count, as of December 2026)",
     "deepl": "At least 36% of portfolio companies are with at least one female founder (8 out of 22, based on our own count, as of December 2026)"
   },
+  "Mindestens 37 % der Portfolio-Firmen mit mindestens einer Gründerin (3 von 8 Direktbeteiligungen, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
+    "en": "At least 37% of the portfolio companies have at least one female founder (3 out of 8 direct investments; based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
+    "deepl": "At least 37% of the portfolio companies have at least one female founder (3 out of 8 direct investments; based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
   "Mindestens 38 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 21, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 38% of the portfolio companies have at least one female founder (8 out of 21, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 38% of the portfolio companies have at least one female founder (8 out of 21, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
+  "Mindestens 42 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 14 öffentlich genannten Firmen, eigene Zählung, Stand Dezember 2026)": {
+    "en": "At least 42% of the portfolio companies have at least one female founder (6 out of 14 publicly named companies, based on our own count, as of December 2026)",
+    "deepl": "At least 42% of the portfolio companies have at least one female founder (6 out of 14 publicly named companies, based on our own count, as of December 2026)"
+  },
   "Mindestens 43 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 16, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 43% of the portfolio companies have at least one female founder (7 out of 16, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 43% of the portfolio companies have at least one female founder (7 out of 16, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
+  },
+  "Mindestens 44 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 18, eigene Zählung, Stand Dezember 2026)": {
+    "en": "At least 44% of the portfolio companies have at least one female founder (8 out of 18, based on our own count, as of December 2026)",
+    "deepl": "At least 44% of the portfolio companies have at least one female founder (8 out of 18, based on our own count, as of December 2026)"
   },
   "Mindestens 45 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 31, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 45% of the portfolio companies have at least one female founder (14 out of 31, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
@@ -1091,10 +1167,6 @@
     "en": "With an email address",
     "deepl": "By email"
   },
-  "Nach Region": {
-    "en": "By region",
-    "deepl": "By region"
-  },
   "Name &amp; Ort": {
     "en": "Name &amp; location",
     "deepl": "Name &amp; Town/City"
@@ -1107,6 +1179,14 @@
     "en": "Name, city, practice area",
     "deepl": "Name, town, practice area"
   },
+  "Namensband anhalten": {
+    "en": "Pause the scrolling names",
+    "deepl": "Hold the name tag"
+  },
+  "Namensband weiterlaufen lassen": {
+    "en": "Resume the scrolling names",
+    "deepl": "Keep the name tag running"
+  },
   "nicht veröffentlicht": {
     "en": "not published",
     "deepl": "unpublished"
@@ -1118,6 +1198,10 @@
   "Niederländische Community von über 550 Investorinnen, die gemeinsam in Gründerinnen investieren, einzeln oder über ein Paket. Pitch per E-Mail an die Adresse auf der Website.": {
     "en": "A Dutch community of over 550 female investors who invest collectively in female founders, either individually or via a package. Send your pitch by email to the address on the website.",
     "deepl": "A Dutch community of over 550 female investors who invest collectively in female founders, either individually or via a package. Send your pitch by email to the address on the website."
+  },
+  "Nordamerika": {
+    "en": "North America",
+    "deepl": "North America"
   },
   "Nordischer Impact-Investor, EIF-unterstützt. Investiert in Nordics & Europa, offen für alle Branchen, bevorzugt Klima, Gesundheit und FemTech, Bildung und finanzielle Teilhabe.": {
     "en": "Nordic impact investor, backed by the EIF. Invests in the Nordics and Europe; open to all sectors, with a preference for climate, health and FemTech, education and financial inclusion.",
@@ -1295,6 +1379,10 @@
     "en": "Location",
     "deepl": "Location"
   },
+  "Startups mit Software oder Hardware für den Klimaschutz und die Anpassung an den Klimawandel, in Europa und den USA": {
+    "en": "Start-ups developing software or hardware for climate protection and adaptation to climate change, in Europe and the USA",
+    "deepl": "Start-ups developing software or hardware for climate protection and adaptation to climate change, in Europe and the USA"
+  },
   "Suche": {
     "en": "Search",
     "deepl": "Search"
@@ -1310,6 +1398,10 @@
   "Teams aus überwiegend Gründerinnen erhalten im Schnitt rund 700.000&nbsp;€ weniger pro Investment, obwohl Gründerinnen im Schnitt besser ausgebildet sind. Der Radar zeigt, wer trotzdem in sie investiert.": {
     "en": "Teams with mostly female founders receive around €700,000 less per investment on average, even though female founders are on average better educated. The radar shows who invests in them anyway.",
     "deepl": "Teams made up predominantly of female founders receive, on average, around €700,000 less per investment, even though female founders are, on average, better educated. The radar shows who is investing in them despite this."
+  },
+  "Tech-Startups in Afrika mit lokalem Gründungsteam, erstem Produkt (MVP) und wenig oder keinem institutionellen Kapital": {
+    "en": "Tech start-ups in Africa with a local founding team, a first product (MVP) and little or no institutional capital",
+    "deepl": "Tech start-ups in Africa with a local founding team, a first product (MVP) and little or no institutional capital"
   },
   "Tech-Startups in Afrika, Ziel: 50 % des Fonds in von Frauen gegründete oder geführte Startups": {
     "en": "Tech start-ups in Africa: the aim is to allocate 50% of the fund to start-ups founded or led by women",
@@ -1366,6 +1458,10 @@
   "unter 10&nbsp;%": {
     "en": "less than 10%",
     "deepl": "less than 10%"
+  },
+  "VC für Consumer Health mit Büro in Berlin und Firmensitz in Karlsruhe, finanziert von der Schwabe-Gruppe. Investiert in wissenschaftlich fundierte Gesundheitsangebote für Verbraucher:innen. Beteiligungen sind unter anderem Ilant Health, Function Health und Meela. Pitch per E-Mail.": {
+    "en": "Consumer health VC with an office in Berlin and its registered office in Karlsruhe, funded by the Schwabe Group. Invests in scientifically backed health products and services for consumers. Portfolio companies include Ilant Health, Function Health and Meela. Pitch by email.",
+    "deepl": "A venture capital firm specialising in consumer health, with an office in Berlin and its headquarters in Karlsruhe, funded by the Schwabe Group. Invests in scientifically grounded health products and services for consumers. Portfolio companies include Ilant Health, Function Health and Meela. Please submit your pitch by email."
   },
   "VC-Fonds": {
     "en": "VC funds",
@@ -1474,6 +1570,10 @@
   "Wie lässt sich ein Fonds ansprechen?": {
     "en": "How can a fund be contacted?",
     "deepl": "How can you contact a fund?"
+  },
+  "Wo die Fonds sitzen": {
+    "en": "Where the funds are based",
+    "deepl": "Where the funds are based"
   },
   "Women-led Startups": {
     "en": "Start-ups led by women",

@@ -61,17 +61,11 @@ body { font-family: 'DM Sans', system-ui, sans-serif; background: rgb(var(--pape
   .entry.open { @apply max-md:border-ink; }
   .entry-detail { @apply border-b border-ink; }
   .detail-grid { @apply grid cursor-default grid-cols-12 gap-y-8 py-8 text-sm sm:gap-x-8; }
-  /* Der Radar in Zahlen: drei große Zahlen, nur feine senkrechte Linien dazwischen (auf dem Handy waagerecht), jede ein Filter */
-  .stats { @apply grid grid-cols-1 sm:grid-cols-3; }
-  .stat { @apply flex flex-col items-start border-t border-ink py-6 text-left first:border-t-0 first:pt-0 sm:border-l sm:border-t-0 sm:px-6 sm:py-0 sm:first:border-l-0 sm:first:pl-0 lg:px-8; }
-  .stat-pre { @apply mb-3 sm:mb-4; }
-  .stat-num { @apply text-[72px] font-extrabold leading-[0.8] tracking-[-0.05em] sm:text-[112px] lg:text-[160px]; font-variant-numeric: tabular-nums; }
-  .stat-text { @apply mt-4 max-w-[28ch] text-base leading-snug sm:mt-12 lg:mt-16; text-wrap: pretty; }
-  .stat-go { @apply label mt-3 sm:mt-4 underline-offset-4; }
-  .stats-more { @apply mt-10 space-y-3 border-t border-ink pt-5 text-sm; }
-  .stats-more > p { @apply flex flex-wrap items-baseline gap-x-4 gap-y-2; }
-  .stats-more .label { @apply w-28 shrink-0; }
-  .stats-chip { @apply px-1 underline-offset-4 hover:text-accent hover:underline; }
+  /* Der Radar in Zahlen: schmale Zeile unter der Weltkarte, nur feine senkrechte Linien dazwischen (auf dem Handy waagerecht), jede Zahl ein Filter */
+  .stats { @apply mt-10 grid grid-cols-1 border-t border-ink pt-6 sm:grid-cols-3; }
+  .stat { @apply grid grid-cols-[auto_1fr] items-center gap-x-4 border-t border-ink py-3.5 text-left first:border-t-0 first:pt-0 sm:border-l sm:border-t-0 sm:px-6 sm:py-0 sm:first:border-l-0 sm:first:pl-0 lg:px-8; }
+  .stat-num { @apply min-w-16 text-[44px] font-extrabold leading-none tracking-[-0.04em] md:text-[56px]; font-variant-numeric: tabular-nums; }
+  .stat-text { @apply max-w-[30ch] text-sm leading-snug; text-wrap: pretty; }
   /* Fragen & Antworten auf der Startseite: zum Aufklappen, getrennt durch feine Linien */
   .faq-section { @apply grid grid-cols-12 gap-x-8 gap-y-6 py-14 sm:py-20; }
   .faq-label { @apply col-span-12 lg:sticky lg:top-8 lg:col-span-3 lg:self-start; }
@@ -140,7 +134,6 @@ select.field option { background: rgb(var(--paper)); color: rgb(var(--ink)); }
 /* Große Zahlen: kein Invertieren, die Zahl wird rot */
 .stat.is-active { background: none; color: rgb(var(--ink)); }
 .stat:hover .stat-num, .stat.is-active .stat-num { color: rgb(var(--accent)); }
-.stat:hover .stat-go, .stat.is-active .stat-go { color: rgb(var(--ink)); text-decoration: underline; }
 
 /* Aufklapp-Zeichen der Fragen: + zu, − offen (ohne Standard-Dreieck) */
 .faq-sum::-webkit-details-marker { display: none; }
@@ -166,6 +159,67 @@ html.dark .ab-dark { --ink: 14 14 14; --paper: 236 235 230; --accent: 226 35 26;
 #dirTitle { scroll-margin-top: 1.25rem; } /* Luft unter der Kopfleiste, wenn der Pfeil zur Liste springt */
 @media (min-width: 640px) { .to-top:not([hidden]) { right: 2rem; bottom: 2rem; } }
 @media print { .to-top { display: none !important; } }
+
+/* Startseite: Namensband, läuft von selbst und hält an, wenn Maus oder Tastatur darauf stehen */
+.namen { display: flex; border-top: 1px solid rgb(var(--ink)); border-bottom: 1px solid rgb(var(--ink)); margin: 0 calc(50% - 50vw); overflow: hidden; }
+.namen-fenster { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(to left, transparent, #000 96px); mask-image: linear-gradient(to left, transparent, #000 96px); }
+.namen-lauf { display: flex; width: max-content; }
+.namen.laeuft .namen-lauf { animation: namen 260s linear infinite; }
+/* Ohne JavaScript oder bei „Bewegung reduzieren“ steht das Band und lässt sich von Hand schieben */
+.namen:not(.laeuft) .namen-fenster { overflow-x: auto; }
+.namen:not(.laeuft) .namen-stopp { display: none; }
+.namen.laeuft .namen-fenster:hover .namen-lauf, .namen.laeuft .namen-fenster:focus-within .namen-lauf, .namen.laeuft.steht .namen-lauf { animation-play-state: paused; }
+.namen ul { display: flex; flex: none; }
+.namen li { display: flex; align-items: center; flex: none; }
+.namen li::after { content: ''; width: 8px; height: 8px; background: rgb(var(--accent)); }
+.namen a { display: block; padding: 22px 28px; font-size: 28px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; white-space: nowrap; }
+.namen a:hover, .namen a:focus-visible { color: rgb(var(--accent)); }
+.namen a:focus-visible { outline-offset: -4px; }
+.namen-stopp { flex: none; width: 56px; display: grid; place-items: center; }
+.namen-stopp:hover { color: rgb(var(--accent)); }
+.namen-stopp:focus-visible { outline-offset: -4px; }
+.zeichen-start, .steht .zeichen-pause { display: none; }
+.steht .zeichen-start { display: inline; }
+@keyframes namen { to { transform: translateX(-50%); } }
+
+/* Weltkarte aus Punkten (assets/karte.js), ohne JavaScript ausgeblendet */
+html:not(.js) .karte, html:not(.js) .karte-kopf { display: none; }
+.karte-kopf { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; margin-bottom: 24px; }
+.karte-titel { font-size: 40px; font-weight: 700; line-height: 1.05; letter-spacing: -.02em; }
+.karte-regionen { display: flex; flex-wrap: wrap; gap: 8px; }
+.karte-regionen button { border: 1px solid rgb(var(--ink) / .4); padding: 6px 12px; font-size: 14px; font-weight: 500; }
+.karte-regionen button:hover { border-color: rgb(var(--ink)); }
+.karte-regionen button[aria-pressed=true] { background: rgb(var(--ink)); color: rgb(var(--paper)); border-color: rgb(var(--ink)); }
+.karte { position: relative; }
+.karte-flaeche { position: relative; aspect-ratio: 2.3; overflow: hidden; }
+.karte canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.ort { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.ort-punkt { position: absolute; transform: translate(-50%, -50%); border-radius: 9999px; background: rgb(var(--accent)); color: rgb(var(--paper)); font-size: 13px; font-weight: 700; line-height: 1; display: grid; place-items: center; box-shadow: 0 0 0 2px rgb(var(--paper)); transition: width .3s, height .3s; }
+html.dark .ort-punkt { color: #fff; }
+.ort-punkt::before { content: ''; position: absolute; inset: -5px; border-radius: 9999px; }
+.ort-punkt:hover, .ort-punkt[aria-expanded=true] { background: rgb(var(--ink)); color: rgb(var(--paper)); }
+html.dark .ort-punkt:hover, html.dark .ort-punkt[aria-expanded=true] { color: rgb(var(--paper)); }
+.ort-zahl, .ort-name { opacity: 0; transition: opacity .25s; }
+.nah .ort-zahl, .nah .ort-name { opacity: 1; }
+.ort-name { position: absolute; white-space: nowrap; font-size: 14px; font-weight: 600; pointer-events: none; text-shadow: 0 0 3px rgb(var(--paper)), 0 0 3px rgb(var(--paper)), 0 0 6px rgb(var(--paper)), 0 0 6px rgb(var(--paper)); }
+.karte-info { position: absolute; z-index: 5; width: 280px; background: rgb(var(--paper)); border: 1px solid rgb(var(--ink)); padding: 14px 16px 10px; }
+.karte-info[hidden] { display: none; }
+.karte-info a { display: block; padding: 7px 0; border-top: 1px solid rgb(var(--ink) / .2); font-weight: 600; line-height: 1.25; }
+.karte-info a small { display: block; font-weight: 400; font-size: 12px; opacity: .7; }
+.karte-info a:hover { color: rgb(var(--accent)); }
+.karte-info .label { margin-bottom: 10px; }
+
+@media (max-width: 767.98px) {
+  .karte-titel { font-size: 30px; }
+  .namen a { font-size: 21px; padding: 16px 20px; }
+  .namen-fenster { -webkit-mask-image: linear-gradient(to left, transparent, #000 48px); mask-image: linear-gradient(to left, transparent, #000 48px); }
+  .karte-flaeche { aspect-ratio: 1.3; }
+  .karte .ort-name { display: none; }
+  .karte-info { position: static; width: auto; margin-top: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ort-punkt, .ort-zahl, .ort-name { transition: none; }
+}
 
 /* Handy: Kopfleiste klebt oben, verschwindet beim Runterwischen und kommt beim Hochwischen zurück (assets/common.js).
    Der rote Fortschrittsbalken sitzt dann an ihrer Unterkante. Ohne JavaScript bleibt die Leiste einfach oben fest. */

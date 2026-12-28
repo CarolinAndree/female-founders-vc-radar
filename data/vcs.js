@@ -17,7 +17,7 @@
 // Feste Branchenliste. Die englischen Namen kommen später aus dem Glossar.
 window.SECTORS = ["Branchenoffen", "Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Fintech", "Wirtschaftliche Teilhabe", "KI", "Deep Tech", "Software & Plattformen", "Consumer & Commerce", "Food & Landwirtschaft", "Industrie & Materialien", "Logistik & Lieferketten", "Biotechnologie", "Natur & Biodiversität", "Bildung", "Arbeit, Care & Familie", "Medien"];
 
-window.LAST_UPDATED = "2026-12-15";
+window.LAST_UPDATED = "2026-12-28";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -138,6 +138,26 @@ window.VC_DATA = [
       { name: "Thore Vogel", role: "Founding Partner" }
     ],
     description: "Impact-VC aus Essen, getragen von Family Offices und geführt von Unternehmer:innen. Beteiligungen sind unter anderem Dr. Vivien Karl, theblood, WeDoSolar und Väcka. Pitch über das Formular auf der Website."
+  },
+
+  {
+    id: "naturalx",
+    name: "naturalX Health Ventures",
+    website: "https://www.naturalx.vc/",
+    region: "Deutschland", country: "Deutschland", city: "Berlin",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Consumer-Health-Startups mit wissenschaftlich fundierten Produkten und klaren ersten Markterfolgen. Schwerpunkt Series A und B, auch frühere und spätere Phasen möglich.",
+    quota: "Mindestens 37 % der Portfolio-Firmen mit mindestens einer Gründerin (3 von 8 Direktbeteiligungen, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)",
+    stages: ["Series A", "Growth"],
+    ticket: "€ 3 bis 5 Mio.",
+    sectors: ["Gesundheit"],
+    fundSize: "€ 100 Mio. (2025)",
+    email: "hi@naturalx.vc",
+    people: [
+      { name: "Marvin Amberg", role: "Managing Director", linkedin: "https://www.linkedin.com/in/marvinamberg/" },
+      { name: "Clementine Provost", role: "Investor", linkedin: "https://www.linkedin.com/in/clementineprovost/" }
+    ],
+    description: "VC für Consumer Health mit Büro in Berlin und Firmensitz in Karlsruhe, finanziert von der Schwabe-Gruppe. Investiert in wissenschaftlich fundierte Gesundheitsangebote für Verbraucher:innen. Beteiligungen sind unter anderem Ilant Health, Function Health und Meela. Pitch per E-Mail."
   },
 
   // ───────────────────────── EUROPA ─────────────────────────
@@ -487,6 +507,49 @@ window.VC_DATA = [
       { name: "Diana Pati", role: "Co-Founder & COO", linkedin: "https://www.linkedin.com/in/dianapati/" }
     ],
     description: "Ökosystem aus Programmen, Angel-Netzwerk und Fonds. Über „Get on the Radar“ auf der Website bewerben."
+  },
+  {
+    id: "pale-blue-dot",
+    name: "Pale blue dot",
+    website: "https://paleblue.vc/",
+    contactUrl: "https://paleblue.vc/contact-form",
+    region: "Europa", country: "Schweden", city: "Malmö",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Startups mit Software oder Hardware für den Klimaschutz und die Anpassung an den Klimawandel, in Europa und den USA",
+    quota: "Mindestens 30 % der Portfolio-Firmen mit mindestens einer Gründerin (14 von 46, eigene Zählung, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "€ 0,5 bis 2 Mio.",
+    sectors: ["Klima & Energie", "Software & Plattformen"],
+    fundSize: "Fund II: € 93 Mio. (2023)",
+    email: "",
+    people: [
+      { name: "Heidi Lindvall", role: "General Partner & Co-Founder", linkedin: "https://www.linkedin.com/in/heidilindvall/" },
+      { name: "Joel Larsson", role: "General Partner & Co-Founder", linkedin: "https://www.linkedin.com/in/joellarsson/" },
+      { name: "Hampus Jakobsson", role: "General Partner & Co-Founder", linkedin: "https://www.linkedin.com/in/hampusjakobsson/" }
+    ],
+    description: "Climate-Tech-VC aus Malmö. Beteiligungen sind unter anderem Green-Got, Nala und Paebbl. Pitch über das Formular auf der Website."
+  },
+  {
+    id: "psv-hafnium",
+    name: "PSV Hafnium",
+    website: "https://www.psv.xyz/hafnium",
+    contactUrl: "https://www.psv.xyz/pitch-hafnium",
+    region: "Europa", country: "Dänemark", city: "Kongens Lyngby",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Deep-Tech-Startups aus Wissenschaft und Technik in den nordischen Ländern, zum Beispiel in Energie, Materialien, Biotechnologie, Halbleitern und Raumfahrt",
+    quota: "Mindestens 42 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 14 öffentlich genannten Firmen, eigene Zählung, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "",
+    sectors: ["Deep Tech", "Klima & Energie", "Industrie & Materialien", "Biotechnologie", "Gesundheit"],
+    fundSize: "€ 60 Mio. (2025)",
+    email: "",
+    people: [
+      { name: "Marianne Hyltoft", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/mariannehyltoft/" },
+      { name: "Anders Kjær", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/iamanderskjaer/" },
+      { name: "Jakob Rybak-Andersen", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/jakobrybakandersen/" },
+      { name: "Maria Emilie Kath Danø", role: "Managing Partner", linkedin: "https://www.linkedin.com/in/maria-dan%C3%B8-hoffmann/" }
+    ],
+    description: "Deep-Tech-Fonds auf dem Campus der Technischen Universität Dänemark. Beteiligungen sind unter anderem Cellugy, Measurelet und SisuSemi. Pitch über das Formular auf der Website."
   },
 
   // ───────────────────────── PROGRAMME (Europa & weltweit) ─────────────────────────
@@ -884,5 +947,25 @@ window.VC_DATA = [
     email: "info@five35.ventures",
     people: [{ name: "Hema Vallabh", role: "General Partner" }],
     description: "Kapitalarm von WomHub, einem panafrikanischen Netzwerk für Gründerinnen in MINT. Sitz auf Mauritius, investiert in ganz Afrika."
+  },
+  {
+    id: "madica",
+    name: "Madica",
+    website: "https://www.madica.vc/",
+    contactUrl: "https://www.madica.vc/apply",
+    region: "Afrika", country: "Afrika (pan-afrikanisch)", city: "",
+    type: "Programm", focus: "Gründerinnen-Quote",
+    criterion: "Tech-Startups in Afrika mit lokalem Gründungsteam, erstem Produkt (MVP) und wenig oder keinem institutionellen Kapital",
+    quota: "Mindestens 44 % der Portfolio-Firmen mit mindestens einer Gründerin (8 von 18, eigene Zählung, Stand Dezember 2026)",
+    stages: ["Pre-Seed"],
+    ticket: "bis zu $ 200k",
+    sectors: ["Branchenoffen"],
+    fundSize: "$ 6 Mio. zusätzlich (2026)",
+    email: "hello@madica.vc",
+    people: [
+      { name: "Emmanuel Adegboye", role: "Head of Madica", linkedin: "https://www.linkedin.com/in/eaadegboye/" },
+      { name: "Akinyi W. Ooko Ombaka", role: "Head of Portfolio Success", linkedin: "https://www.linkedin.com/in/akinyiwavinya" }
+    ],
+    description: "Investmentprogramm von Flourish Ventures für Startups in ganz Afrika. Investiert selbst und begleitet die Firmen 18 Monate lang mit Mentoring und Coaching. Bewerbung das ganze Jahr über das Formular auf der Website."
   }
 ];
