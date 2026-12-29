@@ -88,8 +88,8 @@ function parts(file, lang) {
     alt: alt(file),
     jsonld: jsonLd({
       '@type': 'Dataset',
-      name: 'Female Founders VC Radar',
-      alternateName: 'Gründerinnen-Radar',
+      name: lang === 'en' ? 'Female Founders VC Radar' : 'Gründerinnen-Radar',
+      alternateName: lang === 'en' ? 'Gründerinnen-Radar' : 'Female Founders VC Radar',
       description: T('Kuratierte Liste von VC-Fonds, Angel-Netzwerken und Programmen, die in Gründerinnen investieren: nur mit mindestens einer Gründerin im Team oder mit öffentlich belegter Gründerinnen-Quote von mindestens 30 %. Mit Region, Phase, Kriterium und Kontaktweg, jeder Eintrag öffentlich belegt.'),
       url: url(file, lang),
       inLanguage: lang,
@@ -150,6 +150,7 @@ for (const file of I.PAGES) {
     .replace('<html lang="de">', '<html lang="en">')
     .replace('<meta property="og:locale" content="de_DE">', '<meta property="og:locale" content="en_GB">')
     .replace('<meta property="og:site_name" content="Gründerinnen-Radar">', '<meta property="og:site_name" content="Female Founders VC Radar">')
+    .replace('/assets/img/og.png">', '/assets/img/og-en.png">') // Vorschaubild mit dem englischen Namen
     .replace(/(<link rel="canonical" href="|<meta property="og:url" content=")[^"]*"/g, (m, a) => a + url(file, 'en') + '"')
     // Dateien liegen eine Ebene höher
     .replace(/(src|href)="(assets\/|data\/|favicon)/g, '$1="/$2')

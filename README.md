@@ -135,7 +135,7 @@ Anwältinnen, Notarinnen und Beraterinnen für Gründung, Finanzierung und Exit 
 │   ├── ueber.js        Über-Seite: große Nummer bei „Warum“
 │   ├── app.css         Gebautes CSS (Tailwind)
 │   ├── fonts/          DM Sans, JetBrains Mono
-│   └── img/            Porträt, Vorschaubild für Links (og.png)
+│   └── img/            Porträt, Vorschaubilder für Links (og.png, og-en.png)
 ├── scripts/check.js    Prüft die Daten vor dem Build
 ├── scripts/translate.js  Übersetzt neue Texte mit DeepL (läuft in npm run build)
 ├── scripts/i18n.js     Bausteine für die englische Fassung

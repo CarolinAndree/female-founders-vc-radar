@@ -8,7 +8,7 @@
 // Grundregeln: britisches Englisch (programme, organisation). Prozent ohne Leerzeichen (32%).
 // Gendern entfällt (investors, founders). Nicht übersetzt werden Namen von Fonds und Personen,
 // die Rollen der Ansprechpartner (schon englisch), Auszeichnungen und Begriffe wie FemTech oder Deep Tech.
-// Der Name „Female Founders VC Radar“ bleibt, „Gründerinnen-Radar“ wird nicht übersetzt.
+// Name: auf den deutschen Seiten überall „Gründerinnen-Radar“, auf den englischen „Female Founders VC Radar“.
 
 window.GLOSSARY = {
   fixed: {
@@ -124,7 +124,7 @@ window.GLOSSARY = {
   terms: {
     // Namen, die DeepL unverändert lassen soll
     'Female Founders VC Radar': 'Female Founders VC Radar',
-    'Gründerinnen-Radar': 'Gründerinnen-Radar',
+    'Gründerinnen-Radar': 'Female Founders VC Radar',
     'SmoochyPod UG (haftungsbeschränkt)': 'SmoochyPod UG (haftungsbeschränkt)',
     'Angel-Netzwerk': 'angel network',
     'Angel-Netzwerke': 'angel networks',

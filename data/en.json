@@ -623,7 +623,7 @@
     "en": "Women experts",
     "deepl": "women experts"
   },
-  "Expertinnen | Female Founders VC Radar": {
+  "Expertinnen | Gründerinnen-Radar": {
     "en": "Women experts | Female Founders VC Radar",
     "deepl": "Women Experts | Female Founders VC Radar"
   },
@@ -642,14 +642,6 @@
   "Female Founders und gemischte Gründerteams": {
     "en": "Female founders and mixed-gender founding teams",
     "deepl": "Female founders and mixed-gender founding teams"
-  },
-  "Female Founders VC Radar": {
-    "en": "Female Founders VC Radar",
-    "deepl": "Female Founders VC Radar"
-  },
-  "Female Founders VC Radar, Startseite": {
-    "en": "Female Founders VC Radar, Home",
-    "deepl": "Female Founders VC Radar, Home"
   },
   "Female-founded Startups, ca. 70 % UK / 30 % restliches Europa": {
     "en": "Start-ups founded by women, approx. 70% in the UK / 30% in the rest of Europe",
@@ -807,6 +799,14 @@
     "en": "Female founder share",
     "deepl": "female founder share"
   },
+  "Gründerinnen-Radar": {
+    "en": "Female Founders VC Radar",
+    "deepl": "Female Founders VC Radar"
+  },
+  "Gründerinnen-Radar, Startseite": {
+    "en": "Female Founders VC Radar, Home",
+    "deepl": "Female Founders VC Radar, Home"
+  },
   "Gründerinnen-Radar: VC-Fonds, Business Angels und Programme für Gründerinnen": {
     "en": "Female Founders VC Radar: VC funds, business angels and programmes for female founders",
     "deepl": "Gründerinnen-Radar: VC funds, business angels and programmes for female founders"
@@ -951,7 +951,7 @@
     "en": "Capital &amp; women experts<br>for female founders.",
     "deepl": "Capital &amp; women experts<br>for female founders."
   },
-  "Kapital für Gründerinnen. Female Founders VC Radar, gruenderinnen-radar.de": {
+  "Kapital für Gründerinnen. Gründerinnen-Radar, gruenderinnen-radar.de": {
     "en": "Funding for female founders. Female Founders VC Radar, gruenderinnen-radar.de",
     "deepl": "Funding for female founders. Female Founders VC Radar, Gründerinnen-Radar, gruenderinnen-radar.de"
   },
@@ -1443,7 +1443,7 @@
     "en": "Over $65 million in assets under management",
     "deepl": "Over $65 million in assets under management"
   },
-  "Über den Radar | Female Founders VC Radar": {
+  "Über den Radar | Gründerinnen-Radar": {
     "en": "About the radar | Female Founders VC Radar",
     "deepl": "About the radar | Female Founders VC Radar"
   },
@@ -1520,7 +1520,7 @@
     "deepl": "Companies founded by women (funds + angel syndicate)"
   },
   "Warum es den Gründerinnen-Radar gibt, welche Fonds aufgenommen werden, wie die Einträge geprüft und gepflegt werden und wer ihn zusammenstellt.": {
-    "en": "Why the ‘Gründerinnen-Radar’ exists, which funds are included, how the entries are verified and maintained, and who compiles it.",
+    "en": "Why the Female Founders VC Radar exists, which funds are included, how the entries are verified and maintained, and who compiles it.",
     "deepl": "Why the ‘Gründerinnen-Radar’ exists, which funds are included, how the entries are verified and maintained, and who compiles it."
   },
   "Was bedeuten „Nur Gründerinnen“ und „Gründerinnen-Quote“?": {
