@@ -14,7 +14,9 @@ window.KARTE = {
   orte: {
     'Berlin': [13.40, 52.52, 'eu', 'r'],
     'München': [11.58, 48.14, 'eu', 'l'],
-    'Essen': [7.01, 51.46, 'eu', 'r'],
+    // Essen, Göttingen, Brüssel und Berlin liegen eng beieinander. Essen ist ein Grad nach Osten und Göttingen gut einen halben Grad nach Süden versetzt, damit die Namen lesbar bleiben.
+    'Essen': [8.00, 51.46, 'eu', 'u'],
+    'Göttingen': [9.93, 50.90, 'eu', 'r'],
     'Wien': [16.37, 48.21, 'eu', 'r'],
     'Kopenhagen': [12.57, 55.68, 'eu', 'l'],
     // Malmö und Kongens Lyngby liegen fast auf Kopenhagen. Beide sind etwa ein Grad versetzt, damit die Punkte sich nicht verdecken.

@@ -699,6 +699,10 @@
     "en": "An early-stage fund based in Amsterdam, founded by Janneke Niessen and Eva de Mol. It invests in teams that use AI and technology to solve real-world problems, such as those relating to the climate and the world of work. Submit a pitch via the contact form on the website.",
     "deepl": "An early-stage fund based in Amsterdam, founded by Janneke Niessen and Eva de Mol. It invests in teams that use AI and technology to solve real-world problems, such as those relating to the climate and the world of work. Submit a pitch via the contact form on the website."
   },
+  "Frühphasen-Fonds aus Göttingen für Biotech, Medizintechnik, digitale Gesundheit und Agrarwissenschaft. Investiert zusammen mit Partnern und hält Kapital für Folgerunden zurück. Beteiligungen sind unter anderem Allogenetics, Digity und Cultimate Foods.": {
+    "en": "An early-stage fund based in Göttingen focusing on biotech, medical technology, digital health and agricultural science. It invests alongside partners and retains capital for follow-on rounds. Its portfolio companies include Allogenetics, Digity and Cultimate Foods.",
+    "deepl": "An early-stage fund based in Göttingen focusing on biotech, medical technology, digital health and agricultural science. It invests alongside partners and retains capital for follow-on rounds. Its portfolio companies include Allogenetics, Digity and Cultimate Foods."
+  },
   "Frühphasen-Startups mit Deep Tech für Ernährung und Landwirtschaft, mit Sitz in Nordeuropa, vor allem in den nordischen und baltischen Ländern": {
     "en": "Early-stage start-ups specialising in deep tech for food and agriculture, based in Northern Europe, particularly in the Nordic and Baltic countries",
     "deepl": "Early-stage start-ups specialising in deep tech for food and agriculture, based in Northern Europe, particularly in the Nordic and Baltic countries"
@@ -1023,6 +1027,10 @@
     "en": "Last updated:",
     "deepl": "As of:"
   },
+  "Life-Science-Startups in Deutschland, bevorzugt aus Niedersachsen, oft Ausgründungen aus der Wissenschaft": {
+    "en": "Life sciences start-ups in Germany, preferably from Lower Saxony, often spin-offs from the academic sector",
+    "deepl": "Life sciences start-ups in Germany, preferably from Lower Saxony, often spin-offs from the academic sector"
+  },
   "LinkedIn": {
     "en": "LinkedIn",
     "deepl": "LinkedIn"
@@ -1134,6 +1142,10 @@
   "Mindestens 47 % der Portfolio-Firmen mit mindestens einer Gründerin (19 von 40, eigene Zählung der öffentlich benannten Gründerinnen der Firmen auf der Portfolio-Seite, Stand Dezember 2026). Der Fonds selbst nennt 42 % mit mindestens einer Gründerin (Impact Report 2024).": {
     "en": "At least 47% of the portfolio companies have at least one female founder (19 out of 40, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The fund itself reports a figure of 42% with at least one female founder (Impact Report 2024).",
     "deepl": "At least 47% of the portfolio companies have at least one female founder (19 out of 40, based on our own count of publicly named female founders on the portfolio page, as of December 2026). The fund itself reports a figure of 42% with at least one female founder (Impact Report 2024)."
+  },
+  "Mindestens 50 % der Portfolio-Firmen mit mindestens einer Gründerin (3 von 6, eigene Zählung, Stand Dezember 2026)": {
+    "en": "At least 50% of the portfolio companies have at least one female founder (3 out of 6, based on our own count, as of December 2026)",
+    "deepl": "At least 50% of the portfolio companies have at least one female founder (3 out of 6, based on our own count, as of December 2026)"
   },
   "Mindestens 54 % der Portfolio-Firmen mit mindestens einer Gründerin (6 von 11, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026)": {
     "en": "At least 54% of the portfolio companies have at least one female founder (6 out of 11, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
@@ -1442,6 +1454,10 @@
   "Über $ 65 Mio. verwaltetes Vermögen": {
     "en": "Over $65 million in assets under management",
     "deepl": "Over $65 million in assets under management"
+  },
+  "Über € 12 Mio.": {
+    "en": "Over €12 million",
+    "deepl": "Over €12 million"
   },
   "Über den Radar | Gründerinnen-Radar": {
     "en": "About the radar | Female Founders VC Radar",

@@ -17,7 +17,7 @@
 // Feste Branchenliste. Die englischen Namen kommen später aus dem Glossar.
 window.SECTORS = ["Branchenoffen", "Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Fintech", "Wirtschaftliche Teilhabe", "KI", "Deep Tech", "Software & Plattformen", "Consumer & Commerce", "Food & Landwirtschaft", "Industrie & Materialien", "Logistik & Lieferketten", "Biotechnologie", "Natur & Biodiversität", "Bildung", "Arbeit, Care & Familie", "Medien"];
 
-window.LAST_UPDATED = "2026-12-28";
+window.LAST_UPDATED = "2026-12-29";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -158,6 +158,27 @@ window.VC_DATA = [
       { name: "Clementine Provost", role: "Investor", linkedin: "https://www.linkedin.com/in/clementineprovost/" }
     ],
     description: "VC für Consumer Health mit Büro in Berlin und Firmensitz in Karlsruhe, finanziert von der Schwabe-Gruppe. Investiert in wissenschaftlich fundierte Gesundheitsangebote für Verbraucher:innen. Beteiligungen sind unter anderem Ilant Health, Function Health und Meela. Pitch per E-Mail."
+  },
+  {
+    id: "life-science-valley",
+    name: "Life Science Valley Wachstumsfonds",
+    website: "https://lsv-ventures.de/",
+    contactUrl: "",
+    region: "Deutschland", country: "Deutschland", city: "Göttingen",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Life-Science-Startups in Deutschland, bevorzugt aus Niedersachsen, oft Ausgründungen aus der Wissenschaft",
+    quota: "Mindestens 50 % der Portfolio-Firmen mit mindestens einer Gründerin (3 von 6, eigene Zählung, Stand Dezember 2026)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "",
+    sectors: ["Biotechnologie", "Gesundheit", "Food & Landwirtschaft"],
+    fundSize: "Über € 12 Mio.",
+    email: "info@lsv-ventures.de",
+    people: [
+      { name: "Marco Janezic", role: "Managing Director" },
+      { name: "Dr. Sven Wagner", role: "Managing Director" },
+      { name: "Naomi Kramer", role: "Investment Associate" }
+    ],
+    description: "Frühphasen-Fonds aus Göttingen für Biotech, Medizintechnik, digitale Gesundheit und Agrarwissenschaft. Investiert zusammen mit Partnern und hält Kapital für Folgerunden zurück. Beteiligungen sind unter anderem Allogenetics, Digity und Cultimate Foods."
   },
 
   // ───────────────────────── EUROPA ─────────────────────────
