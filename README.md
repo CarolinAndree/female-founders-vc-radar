@@ -6,7 +6,7 @@
 
 [Live ansehen](https://gruenderinnen-radar.de/)
 
-![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-53-111111)
+![Fonds](https://img.shields.io/badge/Fonds_%26_Programme-54-111111)
 ![Cookies](https://img.shields.io/badge/Cookies-keine-111111)
 ![Tracking](https://img.shields.io/badge/Tracking-keins-111111)
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-e2231a)
@@ -85,7 +85,7 @@ Regeln für Einträge:
 - **E-Mail** nur, wenn sie öffentlich auf der Website des Fonds steht.
 - **LinkedIn-Profil** nur, wenn es eindeutig zur Person gehört, sonst weglassen, die Seite erzeugt dann eine Suche.
 - **Fokus:** `Nur Gründerinnen` · `Gründerinnen-Quote`
-- **Region:** `Deutschland` · `Europa` · `Nordamerika` · `Asien-Pazifik` · `Afrika` · `Weltweit`
+- **Region:** `Deutschland` · `Europa` · `Nordamerika` · `Südamerika` · `Asien-Pazifik` · `Afrika` · `Weltweit`
 - **Art:** `VC-Fonds` · `Angel-Netzwerk` · `Programm`
 - **Branchen:** nur aus der festen Liste `SECTORS` oben in `data/vcs.js`, wichtigste zuerst.
 - **Neue feste Werte** (Branche, Land, Stadt, Rolle) brauchen eine englische Entsprechung in [`data/glossary.js`](data/glossary.js). `npm run check` meldet, was fehlt.

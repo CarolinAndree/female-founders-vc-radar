@@ -671,6 +671,10 @@
     "en": "Fund &amp; location",
     "deepl": "Funds &amp; Location"
   },
+  "Fonds aus São Paulo für Startups mit Gründerinnen. Alle sechs Beteiligungen haben mindestens eine Gründerin, darunter Eluvi, Quill und Silverguard. Bewerbung das ganze Jahr über möglich. Dieselbe Bewerbung gilt auch für das Angel-Netzwerk von Sororitê, das R$ 200k bis 800k investiert.": {
+    "en": "A fund based in São Paulo for start-ups with female founders. All six portfolio companies have at least one female founder, including Eluvi, Quill and Silverguard. Applications are accepted throughout the year. The same application process also applies to Sororitê’s angel network, which invests between R$200k and R$800k.",
+    "deepl": "A fund based in São Paulo for start-ups founded by female founders. All six portfolio companies have at least one female founder, including Eluvi, Quill and Silverguard. Applications are accepted throughout the year. The same application process also applies to Sororitê’s angel network, which invests between R$200k and R$800k."
+  },
   "Fonds und Venture Studio aus Nairobi mit Team in Nigeria. Investiert ab der Idee und hilft beim Aufbau der Firmen mit. 51 % des Kapitals sollen an Firmen gehen, die von Frauen geführt werden. Beteiligungen sind unter anderem Flowt, Instollar und Farm to Feed. Für das Bewerbungsformular ist ein Google-Konto nötig.": {
     "en": "A fund and venture studio based in Nairobi with a team in Nigeria. It invests from the idea stage onwards and helps to build up the companies. 51% of the capital is to be allocated to companies led by women. Portfolio companies include Flowt, Instollar and Farm to Feed. A Google account is required to access the application form.",
     "deepl": "A fund and venture studio based in Nairobi with a team in Nigeria. It invests from the idea stage onwards and helps to build up the companies. 51% of the capital is to be allocated to companies led by women. Portfolio companies include Flowt, Instollar and Farm to Feed. A Google account is required to access the application form."
@@ -1339,6 +1343,10 @@
     "en": "Sources",
     "deepl": "Sources"
   },
+  "R$ 500k": {
+    "en": "R$ 500k",
+    "deepl": "R$ 500k"
+  },
   "Recht, Notariat<br>&amp; Exit.": {
     "en": "Law, notarial services<br>&amp; exit.",
     "deepl": "Law, notarial<br>&amp; services, Exit."
@@ -1427,6 +1435,10 @@
     "en": "Search: {q}",
     "deepl": "Search: {q}"
   },
+  "Südamerika": {
+    "en": "South America",
+    "deepl": "South America"
+  },
   "Syndikat / EIS": {
     "en": "Syndicate / EIS",
     "deepl": "Syndicate / EIS"
@@ -1450,6 +1462,10 @@
   "Technische Teams in programmierbarer Biologie, Food Tech und Industrie; Europa und USA": {
     "en": "Technical teams in programmable biology, food technology and industry; Europe and the USA",
     "deepl": "Technical teams in programmable biology, food technology and industry; Europe and the USA"
+  },
+  "Technologie-Startups aus Brasilien mit mindestens einer Frau im Gründungsteam": {
+    "en": "Technology start-ups from Brazil with at least one woman on the founding team",
+    "deepl": "Technology start-ups from Brazil with at least one woman on the founding team"
   },
   "Text": {
     "en": "Text",
@@ -1634,6 +1650,10 @@
   "Ziel: £ 9 Mio.": {
     "en": "Target: £9 million",
     "deepl": "Target: £9 million"
+  },
+  "Ziel: R$ 25 Mio. (2024)": {
+    "en": "Target: R$ 25 million (2024)",
+    "deepl": "Target: R$ 25 million (2024)"
   },
   "Zum Anfang der Liste": {
     "en": "Back to the top of the list",

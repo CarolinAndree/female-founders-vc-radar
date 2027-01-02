@@ -16,6 +16,7 @@ window.GLOSSARY = {
       'Deutschland': 'Germany',
       'Europa': 'Europe',
       'Nordamerika': 'North America',
+      'Südamerika': 'South America',
       'Afrika': 'Africa',
       'Asien-Pazifik': 'Asia-Pacific',
       'Weltweit': 'Worldwide'
@@ -59,6 +60,7 @@ window.GLOSSARY = {
       'Afrika (pan-afrikanisch)': 'Africa (pan-African)',
       'Australien': 'Australia',
       'Belgien': 'Belgium',
+      'Brasilien': 'Brazil',
       'Deutschland': 'Germany',
       'Dänemark': 'Denmark',
       'Frankreich': 'France',
@@ -106,7 +108,8 @@ window.GLOSSARY = {
       'Toronto': 'Toronto',
       'Kalifornien': 'California',
       'Melbourne': 'Melbourne',
-      'Nairobi': 'Nairobi'
+      'Nairobi': 'Nairobi',
+      'São Paulo': 'São Paulo'
     },
     // Expertinnen
     roles: {

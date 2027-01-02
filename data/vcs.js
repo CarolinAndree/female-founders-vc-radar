@@ -4,7 +4,7 @@
 // LinkedIn: exakte Profil-URL nur, wenn verifiziert; sonst wird automatisch ein LinkedIn-Suchlink erzeugt.
 //
 // Felder:
-//   region:  "Deutschland" | "Europa" | "Nordamerika" | "Afrika" | "Asien-Pazifik" | "Weltweit"
+//   region:  "Deutschland" | "Europa" | "Nordamerika" | "Südamerika" | "Afrika" | "Asien-Pazifik" | "Weltweit"
 //   type:    "VC-Fonds" | "Angel-Netzwerk" | "Programm"
 //   focus:   "Nur Gründerinnen"    = investiert nur, wenn (mind.) eine Gründerin im Team ist
 //            "Gründerinnen-Quote"  = mind. 30 % der Portfolio-Unternehmen mit Gründerin, öffentlich belegt
@@ -883,6 +883,26 @@ window.VC_DATA = [
     description: "Investierte bis 2024 nur in Teams mit mindestens einer Gründerin, seitdem in diverse Gründer:innen."
   },
 
+  // ───────────────────────── SÜDAMERIKA ─────────────────────────
+  {
+    id: "sororite-ventures",
+    name: "Sororitê Ventures",
+    website: "https://www.sororite.com.br/en/sororite-ventures",
+    contactUrl: "https://www.sororite.com.br/en/esta-captando",
+    region: "Südamerika", country: "Brasilien", city: "São Paulo",
+    type: "VC-Fonds", focus: "Nur Gründerinnen",
+    criterion: "Technologie-Startups aus Brasilien mit mindestens einer Frau im Gründungsteam",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "R$ 500k",
+    sectors: ["Branchenoffen", "Fintech", "Gesundheit", "Food & Landwirtschaft"],
+    fundSize: "Ziel: R$ 25 Mio. (2024)",
+    email: "",
+    people: [
+      { name: "Jaana Goeggel", role: "General Partner", linkedin: "https://www.linkedin.com/in/jaana-goeggel/" },
+      { name: "Erica Fridman", role: "General Partner" }
+    ],
+    description: "Fonds aus São Paulo für Startups mit Gründerinnen. Alle sechs Beteiligungen haben mindestens eine Gründerin, darunter Eluvi, Quill und Silverguard. Bewerbung das ganze Jahr über möglich. Dieselbe Bewerbung gilt auch für das Angel-Netzwerk von Sororitê, das R$ 200k bis 800k investiert."
+  },
   // ───────────────────────── ASIEN-PAZIFIK ─────────────────────────
   {
     id: "aliavia",

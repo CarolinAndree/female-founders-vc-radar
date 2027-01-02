@@ -81,7 +81,7 @@ const domains = new Map();
 for (const d of vcs) {
   const w = 'Fonds ' + d.id;
   const oneOf = (field, values) => { if (!values.includes(d[field])) fail(w, '„' + field + '“ muss eines sein von: ' + values.join(', ')); };
-  oneOf('region', ['Deutschland', 'Europa', 'Nordamerika', 'Afrika', 'Asien-Pazifik', 'Weltweit']);
+  oneOf('region', ['Deutschland', 'Europa', 'Nordamerika', 'Südamerika', 'Afrika', 'Asien-Pazifik', 'Weltweit']);
   oneOf('type', ['VC-Fonds', 'Angel-Netzwerk', 'Programm']);
   oneOf('focus', ['Nur Gründerinnen', 'Gründerinnen-Quote']);
 

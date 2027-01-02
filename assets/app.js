@@ -9,7 +9,7 @@
   const STAGES = ['Pre-Seed', 'Seed', 'Series A', 'Growth'];
   const REGION_LABEL = {
     ALL: T('Alle'), Deutschland: T('Deutschland'), Europa: T('Europa (ohne DE)'), WORLD: T('Rest der Welt'),
-    Nordamerika: T('Nordamerika'), 'Asien-Pazifik': T('Asien-Pazifik'), Afrika: T('Afrika'), Weltweit: T('Weltweit (global)')
+    Nordamerika: T('Nordamerika'), 'Südamerika': T('Südamerika'), 'Asien-Pazifik': T('Asien-Pazifik'), Afrika: T('Afrika'), Weltweit: T('Weltweit (global)')
   };
 
   const state = { region: 'ALL', flags: { exclusive: false, email: false }, sort: { key: null, dir: 1 }, open: new Set(), advanced: false };
@@ -201,7 +201,7 @@
   };
 
   // ───────── Start ─────────
-  fillSelect('fRegion', T('Alle'), ['Deutschland', 'Europa', 'WORLD', 'Nordamerika', 'Asien-Pazifik', 'Afrika', 'Weltweit'], v => REGION_LABEL[v]);
+  fillSelect('fRegion', T('Alle'), ['Deutschland', 'Europa', 'WORLD', 'Nordamerika', 'Südamerika', 'Asien-Pazifik', 'Afrika', 'Weltweit'], v => REGION_LABEL[v]);
   fillSelect('fStage', T('Alle'), STAGES, T);
   fillSelect('fFocus', T('Alle'), Object.keys(FOCUS_MARK), T);
   fillSelect('fType', T('Alle'), [...new Set(DATA.map(d => d.type))].sort(), T);

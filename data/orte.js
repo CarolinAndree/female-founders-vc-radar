@@ -6,7 +6,7 @@
 // Hat ein Eintrag keine Stadt, gilt das Land als Ort, wenn es hier steht (Singapur, Mauritius).
 //
 // orte:       Stadt: [Längengrad, Breitengrad, Ausschnitt, Seite der Beschriftung]
-//             Ausschnitt: eu = Europa, na = Nordamerika, af = Afrika, ap = Asien-Pazifik
+//             Ausschnitt: eu = Europa, na = Nordamerika, sa = Südamerika, af = Afrika, ap = Asien-Pazifik
 //             Seite: r = rechts, l = links, o = oben, u = unten (so wählen, dass sich Nachbarn nicht überdecken)
 // ohnePunkt:  ids der Einträge, die bewusst keinen Punkt haben, weil es keinen festen Ort gibt
 // ausschnitte: sichtbarer Bereich je Knopf: [Länge von, bis, Höhe von, bis], Höhe nach der Projektion y()
@@ -36,6 +36,7 @@ window.KARTE = {
     'Houston': [-95.37, 29.76, 'na', 'r'],
     'San Francisco': [-122.42, 37.77, 'na', 'l'],
     'Los Angeles': [-118.24, 34.05, 'na', 'l'],
+    'São Paulo': [-46.63, -23.55, 'sa', 'r'],
     'Nairobi': [36.82, -1.29, 'af', 'r'],
     'Mauritius': [57.55, -20.35, 'af', 'l'],
     'Singapur': [103.82, 1.35, 'ap', 'r'],
@@ -47,6 +48,7 @@ window.KARTE = {
     welt: [-168, 180, -58, 92],
     eu: [-27, 34, 37, 80],
     na: [-130, -62, 24, 60],
+    sa: [-100, -18, -58, 14],
     af: [-22, 64, -40, 40],
     ap: [88, 164, -50, 32]
   },

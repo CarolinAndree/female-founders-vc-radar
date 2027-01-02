@@ -32,7 +32,7 @@
 
   // ───────── Weltkarte ─────────
   // Bereiche, die beim Darüberfahren vergrößert werden: [Länge von, bis, Höhe von, bis]
-  const ZONE = { eu: [-27, 45, 36, 84], na: [-170, -50, 10, 92], af: [-20, 62, -40, 36], ap: [62, 180, -52, 84] };
+  const ZONE = { eu: [-27, 45, 36, 84], na: [-170, -50, 14, 92], sa: [-92, -30, -58, 14], af: [-20, 62, -40, 36], ap: [62, 180, -52, 84] };
 
   const gruppen = new Map();
   daten.forEach(d => {
