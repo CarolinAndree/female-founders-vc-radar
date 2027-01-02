@@ -36,6 +36,7 @@ window.KARTE = {
     'Houston': [-95.37, 29.76, 'na', 'r'],
     'San Francisco': [-122.42, 37.77, 'na', 'l'],
     'Los Angeles': [-118.24, 34.05, 'na', 'l'],
+    'Nairobi': [36.82, -1.29, 'af', 'r'],
     'Mauritius': [57.55, -20.35, 'af', 'l'],
     'Singapur': [103.82, 1.35, 'ap', 'r'],
     'Melbourne': [144.96, -37.81, 'ap', 'r']

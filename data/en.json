@@ -87,6 +87,10 @@
     "en": "$125k",
     "deepl": "$125k"
   },
+  "$ 20 Mio. (2026)": {
+    "en": "$20 million (2026)",
+    "deepl": "$20 million (2026)"
+  },
   "$ 250k bis 1 Mio.": {
     "en": "$250k to 1 million",
     "deepl": "$250k to 1 million"
@@ -667,6 +671,10 @@
     "en": "Fund &amp; location",
     "deepl": "Funds &amp; Location"
   },
+  "Fonds und Venture Studio aus Nairobi mit Team in Nigeria. Investiert ab der Idee und hilft beim Aufbau der Firmen mit. 51 % des Kapitals sollen an Firmen gehen, die von Frauen geführt werden. Beteiligungen sind unter anderem Flowt, Instollar und Farm to Feed. Für das Bewerbungsformular ist ein Google-Konto nötig.": {
+    "en": "A fund and venture studio based in Nairobi with a team in Nigeria. It invests from the idea stage onwards and helps to build up the companies. 51% of the capital is to be allocated to companies led by women. Portfolio companies include Flowt, Instollar and Farm to Feed. A Google account is required to access the application form.",
+    "deepl": "A fund and venture studio based in Nairobi with a team in Nigeria. It invests from the idea stage onwards and helps to build up the companies. 51% of the capital is to be allocated to companies led by women. Portfolio companies include Flowt, Instollar and Farm to Feed. A Google account is required to access the application form."
+  },
   "Fonds von Feminvest, dem Netzwerk für Investorinnen und Unternehmerinnen aus Stockholm, gegründet von Michaela Berglund. Beteiligungen sind DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly und Understatement. Pitch über das Formular auf der Website.": {
     "en": "A fund run by Feminvest, the Stockholm-based network for female investors and entrepreneurs, founded by Michaela Berglund. Portfolio companies include DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly and Understatement. Submit a pitch via the form on the website.",
     "deepl": "A fund run by Feminvest, the Stockholm-based network for female investors and entrepreneurs, founded by Michaela Berglund. Portfolio companies include DAAR Cosmetics, Digiclean, imagi, Paebbl, Charly and Understatement. Submit a pitch via the form on the website."
@@ -1107,6 +1115,10 @@
     "en": "At least 34% of portfolio companies have at least one female founder (9 out of 26, based on our own count of publicly named female founders on the portfolio page, as of December 2026)",
     "deepl": "At least 34% of portfolio companies have at least one female founder (9 out of 26, based on our own count of publicly named female founders on the portfolio page, as of December 2026)"
   },
+  "Mindestens 35 % der Portfolio-Firmen mit mindestens einer Gründerin (5 von 14, eigene Zählung, Stand Januar 2027)": {
+    "en": "At least 35% of the portfolio companies have at least one female founder (5 out of 14, based on our own count, as of January 2027)",
+    "deepl": "At least 35% of the portfolio companies have at least one female founder (5 out of 14, based on our own count, as of January 2027)"
+  },
   "Mindestens 36 % der Portfolio-Firmen mit mindestens einer Gründerin (7 von 19, eigene Zählung der öffentlich benannten Gründerinnen auf der Portfolio-Seite, Stand Dezember 2026). BackingMinds selbst nennt rund 43 % Frauen unter allen unterstützten Gründer:innen (eigene Website, 2026).": {
     "en": "At least 36% of the portfolio companies have at least one female founder (7 out of 19, based on our own count of publicly named female founders on the portfolio page, as of December 2026). BackingMinds itself reports that around 43% of all founders it supports are women (own website, 2026).",
     "deepl": "At least 36% of the portfolio companies have at least one female founder (7 out of 19, based on our own count of publicly named female founders on the portfolio page, as of December 2026). BackingMinds itself reports that around 43% of all founders it supports are women (own website, 2026)."
@@ -1398,6 +1410,10 @@
   "Standort": {
     "en": "Location",
     "deepl": "Location"
+  },
+  "Startups in Afrika aus Energie, Mobilität, Landwirtschaft und Fintech; mindestens eine Person im Gründungsteam kommt aus Afrika oder ist eine Frau": {
+    "en": "Start-ups in Africa in the energy, mobility, agriculture and fintech sectors; at least one member of the founding team must be from Africa or be a woman",
+    "deepl": "Start-ups in Africa in the energy, mobility, agriculture and fintech sectors; at least one member of the founding team must be from Africa or be a woman"
   },
   "Startups mit Software oder Hardware für den Klimaschutz und die Anpassung an den Klimawandel, in Europa und den USA": {
     "en": "Start-ups developing software or hardware for climate protection and adaptation to climate change, in Europe and the USA",

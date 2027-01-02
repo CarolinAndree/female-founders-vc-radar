@@ -17,7 +17,7 @@
 // Feste Branchenliste. Die englischen Namen kommen später aus dem Glossar.
 window.SECTORS = ["Branchenoffen", "Klima & Energie", "Gesundheit", "FemTech & Frauengesundheit", "Fintech", "Wirtschaftliche Teilhabe", "KI", "Deep Tech", "Software & Plattformen", "Consumer & Commerce", "Food & Landwirtschaft", "Industrie & Materialien", "Logistik & Lieferketten", "Biotechnologie", "Natur & Biodiversität", "Bildung", "Arbeit, Care & Familie", "Medien"];
 
-window.LAST_UPDATED = "2026-12-29";
+window.LAST_UPDATED = "2027-01-02";
 
 window.VC_DATA = [
   // ───────────────────────── DEUTSCHLAND ─────────────────────────
@@ -988,5 +988,26 @@ window.VC_DATA = [
       { name: "Akinyi W. Ooko Ombaka", role: "Head of Portfolio Success", linkedin: "https://www.linkedin.com/in/akinyiwavinya" }
     ],
     description: "Investmentprogramm von Flourish Ventures für Startups in ganz Afrika. Investiert selbst und begleitet die Firmen 18 Monate lang mit Mentoring und Coaching. Bewerbung das ganze Jahr über das Formular auf der Website."
+  },
+  {
+    id: "delta40",
+    name: "Delta40",
+    website: "https://www.delta40.com/",
+    contactUrl: "https://docs.google.com/forms/d/e/1FAIpQLScBlC891Ad3fbgxIBC6egaFfyqY0RYluraX5-zfkreILGn04w/viewform",
+    region: "Afrika", country: "Kenia", city: "Nairobi",
+    type: "VC-Fonds", focus: "Gründerinnen-Quote",
+    criterion: "Startups in Afrika aus Energie, Mobilität, Landwirtschaft und Fintech; mindestens eine Person im Gründungsteam kommt aus Afrika oder ist eine Frau",
+    quota: "Mindestens 35 % der Portfolio-Firmen mit mindestens einer Gründerin (5 von 14, eigene Zählung, Stand Januar 2027)",
+    stages: ["Pre-Seed", "Seed"],
+    ticket: "$ 100k bis 500k",
+    sectors: ["Klima & Energie", "Food & Landwirtschaft", "Fintech"],
+    fundSize: "$ 20 Mio. (2026)",
+    email: "info@delta40.com",
+    people: [
+      { name: "Lyndsay Holley Handler", role: "Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/lyndsayhandler/" },
+      { name: "Biola Alabi", role: "Partner, Investments", linkedin: "https://www.linkedin.com/in/biola-alabi/" },
+      { name: "Bankole Cardoso", role: "Managing Director, Nigeria", linkedin: "https://www.linkedin.com/in/bankole-cardoso-1b42ab29/" }
+    ],
+    description: "Fonds und Venture Studio aus Nairobi mit Team in Nigeria. Investiert ab der Idee und hilft beim Aufbau der Firmen mit. 51 % des Kapitals sollen an Firmen gehen, die von Frauen geführt werden. Beteiligungen sind unter anderem Flowt, Instollar und Farm to Feed. Für das Bewerbungsformular ist ein Google-Konto nötig."
   }
 ];

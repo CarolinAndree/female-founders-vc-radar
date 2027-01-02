@@ -67,6 +67,7 @@ window.GLOSSARY = {
       'EU': 'EU',
       'Großbritannien': 'United Kingdom',
       'Kanada': 'Canada',
+      'Kenia': 'Kenya',
       'Mauritius': 'Mauritius',
       'Niederlande': 'Netherlands',
       'Island': 'Iceland',
@@ -104,7 +105,8 @@ window.GLOSSARY = {
       'San Francisco': 'San Francisco',
       'Toronto': 'Toronto',
       'Kalifornien': 'California',
-      'Melbourne': 'Melbourne'
+      'Melbourne': 'Melbourne',
+      'Nairobi': 'Nairobi'
     },
     // Expertinnen
     roles: {
