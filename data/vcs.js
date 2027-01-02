@@ -237,9 +237,9 @@ window.VC_DATA = [
     fundSize: "€ 100 Mio. verwaltetes Vermögen; Fonds III über € 50 Mio. First Close (2026)",
     email: "hey@backingminds.com",
     people: [
-      { name: "Susanne Najafi", role: "Founding Partner" },
-      { name: "Sara Wimmercranz", role: "Founding Partner" },
-      { name: "Lisen Oliw", role: "Investment Partner" }
+      { name: "Susanne Najafi", role: "Founding Partner", linkedin: "https://www.linkedin.com/in/susannenajafi/" },
+      { name: "Sara Wimmercranz", role: "Founding Partner", linkedin: "https://www.linkedin.com/in/sara-wimmercranz-398b891/" },
+      { name: "Lisen Oliw", role: "Investment Partner", linkedin: "https://www.linkedin.com/in/lisenskarborg/" }
     ],
     description: "2016 von Sara Wimmercranz und Susanne Najafi gegründet, nach eigener Aussage Europas erster von Frauen gegründeter VC-Fonds. Investiert früh in Gründer:innen, die in klassischen Netzwerken übersehen werden, mit Fokus auf Klima und Resilienz, KI und digitale Souveränität sowie menschliches Potenzial wie Arbeit, Bildung und Gesundheit."
   },
@@ -358,7 +358,10 @@ window.VC_DATA = [
     sectors: ["FemTech & Frauengesundheit", "Klima & Energie"],
     fundSize: "",
     email: "",
-    people: [],
+    people: [
+      { name: "Anieke Lamers", role: "Operating Partner", linkedin: "https://www.linkedin.com/in/aniekelamersnl/" },
+      { name: "Serena Koivurinta", role: "Venture Partner", linkedin: "https://www.linkedin.com/in/serena-koivurinta/" }
+    ],
     description: "Mission: den Gender Funding Gap schließen. Pitch über „Pitch Us“ auf der Website."
   },
   {
@@ -501,10 +504,9 @@ window.VC_DATA = [
     ticket: "",
     sectors: ["KI", "Deep Tech", "Klima & Energie", "Software & Plattformen"],
     fundSize: "Fund II: Ziel € 50 Mio.",
-    email: "",
+    email: "hello@capitaltvc.com",
     people: [
-      { name: "Janneke Niessen", role: "Co-Founder" },
-      { name: "Eva de Mol", role: "Founding Partner" }
+      { name: "Janneke Niessen", role: "Co-Founder", linkedin: "https://www.linkedin.com/in/jannekeniessen/" }
     ],
     description: "Frühphasen-Fonds aus Amsterdam, gegründet von Janneke Niessen und Eva de Mol. Investiert in Teams, die mit KI und Technologie echte Probleme lösen, etwa in Klima und Arbeitswelt. Pitch über das Kontaktformular auf der Website."
   },
@@ -877,8 +879,8 @@ window.VC_DATA = [
     fundSize: "$ 60 Mio. (2024)",
     email: "hello@bbgventures.com",
     people: [
-      { name: "Nisha Dua", role: "Co-Founder & Managing Partner" },
-      { name: "Susan Lyne", role: "Co-Founder & Managing Partner" }
+      { name: "Nisha Dua", role: "Co-Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/nisha-dua-5aa87914/" },
+      { name: "Susan Lyne", role: "Co-Founder & Managing Partner", linkedin: "https://www.linkedin.com/in/slyne/" }
     ],
     description: "Investierte bis 2024 nur in Teams mit mindestens einer Gründerin, seitdem in diverse Gründer:innen."
   },
