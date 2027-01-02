@@ -164,6 +164,17 @@
     }
   });
 
+  // Knopf oben zum Verzeichnis: springt, ohne „#dirTitle“ an die Adresse zu hängen. Ohne JavaScript bleibt er ein normaler Link.
+  document.querySelector('a[href="#dirTitle"]').addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // in neuem Tab oder Fenster öffnen
+    e.preventDefault();
+    actions.toListTop();
+  });
+  // Wer noch einen alten Link mit „#dirTitle“ öffnet, landet beim Verzeichnis, und die Adresse wird danach aufgeräumt.
+  window.addEventListener('load', () => {
+    if (location.hash === '#dirTitle') history.replaceState(null, '', location.pathname + location.search);
+  });
+
   // Pfeil zum Anfang der Liste: sichtbar, solange die Liste im Bild ist und die Filter darüber nicht mehr
   {
     const btn = $('toListTop'), filters = $('dirTitle').closest('section'), list = document.querySelector('.entries');
